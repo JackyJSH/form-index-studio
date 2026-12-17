@@ -1,0 +1,17 @@
+FORM INDEX STUDIO (Editorial A35)
+Copyright 2026 JackyJSH
+Original Repository: https://github.com/JackyJSH/form-index-studio
+
+This product is developed by JackyJSH and released under the Apache License, Version 2.0.
+
+Attribution Requirement:
+If you redistribute or create derivative works based on FORM INDEX STUDIO (in source,
+compiled HTML, CLI, or embedded form), please retain this NOTICE file and credit the
+original project and repository URL above, along with a brief note of any significant
+modifications you made.
+
+Historical Design Technique Citations:
+Text descriptions in `data/technique-refs.json` summarize historical graphic, print,
+and digital design techniques for educational reference and cite public museum/archive
+sources where applicable. No third-party copyrighted reference images are bundled in
+this distribution.

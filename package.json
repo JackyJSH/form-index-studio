@@ -3,7 +3,7 @@
   "version": "0.35.0",
   "description": "Zero-dependency offline single-file HTML multi-layer graphic post-processing studio (190 effects, native flood-white cutout, CJK vertical typography, AI playbooks & headless CLI).",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/JackyJSH/form-index-studio.git"

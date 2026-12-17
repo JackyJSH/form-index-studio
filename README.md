@@ -3,7 +3,7 @@
 [![Edition](https://img.shields.io/badge/Edition-A35-1a4b99?style=flat-square)](CHANGELOG.md)
 [![Effects](https://img.shields.io/badge/Effects-190%20Built--in-2b7a78?style=flat-square)](docs/recipes-a35.md)
 [![Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-0%20(Pure%20HTML%20%2B%20Canvas%202D)-3a3a3a?style=flat-square)](#快速开始--quick-start)
-[![License: MIT](https://img.shields.io/badge/License-MIT-e09f3e?style=flat-square)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-e09f3e?style=flat-square)](LICENSE)
 
 > **零依赖、纯离线单文件 HTML 多图层平面后期与排版工作台** —— 内置 **190 项**视觉与印刷技法效果、零脚本原生去白底透明抠图、东方竖排/硬边错版排印、画内自动吸色色标条、多区域蒙版与分组，同时提供 **AI Agent 可毫秒自发现的 JSON 配方系统与无头 CLI**，一键交付「原尺寸成品 PNG + 双击即可离线继续改参的可编辑单文件 HTML」。
 >
@@ -104,11 +104,19 @@ form-index-studio/
 ├── examples/
 │   └── a35-native-cutout.recipe.json   # 25 层零脚本去白底三明治实战配方示例
 ├── CHANGELOG.md                        # A04 → A35 完整版本演进总表
-└── LICENSE                             # MIT License
+├── NOTICE                              # 原项目出处与署名保留声明
+└── LICENSE                             # Apache License 2.0
 ```
+
+---
+
+## 维护与二创说明 · Maintenance & Forking
+
+- 本仓库为个人开源工具分享，**不保证定期维护，原则上不处理外部 Pull Request / 功能许愿**。
+- 如果想定制功能或二次开发，请直接 **Fork** 自用或独立发布，按协议保留 [`NOTICE`](NOTICE) 出处声明与改动说明即可。
 
 ---
 
 ## 开源许可 · License
 
-本项目采用 **[MIT License](LICENSE)** 开源——可自由使用、修改、二次分发与商用，只需保留版权与许可声明即可。
+本项目采用 **[Apache License 2.0](LICENSE)** 开源——可自由免费使用、修改、二次分发与商用；再分发或二创时请保留 [`LICENSE`](LICENSE) 与 [`NOTICE`](NOTICE) 中的原项目出处署名（`JackyJSH / form-index-studio`）并注明显著改动。
