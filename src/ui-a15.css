@@ -1,0 +1,46 @@
+.inspector-tools {
+  display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+  padding: 2px 12px 7px 14px;
+}
+.inspector-tools > button, #params .downward-switch {
+  display: inline-flex; align-items: center; gap: 6px;
+  width: auto; margin: 0; padding: 4px 7px;
+  border: 1px solid var(--line); border-radius: 3px;
+  color: var(--ink); background: var(--card);
+  font: 600 11px var(--sans); white-space: nowrap; cursor: pointer;
+}
+.inspector-tools > button:hover, #params .downward-switch:hover,
+.inspector-tools > button[aria-expanded="true"] { border-color: var(--accent); }
+.mode-switch .switch-track {
+  display: inline-block; width: 23px; height: 12px;
+  border: 1px solid var(--line2); border-radius: 8px;
+  background: var(--paper); position: relative; flex: none;
+}
+.mode-switch .switch-track::after {
+  content: ""; position: absolute; inset: 2px auto 2px 2px; width: 6px;
+  border-radius: 50%; background: var(--grey);
+}
+.mode-switch[aria-checked="true"] .switch-track { border-color: var(--accent); }
+.mode-switch[aria-checked="true"] .switch-track::after {
+  left: auto; right: 2px; background: var(--accent);
+}
+#params .rotation-panel { margin: 0 14px; }
+#params .rotation-panel > summary[hidden] { display: none; }
+#params .rotation-panel[open] { margin-bottom: 7px; }
+#params .pattern-direction {
+  padding: 5px 0 8px; margin-bottom: 5px; border-bottom: 1px solid var(--line);
+}
+#params .ptabs { flex-wrap: wrap; }
+#params .ptabs em { display: none; }
+#params .pane { container-type: inline-size; }
+#params .paired-controls {
+  display: grid; grid-template-columns: 76px minmax(0,1fr) minmax(0,1fr);
+  align-items: center; gap: 7px;
+}
+#params .pair-title { color: var(--ink2); font-size: 11px; }
+#params .paired-controls .ctl { grid-template-columns: 12px minmax(0,1fr) 43px 14px; gap: 4px; }
+#params .paired-controls .ctl > input { min-width: 0; width: 100%; }
+@container (max-width: 310px) {
+  #params .paired-controls { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  #params .pair-title { grid-column: 1 / -1; }
+}

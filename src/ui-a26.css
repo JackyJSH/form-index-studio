@@ -1,0 +1,15 @@
+#rangePassive{position:absolute;z-index:6;pointer-events:none}
+#rangePassive[hidden],#rangeBrushWrap[hidden],#rangeDraftEnabled[hidden]{display:none}
+#rangePassive .range-shape{fill:none;stroke:#f5c7ef;stroke-width:1.3}
+#rangePassive .a26-brush{opacity:.34}
+.a26-brush{fill:none;stroke:#f0aa8d7a;stroke-linecap:round;stroke-linejoin:round}
+circle.a26-brush{stroke:none;fill:#f0aa8d9a}
+#rangeOverlay .a26-brush-hit{fill:none;stroke-width:inherit;cursor:crosshair}
+#rangeOverlay .a26-brush-hit[stroke-width]{stroke-width:var(--range-hit, 12px)}
+#rangeBrushWrap{display:inline-flex;align-items:center;gap:4px;color:#f4dad1;font-size:11px}
+#rangeBrush{width:90px} .range-tools [aria-checked=true]{background:#f0ae96;color:#211922;border-color:#f0ae96}
+.a26-range-param{margin:0;width:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 6px;cursor:default}
+.a26-range-param button{border:0;background:transparent;color:var(--ink);cursor:pointer;padding:4px 6px}
+.a26-range-param [role=switch]{display:inline-flex;align-items:center;gap:7px}
+.a26-range-param [role=switch]::before{content:"";width:23px;height:13px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at 6px center,var(--grey) 3px,transparent 4px)}
+.a26-range-param [aria-checked=true]::before{background:radial-gradient(circle at 17px center,#fff 3px,transparent 4px),var(--accent);border-color:var(--accent)}

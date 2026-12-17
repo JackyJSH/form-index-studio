@@ -1,0 +1,5 @@
+.a23-presets details{margin:7px 0;border:1px solid var(--line);padding:5px 8px}
+.a23-presets .collage-controls{margin-top:6px}
+.a23-presets .collage-controls input[type=text]{width:100%;min-width:0;box-sizing:border-box}
+.a23-presets .a23-wide{grid-column:1/-1;flex:1 1 100%}
+.a23-presets .a23-check{display:flex;align-items:center;gap:6px}

@@ -1,0 +1,151 @@
+/* A8: keep the canvas above one scrollable inspector on narrow screens. */
+#mobilePanels[hidden], #mobileMore[hidden], #mobileCanvasTools[hidden] { display: none; }
+.mobile-workspace { height: 100dvh; padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.mobile-workspace header {
+  flex: 0 0 52px;
+  justify-content: space-between;
+
+
+}
+.mobile-workspace .brand { min-width: 0; flex: 1 1 auto; gap: 7px; padding: 0 10px; }
+.mobile-workspace .bt { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mobile-workspace .brand .ver, .mobile-workspace .hstat,
+.mobile-workspace #readout, .mobile-workspace #effectRail { display: none; }
+.mobile-workspace .hright { flex: 0 0 auto; gap: 5px; padding: 0 8px 0 0; }
+.mobile-workspace .hright .btn { height: 38px; padding: 0 8px; letter-spacing: 0; }
+.mobile-workspace main { flex-direction: column; }
+.mobile-workspace #spAside, .mobile-workspace #asideBox .sp { display: none; }
+.mobile-workspace .bench { order: 0; flex: 1 1 0; min-height: 0; }
+.mobile-workspace #mobilePanels {
+  order: 1;
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border-top: 1px solid var(--line2);
+}
+.mobile-workspace #mobilePanels button {
+  min-height: 42px;
+  padding: 4px 2px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: var(--white);
+  color: var(--ink2);
+  font-weight: 600;
+}
+.mobile-workspace #mobilePanels button[aria-expanded="true"] {
+  color: var(--accent);
+  background: var(--card);
+  border-bottom-color: var(--accent);
+}
+.mobile-workspace #asideBox {
+  order: 2;
+  flex: 0 0 min(42dvh, 352px);
+  max-height: 48%;
+}
+.mobile-workspace[data-mobile-panel=""] #asideBox,
+.mobile-workspace:not([data-mobile-panel="effects"]) #picker,
+.mobile-workspace:not([data-mobile-panel="layers"]):not([data-mobile-panel="params"]) #asideBox .bottom,
+.mobile-workspace:not([data-mobile-panel="layers"]) #layersPane,
+.mobile-workspace:not([data-mobile-panel="params"]) #params { display: none; }
+.mobile-workspace #picker, .mobile-workspace #layersPane, .mobile-workspace #params {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.mobile-workspace #cards, .mobile-workspace #layersPane,
+.mobile-workspace #params, .mobile-workspace #mobileMore { overscroll-behavior: contain; }
+.mobile-workspace #mobileMore { overflow: auto; padding: 8px 12px; }
+.mobile-workspace #mobileMore #docTools { margin: 8px 0; }
+.mobile-workspace .mobile-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.mobile-workspace #quickManual { margin: 8px 0; }
+.mobile-workspace .manual-body { position: static; width: auto; max-height: none; box-shadow: none; }
+.mobile-workspace #asideBox input:not([type=range]):not([type=checkbox]):not([type=file]),
+.mobile-workspace #asideBox textarea, .mobile-workspace #asideBox select,
+.mobile-workspace #navPercent { font-size: 16px; }
+.mobile-workspace .search input { height: 34px; }
+.mobile-workspace .search::before { top: 11px; }
+.mobile-workspace .search::after { top: 19px; }
+.mobile-workspace .search kbd, .mobile-workspace .ptabs em { display: none; }
+.mobile-workspace .ctabs button, .mobile-workspace .ptabs button { min-height: 36px; }
+.mobile-workspace #cards .fcard { min-height: 48px; }
+.mobile-workspace #cards .swt, .mobile-workspace #phSw { min-height: 28px; width: 36px; }
+.mobile-workspace .swt::after { top: 8px; }
+.mobile-workspace .swt.on::after { left: 22px; }
+.mobile-workspace .lrow { height: auto; min-height: 52px; padding: 5px 7px; flex-wrap: wrap; row-gap: 2px; }
+.mobile-workspace .lrow .acts { order: 1; width: 100%; opacity: 1; }
+.mobile-workspace .lrow .mini { width: 38px; height: 34px; }
+.mobile-workspace .ctl { grid-template-columns: 64px minmax(0, 1fr) 57px 24px; min-height: 34px; column-gap: 5px; }
+.mobile-workspace .ctl .seg { flex-wrap: wrap; }
+
+.mobile-workspace .ruler, .mobile-workspace .corner, .mobile-workspace .stackbadge,
+.mobile-workspace #ophint, .mobile-workspace #opbar .cap, .mobile-workspace #opbar .key,
+.mobile-workspace #opbar em, .mobile-workspace #crop .dim { display: none; }
+.mobile-workspace #opbar { inset: 4px 8px auto; width: max-content; max-width: calc(100% - 16px); }
+.mobile-workspace #opbar button { align-items: center; justify-content: center; min-width: 38px; min-height: 34px; padding: 3px 9px; }
+.mobile-workspace #cvwrap { inset: 0; padding: 14px; align-content: safe center; }
+.mobile-workspace #opbar:not([hidden]) ~ #cvwrap { top: 42px; bottom: 42px; }
+.mobile-workspace #drop { width: min(360px, 100%); margin: 0; padding: 18px; }
+.mobile-workspace #drop .row { flex-wrap: wrap; gap: 8px; }
+.mobile-workspace #drop .reg { display: none; }
+.mobile-workspace #drop h2 { font-size: 23px; }
+.mobile-workspace #crop i { display: none; }
+.mobile-workspace #framebox .h::after { content: ""; position: absolute; inset: -9px; }
+.mobile-workspace #mobileCanvasTools {
+  position: absolute;
+  left: 8px;
+  bottom: 4px;
+  z-index: 8;
+}
+.mobile-workspace #opbar[hidden] ~ #mobileCanvasTools,
+.mobile-workspace #opbar[hidden] ~ #navigator { display: none; }
+.mobile-workspace .zoombar { height: 34px; border-color: var(--bench-line); }
+.mobile-workspace .zoombar button, .mobile-workspace .zoombar span {
+  background: #101214;
+  color: var(--bench-ink);
+}
+.mobile-workspace .zoombar button { min-width: 36px; }
+.mobile-workspace .zoombar span { line-height: 32px; }
+.mobile-workspace #navigator {
+  right: 8px;
+  bottom: 4px;
+  width: 214px;
+  max-height: calc(100% - 46px);
+  overflow: auto;
+}
+.mobile-workspace #navigator:not([open]) { width: auto; }
+.mobile-workspace #navigator summary { min-height: 32px; }
+.mobile-workspace #navigator summary span { display: none; }
+.mobile-workspace footer {
+  flex: 0 0 auto;
+  min-height: 22px;
+  padding: 3px 10px calc(3px + env(safe-area-inset-bottom));
+}
+.mobile-workspace footer .keys, .mobile-workspace footer .ft { display: none; }
+.mobile-workspace #footHint { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.mobile-workspace #referenceDialog { max-height: 88dvh; }
+.mobile-workspace .ref-content { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+
+/* Short landscape screens have room beside the canvas, but little height below it. */
+@media (orientation: landscape) and (min-width: 520px) {
+  .mobile-workspace main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(245px, 39%);
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .mobile-workspace .bench { grid-area: 1 / 1; }
+  .mobile-workspace[data-mobile-panel=""] .bench { grid-column: 1 / -1; }
+  .mobile-workspace #asideBox {
+    grid-area: 1 / 2;
+    max-height: none;
+    border-left: 1px solid var(--line);
+  }
+  .mobile-workspace #mobilePanels { grid-area: 2 / 1 / 3 / -1; }
+}
+
+

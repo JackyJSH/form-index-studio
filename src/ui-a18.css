@@ -1,0 +1,5 @@
+.a18-stack-nav,.a18-draw{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px;border-bottom:1px solid var(--line)}
+.a18-draw select{min-width:0;flex:1}
+.a18-font{width:100%;min-width:0}.a18-font-preview{padding:10px;font-size:20px}
+.lrow[hidden]{display:none!important}
+.a18-draw button,.a18-stack-nav button{cursor:pointer;font:inherit}

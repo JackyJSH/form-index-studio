@@ -1,0 +1,117 @@
+/* Category accents stay inside the existing card, row and count boxes. */
+:is([data-a12-family], [data-a12-trace]) {
+  --a12-ink-light: #746254;
+  --a12-ink-dark: #d5bca7;
+  --a12-ink: var(--a12-ink-light);
+  --a12-color-end: #b76a29;
+  --a12-pattern: linear-gradient(100deg, var(--a12-ink), transparent 62%);
+}
+
+:is([data-a12-family="basic"], [data-a12-trace="basic"]) {
+  --a12-pattern: radial-gradient(ellipse at 12% 50%, var(--a12-ink), transparent 56%);
+}
+
+:is([data-a12-family="color"], [data-a12-trace="color"]) {
+  --a12-ink-light: #a63a6b;
+  --a12-ink-dark: #fa91b7;
+  --a12-pattern: linear-gradient(108deg, var(--a12-ink), var(--a12-color-end) 32%, transparent 67%);
+}
+
+:is([data-a12-family="print"], [data-a12-trace="print"]) {
+  --a12-ink-light: #89601e;
+  --a12-ink-dark: #f3c578;
+  --a12-pattern: radial-gradient(circle, var(--a12-ink) 1px, transparent 1.6px) 0 0 / 5px 5px;
+}
+
+:is([data-a12-family="digit"], [data-a12-trace="digit"]) {
+  --a12-ink-light: #485d9e;
+  --a12-ink-dark: #a8bbff;
+  --a12-pattern: repeating-linear-gradient(0deg, var(--a12-ink) 0 1px, transparent 1px 5px);
+}
+
+:is([data-a12-family="layout"], [data-a12-trace="layout"]) {
+  --a12-ink-light: #286a82;
+  --a12-ink-dark: #91d5ee;
+  --a12-pattern: repeating-linear-gradient(90deg, var(--a12-ink) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(0deg, var(--a12-ink) 0 1px, transparent 1px 10px);
+}
+
+:is([data-a12-family="mask"], [data-a12-trace="mask"]) {
+  --a12-ink-light: #7951a1;
+  --a12-ink-dark: #d2a5fb;
+  --a12-pattern: linear-gradient(132deg, var(--a12-ink) 0 34%, transparent 34% 41%, var(--a12-ink) 41% 44%, transparent 44%);
+}
+
+:is([data-a12-family="ornament"], [data-a12-trace="ornament"]) {
+  --a12-ink-light: #925738;
+  --a12-ink-dark: #f2a879;
+  --a12-pattern: repeating-radial-gradient(circle at 11% 50%, var(--a12-ink) 0 1px, transparent 1px 7px);
+}
+
+:is([data-a12-family="typefx"], [data-a12-trace="typefx"]) {
+  --a12-ink-light: #7a6424;
+  --a12-ink-dark: #f1d685;
+  --a12-pattern: repeating-linear-gradient(110deg, var(--a12-ink) 0 2px, transparent 2px 5px, var(--a12-ink) 5px 6px, transparent 6px 12px);
+}
+
+html[data-theme="dark"] :is([data-a12-family], [data-a12-trace]) {
+  --a12-ink: var(--a12-ink-dark);
+  --a12-color-end: #ffba79;
+}
+
+:is(#cards .fx, #layersPane .lrow)[data-a12-trace]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  bottom: 2px;
+  left: 8px;
+  width: 16px;
+  height: 2px;
+  background: var(--a12-ink);
+  opacity: .82;
+}
+
+#activeCount, #pcount > b, #layersPane .lp-head em { position: relative; }
+
+.a12-burst {
+  position: absolute;
+  inset: 1px;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  animation: a12-unlock var(--a12-duration) cubic-bezier(.16,.75,.32,1);
+}
+
+.a12-burst::before, .a12-burst::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.a12-burst::before {
+  background: var(--a12-pattern);
+  mask-image: linear-gradient(90deg, #000, transparent 76%);
+  opacity: .36;
+}
+
+.a12-burst::after {
+  box-shadow: inset 0 0 0 1px var(--a12-ink);
+  mask-image: linear-gradient(105deg, #000, transparent 94%);
+}
+
+:is(#activeCount, #pcount > b, #layersPane .lp-head em) > .a12-burst {
+  inset: -3px -2px;
+  border-radius: 2px;
+}
+
+@keyframes a12-unlock {
+  0% { opacity: 0; transform: scaleX(.24); transform-origin: left; }
+  17% { opacity: 1; }
+  54% { opacity: .43; }
+  100% { opacity: 0; transform: scaleX(1); transform-origin: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .a12-burst { display: none; }
+}

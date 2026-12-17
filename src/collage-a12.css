@@ -1,0 +1,15 @@
+#collageTools{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+#collageTools details{padding:6px 0}#collageTools summary{font-size:12px}
+#collageTools summary small,.crop-fields small{font-size:10px;opacity:.6;font-weight:400;margin-left:6px}
+.collage-controls{display:flex;flex-wrap:wrap;align-items:end;gap:8px;margin-top:8px}
+.collage-controls label{display:grid;gap:4px;font-size:11px}.collage-controls input[type=number]{width:74px}
+.collage-controls input,.collage-controls select,.collage-controls button,#collagePresets button{
+ background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:6px;font:inherit;border-radius:3px}
+.collage-controls button,#collagePresets button{cursor:pointer}.collage-controls button:hover,#collagePresets button:hover{border-color:var(--red)}
+#collagePresets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+#collagePresets button{text-align:left;display:grid;gap:5px}#collagePresets small{font-size:11px;opacity:.65;line-height:1.5}
+#collageTools p{margin:6px 0}.crop-fields{padding:10px 0;border-bottom:1px solid var(--line)}
+.crop-fields>small{display:block;margin:8px 0;line-height:1.5}#quickCrop{white-space:nowrap}
+#docTools[open]{max-height:42vh;overflow:auto}
+body.mobile-workspace #docTools[open]{max-height:none}body.mobile-workspace #collagePresets{grid-template-columns:1fr}
+body.mobile-workspace #quickCrop{min-height:30px;font-size:10px}

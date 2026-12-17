@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 1200,
+    "height": 1680,
+    "anchor": {
+      "dx": 296,
+      "dy": 136
+    },
+    "fill": "solid-full",
+    "color": "#EDF2F9"
+  },
+  "base": {
+    "frame": {
+      "x": 0.18,
+      "y": 0.072,
+      "w": 0.64,
+      "h": 0.7695
+    }
+  },
+  "layers": [
+    {
+      "key": "meshgrad",
+      "label": "底纸 · 四锚点冰钴雾紫呼吸纸基",
+      "opacity": 1,
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "bg": "paper",
+        "paper": "#EEF3FA",
+        "intensity": 0.72,
+        "radius": 0.86,
+        "c1": "#BDD8F9",
+        "x1": 0.15,
+        "y1": 0.16,
+        "r1": 0.9,
+        "c2": "#D6CFF3",
+        "x2": 0.86,
+        "y2": 0.2,
+        "r2": 0.8,
+        "c3": "#B3E1F0",
+        "x3": 0.18,
+        "y3": 0.82,
+        "r3": 0.86,
+        "c4": "#E3ECF9",
+        "x4": 0.82,
+        "y4": 0.82,
+        "r4": 0.78
+      }
+    },
+    {
+      "key": "editgrid",
+      "label": "底纹 · 典藏图版六栏建筑细格",
+      "opacity": 0.13,
+      "blend": "multiply",
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "cols": 6,
+        "rows": 8,
+        "margin": 0.052,
+        "gutter": 0.12,
+        "fill": 0,
+        "ink": "#1C468E"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "底龛 · 右上圣咏深钴蓝壁龛",
+      "opacity": 0.95,
+      "frame": {
+        "x": 0.545,
+        "y": 0.068,
+        "w": 0.399,
+        "h": 0.328
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#0D234D",
+        "shape": "rect",
+        "radius": 0.15,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#1C4C98",
+        "gradientAngle": 138,
+        "feather": 0
+      }
+    },
+    {
+      "key": "stencilrepeat",
+      "label": "底纹 · 深钴壁龛哥特菱花暗纹",
+      "opacity": 0.22,
+      "blend": "screen",
+      "frame": {
+        "x": 0.545,
+        "y": 0.068,
+        "w": 0.399,
+        "h": 0.328
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "cells": 11,
+        "web": 0.042,
+        "motif": "diamond",
+        "bg": "clear",
+        "ink": "#73CAFB",
+        "paper": "#0D234D"
+      }
+    },
+    {
+      "key": "diagonalfield",
+      "label": "底带 · 穿背深钴冰青斜向力场",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.052,
+        "y": 0.068,
+        "w": 0.896,
+        "h": 0.864
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "angle": -27,
+        "offset": 0.03,
+        "width": 0.22,
+        "opacity": 0.88,
+        "field": "#14346D",
+        "ink": "#4BB8F6"
+      }
+    },
+    {
+      "key": "orbitmandala",
+      "label": "底环 · 圣冠后多中心天体星环",
+      "opacity": 0.3,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.25,
+        "y": 0.036,
+        "w": 0.56,
+        "h": 0.41
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "nodes": 8,
+        "bands": 4,
+        "spread": 0.28,
+        "ink": "#1C4B98",
+        "mark": "#38A8EF"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "底字 · 穿背空心错版巨型圣号 04",
+      "opacity": 0.46,
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景空间构架（穿主体背后）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "04",
+        "x": 0.145,
+        "y": 0.315,
+        "size": 0.29,
+        "face": "geo",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#E2ECFA",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0,
+        "italic": "1",
+        "outline": "2",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.012,
+        "strokeInk": "#1B4B96",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0.72,
+        "shadowColor": "#35B6F5",
+        "shadowX": 5,
+        "shadowY": 5
+      }
+    },
+    {
+      "key": "image",
+      "label": "主体 · 原生四边泛洪去白底银蓝教皇",
+      "opacity": 1,
+      "frame": {
+        "x": 0.18,
+        "y": 0.072,
+        "w": 0.64,
+        "h": 0.7695
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 24,
+        "feather": 1.5,
+        "decontaminate": 0.88,
+        "innerHoles": true
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 中景核心主体（零脚本原生抠图）"
+      },
+      "params": {}
+    },
+    {
+      "key": "cyanprint",
+      "label": "标本窗 01 · 十字权杖蓝晶蓝晒切片",
+      "mode": "layer",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.052,
+        "y": 0.445,
+        "w": 0.168,
+        "h": 0.122
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.03,
+        "y": 0.135,
+        "w": 0.31,
+        "h": 0.19
+      },
+      "border": {
+        "width": 2,
+        "color": "#163F86"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 多材质标本窗与景深柔焦"
+      },
+      "params": {
+        "expose": 0.98,
+        "grain": 0.05,
+        "blue": "#0E3C7E",
+        "paper": "#ECF3FC"
+      }
+    },
+    {
+      "key": "image",
+      "label": "标本窗 02 · 圣绶银十字微距原色底片",
+      "opacity": 1,
+      "frame": {
+        "x": 0.78,
+        "y": 0.445,
+        "w": 0.166,
+        "h": 0.122
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.45,
+        "y": 0.305,
+        "w": 0.27,
+        "h": 0.2
+      },
+      "border": {
+        "width": 2,
+        "color": "#163F86"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 多材质标本窗与景深柔焦"
+      },
+      "params": {}
+    },
+    {
+      "key": "lensblur",
+      "label": "标本窗 02 · 径向护焦奶油散景滤镜",
+      "opacity": 0.94,
+      "border": {
+        "width": 2,
+        "color": "#163F86"
+      },
+      "range": {
+        "x": 0.78,
+        "y": 0.445,
+        "w": 0.166,
+        "h": 0.122,
+        "featherPx": 1
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 多材质标本窗与景深柔焦"
+      },
+      "params": {
+        "focus": "radial",
+        "radius": 16,
+        "bokeh": 0.65,
+        "cx": 0.865,
+        "cy": 0.506,
+        "clearRadius": 0.028,
+        "falloff": 0.055,
+        "angle": 0
+      }
+    },
+    {
+      "key": "isolines",
+      "label": "标本窗 03 · 圣冠十字高程等值线窗",
+      "mode": "layer",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.78,
+        "y": 0.585,
+        "w": 0.166,
+        "h": 0.116
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.475,
+        "y": 0.012,
+        "w": 0.24,
+        "h": 0.165
+      },
+      "border": {
+        "width": 2,
+        "color": "#163F86"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 多材质标本窗与景深柔焦"
+      },
+      "params": {
+        "source": "image",
+        "levels": 9,
+        "smooth": 0.016,
+        "major": 3,
+        "weight": 0.0014,
+        "bg": "paper",
+        "ink": "#163F86",
+        "paper": "#EAF1FB"
+      }
+    },
+    {
+      "key": "frostpanel",
+      "label": "前景带 · 下摆横向局部磨砂玻璃数据带",
+      "opacity": 0.88,
+      "border": {
+        "width": 1.6,
+        "color": "#184694"
+      },
+      "range": {
+        "x": 0.052,
+        "y": 0.782,
+        "w": 0.405,
+        "h": 0.044,
+        "featherPx": 2
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 多材质标本窗与景深柔焦"
+      },
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "width": 1,
+        "height": 1,
+        "blur": 0.018,
+        "tint": 0.35,
+        "glass": "#ECF4FD"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "外框 · 典藏图版 1.5px 细线展框",
+      "opacity": 0.56,
+      "group": {
+        "id": "g04-frame",
+        "name": "04 框线标尺与纯棉纸肌理"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.04,
+        "y": 0.03,
+        "w": 0.92,
+        "h": 0.94,
+        "fill": "0",
+        "thick": 0.0012,
+        "color": "#19438A",
+        "shape": "rect",
+        "radius": 0.15,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#e8b386",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "printmarks",
+      "label": "裁切标 · 四角印刷套准角标线",
+      "opacity": 0.68,
+      "group": {
+        "id": "g04-frame",
+        "name": "04 框线标尺与纯棉纸肌理"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.028,
+        "weight": 0.0014,
+        "ink": "#19438A"
+      }
+    },
+    {
+      "key": "brackets",
+      "label": "括弧 · 右侧双标本窗模块统括标",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.766,
+        "y": 0.424,
+        "w": 0.194,
+        "h": 0.292
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 框线标尺与纯棉纸肌理"
+      },
+      "params": {
+        "label": "PLATES 02-03",
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.96,
+        "h": 0.94,
+        "length": 0.14,
+        "ink": "#163F86",
+        "accent": "#22A2EA"
+      }
+    },
+    {
+      "key": "microlabel",
+      "label": "刻度 · 磨砂玻璃带技术微标尺",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.058,
+        "y": 0.785,
+        "w": 0.392,
+        "h": 0.038
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 框线标尺与纯棉纸肌理"
+      },
+      "params": {
+        "label": "MATTE /",
+        "count": 4,
+        "size": 0.12,
+        "start": 35,
+        "ink": "#0E2554",
+        "accent": "#168FD8"
+      }
+    },
+    {
+      "key": "papergrain",
+      "label": "肌理 · 纯棉版画纸微压纹与长纤触感",
+      "opacity": 0.72,
+      "group": {
+        "id": "g04-frame",
+        "name": "04 框线标尺与纯棉纸肌理"
+      },
+      "params": {
+        "preset": "cotton",
+        "amount": 0.28,
+        "scale": 1,
+        "fiber": 0.42,
+        "warmth": 0.06,
+        "seed": 35
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "眉题 · 顶栏左对齐等宽技术档案刊头",
+      "opacity": 0.9,
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FORM INDEX STUDIO A35  //  ZERO-SCRIPT NATIVE FLOOD CUTOUT",
+        "x": 0.054,
+        "y": 0.048,
+        "size": 0.011,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#153A7A",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.09,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "palettebar",
+      "label": "色卡 · 画内自动聚类四主色胶囊编码条",
+      "opacity": 0.96,
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "auto": "1",
+        "style": "pills",
+        "axis": "h",
+        "showHex": "1",
+        "count": 4,
+        "x": 0.815,
+        "y": 0.045,
+        "size": 0.016,
+        "gap": 0.42,
+        "align": "1",
+        "colors": "#184694 | #4EA5E8 | #232936 | #C7D6EA",
+        "labelInk": "#173568",
+        "stroke": 0.28
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "竖排 · 左上东方画册从右至左双列题签",
+      "opacity": 0.94,
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "template": "custom",
+        "text": "银蓝圣女图录\n「苍冠与权杖」· NO.35",
+        "x": 0.112,
+        "y": 0.082,
+        "size": 0.021,
+        "face": "song",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#10285A",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "1",
+        "leading": 1.48,
+        "offsetShadow": 0.55,
+        "shadowColor": "#63C2F7",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "衬条 · 左下冰青荧光托字窄带",
+      "opacity": 0.24,
+      "blend": "multiply",
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.052,
+        "y": 0.874,
+        "w": 0.455,
+        "h": 0.028,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#48C0FA",
+        "shape": "rect",
+        "radius": 0.15,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#e8b386",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "主标 · 青色 3px 硬边错版微影衬线大标",
+      "opacity": 1,
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "template": "custom",
+        "text": "Azure Pontifex",
+        "x": 0.054,
+        "y": 0.876,
+        "size": 0.052,
+        "face": "geo",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#0D2149",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0,
+        "italic": "1",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0.94,
+        "shadowColor": "#20C0F5",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "副标 · 底部中英双行策展技术志铭",
+      "opacity": 0.9,
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "template": "custom",
+        "text": "苍蓝圣冠与十字权杖 · 零外部脚本四边连通域去白底实证\nNATIVE FLOOD-WHITE MATTE  ·  VERTICAL TYPESETTING  ·  COTTON RAG GRAIN",
+        "x": 0.056,
+        "y": 0.922,
+        "size": 0.0115,
+        "face": "hei",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.3,
+        "color": "#264272",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.54,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "sealtype",
+      "label": "落款 · 右下圣殿藏书反白方印",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.848,
+        "y": 0.864,
+        "w": 0.098,
+        "h": 0.072
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 竖排题签、色偏主标与自动色卡"
+      },
+      "params": {
+        "text": "形態索引",
+        "size": 0.76,
+        "weight": 0.042,
+        "style": "reverse",
+        "ink": "#184694",
+        "paper": "#EFF4FB"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+/* Larger horizontal angle track, with exact manual input alongside it. */
+.rotation-fields.angle-drag { gap: 6px; }
+.angle-drag label { display: inline-flex; align-items: center; gap: 5px; }
+.angle-drag input[type="number"] { appearance: textfield; -moz-appearance: textfield; width: 51px; }
+.angle-drag input[type="number"]::-webkit-inner-spin-button,
+.angle-drag input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.angle-drag input[type="range"] {
+  appearance: none; flex: 1 1 115px; min-width: 88px; max-width: 195px;
+  width: 128px; height: 24px; margin: 0; cursor: ew-resize;
+  background: transparent; touch-action: pan-y;
+}
+.angle-drag input[type="range"]::-webkit-slider-runnable-track {
+  height: 5px; border-radius: 4px; background: var(--line2);
+}
+.angle-drag input[type="range"]::-webkit-slider-thumb {
+  appearance: none; width: 15px; height: 15px; margin-top: -5px;
+  background: var(--accent); border: 2px solid var(--card); border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.angle-drag input[type="range"]::-moz-range-track { height: 5px; border-radius: 4px; background: var(--line2); }
+.angle-drag input[type="range"]::-moz-range-thumb {
+  width: 13px; height: 13px; background: var(--accent);
+  border: 2px solid var(--card); border-radius: 50%; box-shadow: 0 0 0 1px var(--accent);
+}
+.angle-drag input[type="range"]:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+.angle-drag input[type="range"]:disabled { cursor: default; }
+#rangeEditor .angle-drag { margin-top: 4px; }

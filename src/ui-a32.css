@@ -1,0 +1,606 @@
+/* A32: WCAG AA dark/light themes, 3-column desktop inspector, unobstructed canvas & generous hit targets. */
+
+/* 1. Eliminate theme-switch transition desync & enforce WCAG AA (>=4.5:1) tokens in both themes */
+html.theming,
+html.theming *,
+html.theming *::before,
+html.theming *::after {
+  transition: none !important;
+}
+
+html:not([data-theme="dark"]) {
+  --paper: #F2EFE7;
+  --paper2: #E4E0D4;
+  --card: #FAF8F2;
+  --white: #FFFFFF;
+  --ink: #17221F;
+  --ink2: #2E3B37;
+  --grey: #4D4941;
+  --grey2: #5D584E;
+  --accent: #A53220;
+  --accent-soft: rgba(165, 50, 32, .11);
+  --accent2: #1A564D;
+  --line: #CFC9B9;
+  --line2: #AEA795;
+  --on-ink: #FFFFFF;
+  --hover: rgba(23, 34, 31, .055);
+  --sel: rgba(165, 50, 32, .09);
+  --thumb-bg: #F3EFE5;
+}
+
+html[data-theme="dark"] {
+  --paper: #161619;
+  --paper2: #202025;
+  --card: #1B1B20;
+  --white: #232329;
+  --ink: #F2EEE8;
+  --ink2: #D4CED4;
+  --grey: #B5AFB9;
+  --grey2: #9B95A0;
+  --accent: #F38B77;
+  --accent-soft: rgba(243, 139, 119, .15);
+  --accent2: #C4B7F0;
+  --line: #34333B;
+  --line2: #4D4B56;
+  --on-ink: #161619;
+  --hover: rgba(255, 255, 255, .045);
+  --sel: rgba(243, 139, 119, .12);
+  --thumb-bg: #2A2930;
+}
+
+/* High-contrast empty-state upload card (always on dark bench) */
+#drop {
+  background: rgba(18, 20, 24, .93);
+  border-color: #41434C;
+}
+#drop p {
+  color: #BAC0BB;
+}
+#drop .hint {
+  color: #A2A9A4;
+}
+#drop label.file span {
+  background: #F3EDE2;
+  color: #14171A;
+  border: 1px solid #F3EDE2;
+  border-radius: 2px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .3);
+}
+#drop label.file:hover span,
+#drop label.file:focus-within span {
+  background: #C6412C;
+  border-color: #FF9C88;
+  color: #FFFFFF;
+}
+
+/* Crisp buttons, segmented controls, selects & inputs across both themes */
+.btn {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}
+.btn:hover:not(:disabled) {
+  background: #B83A26;
+  border-color: #B83A26;
+  color: #FFFFFF;
+}
+.btn:disabled {
+  opacity: 1;
+  background: var(--paper2);
+  border-color: var(--line2);
+  color: var(--grey);
+}
+.btn.ghost {
+  background: var(--white);
+  color: var(--ink);
+  border-color: var(--line2);
+}
+.btn.ghost:hover:not(:disabled) {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}
+.btn.ghost:disabled {
+  opacity: 1;
+  background: var(--paper);
+  border-color: var(--line);
+  color: var(--grey2);
+}
+.seg button,
+.theme button,
+.zoombar button {
+  background: var(--white);
+  color: var(--ink2);
+}
+.seg button.on,
+.theme button.on,
+.zoombar button:hover {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+.tog {
+  color: var(--ink2);
+}
+.a18-draw select,
+.a18-draw button {
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  min-height: 27px;
+}
+.a18-draw button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+#params .a18-font,
+#params [aria-label="字内材质"],
+#params .a18-font-preview ~ button {
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  margin: 0;
+  cursor: pointer;
+}
+#params .a18-font-preview ~ button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+#params .ctl:has(> .a18-font) {
+  grid-template-columns: 76px minmax(0, 1fr) minmax(0, 1fr) 16px;
+  row-gap: 5px;
+  padding: 4px 0;
+}
+#params .ctl:has(> .a18-font) > .a18-font {
+  grid-column: 2 / 4;
+}
+#params .ctl:has(> .a18-font) > .rstb {
+  grid-column: 4;
+  grid-row: 1;
+}
+#params .ctl:has(> .a18-font) > .a18-font-preview {
+  grid-column: 2 / 5;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#params .ctl:has(> .a18-font) > [aria-label="字内材质"] {
+  grid-column: 2 / 5;
+  width: 100%;
+}
+#params .ctl:has(> .a18-font) > button:not(.rstb) {
+  white-space: nowrap;
+}
+#params .ctl:has(> .a18-font) > button:not(.rstb):first-of-type {
+  grid-column: 2 / 3;
+}
+#params .ctl:has(> .a18-font) > button:not(.rstb):last-of-type {
+  grid-column: 3 / 5;
+}
+
+/* 2. Desktop floating #docTools drawer (never pushes workspace or inspector down) */
+html #docDimensions {
+  margin-left: 8px;
+  opacity: 1;
+  color: var(--grey);
+  font: 600 11px/1 var(--mono);
+}
+html .doc-controls input,
+html .doc-controls select,
+html .doc-controls button,
+html .collage-controls input,
+html .collage-controls select,
+html .collage-controls button,
+html #collagePresets button {
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+}
+html .doc-controls button:hover:not(:disabled),
+html .collage-controls button:hover:not(:disabled),
+html #collagePresets button:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+html #docTools p,
+html .direct-mode small,
+html #collagePresets small,
+html #collageTools summary small {
+  opacity: 1;
+  color: var(--grey);
+}
+
+body:not(.mobile-workspace) #docTools {
+  flex: 0 0 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0 14px;
+  position: relative;
+  z-index: 32;
+  display: flex;
+  align-items: center;
+  background: var(--card);
+  color: var(--ink);
+  border: 0;
+  border-bottom: 1px solid var(--line2);
+  overflow: visible !important;
+  max-height: none !important;
+}
+body:not(.mobile-workspace) #docTools > summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  height: 32px;
+  list-style: none;
+  user-select: none;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+body:not(.mobile-workspace) #docTools > summary::-webkit-details-marker {
+  display: none;
+}
+body:not(.mobile-workspace) #docTools > summary::before {
+  content: "▸";
+  font-size: 11px;
+  color: var(--accent);
+  display: inline-block;
+  transition: transform .12s ease;
+}
+body:not(.mobile-workspace) #docTools[open] > summary::before {
+  transform: rotate(90deg);
+}
+.a32-doc-summary-hint {
+  margin-left: auto;
+  font: 500 10.5px/1 var(--mono);
+  color: var(--grey);
+  letter-spacing: .04em;
+}
+.mobile-workspace .a32-doc-summary-hint {
+  display: none;
+}
+body:not(.mobile-workspace) #docTools > .a32-doc-popover {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: calc(100% + 3px);
+  z-index: 36;
+  max-height: min(68vh, 520px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: 12px 16px 14px;
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, .36);
+}
+body:not(.mobile-workspace) #docTools:not([open]) > .a32-doc-popover {
+  display: none;
+}
+.mobile-workspace #docTools > .a32-doc-popover {
+  position: static;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* 3. Desktop 3-column layout: Left (Effects + Stack) | Center (Canvas) | Right (Inspector) */
+:root {
+  --w-right: 336px;
+}
+#inspectorAside[hidden],
+#spInspector[hidden],
+#spLayers[hidden] {
+  display: none !important;
+}
+body.a32-wide-desktop:not(.mobile-workspace) {
+  --w-left: 344px;
+  --w-right: 336px;
+  --h-picker: 318px;
+}
+@media (min-width: 1600px) {
+  body.a32-wide-desktop:not(.mobile-workspace) {
+    --w-left: 364px;
+    --w-right: 356px;
+    --h-picker: 350px;
+  }
+}
+body.a32-wide-desktop:not(.mobile-workspace) #asideBox {
+  flex: 0 0 var(--w-left);
+}
+body.a32-wide-desktop:not(.mobile-workspace) #asideBox .bottom {
+  flex: 1 1 0;
+  min-height: 0;
+}
+body.a32-wide-desktop:not(.mobile-workspace) #layersPane {
+  flex: 1 1 var(--h-layers);
+  min-height: 120px;
+}
+body.a32-wide-desktop:not(.mobile-workspace) #layersPane[style*="flex-basis"] {
+  flex-grow: 0;
+}
+body.a32-wide-desktop:not(.mobile-workspace) #spInspector {
+  border-left: 1px solid var(--ink);
+  border-right: 1px solid var(--line2);
+}
+body.a32-wide-desktop:not(.mobile-workspace) #inspectorAside {
+  flex: 0 0 var(--w-right);
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+body.a32-wide-desktop:not(.mobile-workspace) #inspectorAside > #params {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+/* Compact desktop STACK rows so 6-9 layers fit comfortably on 1 page at 1440x900 */
+body:not(.mobile-workspace) #layersPane .lp-head {
+  height: 32px;
+  padding: 0 8px 0 10px;
+}
+body:not(.mobile-workspace) #layersPane .a18-stack-nav {
+  padding: 4px 7px;
+  gap: 4px;
+}
+body:not(.mobile-workspace) #layersPane .a21-stack-nav button {
+  padding: 4px 6px;
+  font-size: 11px;
+}
+body:not(.mobile-workspace) #layersPane .a21-stack-nav > span {
+  font: 600 10.5px/1 var(--mono);
+  color: var(--grey);
+  padding: 0 2px;
+}
+body:not(.mobile-workspace) #layersPane .lrow {
+  height: 36px;
+  margin: 2px 7px;
+  padding: 0 6px;
+  gap: 5px;
+}
+body:not(.mobile-workspace) #layersPane .lrow .sw2 {
+  width: 16px;
+  height: 22px;
+}
+body:not(.mobile-workspace) #layersPane .lrow .nm {
+  font-size: 11.5px;
+  line-height: 1.18;
+}
+body:not(.mobile-workspace) #layersPane .lrow .nm small {
+  display: block;
+  margin: 1px 0 0;
+  font-size: 7.5px;
+  color: var(--grey2);
+}
+body:not(.mobile-workspace) #layersPane .lrow:not(:hover):not(.sel):not(:focus-within) .acts {
+  display: none;
+}
+body:not(.mobile-workspace) #layersPane .lrow .mini {
+  width: 19px;
+  height: 22px;
+  font-size: 10.5px;
+}
+body:not(.mobile-workspace) #layersPane .layer-base {
+  margin: 4px 7px 6px;
+  padding: 5px 10px;
+  font-size: 11px;
+  width: calc(100% - 14px);
+}
+
+/* Compact inspector spacing so primary eltext controls fit on 1 screen */
+body:not(.mobile-workspace) #params .ph .row1 {
+  padding: 10px 12px 4px 12px;
+}
+body:not(.mobile-workspace) #params .ph .desc {
+  padding: 0 12px 6px;
+}
+body:not(.mobile-workspace) #params .inspector-tools {
+  padding: 2px 12px 6px 12px;
+}
+body:not(.mobile-workspace) #params .pane {
+  padding: 8px 12px 16px 12px;
+}
+body:not(.mobile-workspace) #params .a18-font-preview {
+  padding: 5px 8px;
+  font-size: 16px;
+}
+
+/* 4. Generous >=24x24px hit areas & spacing on effect picker rows (+ vs ★) */
+body:not(.mobile-workspace) #cards .fx {
+  height: 40px;
+  gap: 6px;
+  padding: 0 8px 0 10px;
+}
+body:not(.mobile-workspace) #cards .fx .pin {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  font-size: 12px;
+  line-height: 1;
+  margin-right: 4px;
+}
+body:not(.mobile-workspace) #cards .fx .pin:hover {
+  background: var(--hover);
+  color: var(--accent);
+}
+body:not(.mobile-workspace) #cards .stp {
+  height: 26px;
+  gap: 1px;
+  padding: 0 1px;
+  border-radius: 3px;
+  border-color: var(--line);
+  margin-right: 2px;
+}
+body:not(.mobile-workspace) #cards .stp button {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 700 13px/1 var(--mono);
+  border-radius: 2px;
+  color: var(--ink2);
+}
+body:not(.mobile-workspace) #cards .stp:not(.has) button.m,
+body:not(.mobile-workspace) #cards .stp:not(.has) span {
+  display: none;
+}
+
+/* 5. Unobstructed canvas: collapsible OVERVIEW pill & non-clipping #ophint */
+body:not(.mobile-workspace) #navigator {
+  right: 16px;
+  bottom: 28px;
+  border-radius: 3px;
+}
+body:not(.mobile-workspace) #navigator:not([open]) {
+  width: auto;
+  background: rgba(24, 25, 30, .92);
+  border-color: #4A4954;
+}
+body:not(.mobile-workspace) #navigator:not([open]) > summary {
+  border-bottom: 0;
+  padding: 6px 10px;
+  gap: 8px;
+}
+body:not(.mobile-workspace) #ophint:empty {
+  display: none;
+}
+body:not(.mobile-workspace) #ophint:not(:empty) {
+  right: 16px;
+  top: 68px;
+  max-width: min(420px, calc(100% - 44px));
+  padding: 4px 10px;
+  background: rgba(18, 19, 24, .90);
+  color: #E6E1DB;
+  border: 1px solid var(--bench-line);
+  border-radius: 3px;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.45;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .3);
+}
+
+/* 6. Scrollable Quick Manual without bottom clipping */
+body:not(.mobile-workspace) #quickManual > .manual-body {
+  top: calc(100% + 6px);
+  right: 0;
+  width: min(380px, calc(100vw - 32px));
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: 16px 18px 24px;
+  z-index: 45;
+}
+
+/* 7. Async settle badge, determinate export bar, custom labels & offline delivery buttons */
+#a32SettleBadge {
+  position: absolute;
+  left: 30px;
+  top: 46px;
+  z-index: 5;
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px;
+  background: rgba(16, 18, 20, .92);
+  border: 1px solid var(--bench-line);
+  font: 600 10px/1.2 var(--mono);
+  color: var(--bench-ink);
+  letter-spacing: .08em;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .32);
+}
+#a32SettleBadge[hidden] {
+  display: none;
+}
+#a32SettleBadge .a32-bar {
+  width: 52px;
+  height: 3px;
+  background: rgba(255, 255, 255, .14);
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+#a32SettleBadge .a32-bar b {
+  display: block;
+  height: 100%;
+  width: var(--a32-pct, 0%);
+  background: var(--accent);
+  transition: width .08s linear;
+}
+#busy.a32-determinate i {
+  animation: none;
+  background-size: 100% 100%;
+  background: linear-gradient(90deg, var(--accent) 0 var(--busy-pct, 0%), rgba(255, 255, 255, .14) var(--busy-pct, 0%) 100%);
+}
+.lrow .nm .a32-layer-kind {
+  font: 600 8.5px/1 var(--mono);
+  color: var(--grey);
+  letter-spacing: .04em;
+  margin-left: 5px;
+  padding: 1px 3px;
+  border: 1px solid var(--line2);
+  vertical-align: 1px;
+}
+.ph .row1 .a32-ph-label {
+  font: 600 11px/1.2 var(--sans);
+  color: var(--accent2);
+  border: 1px solid var(--line2);
+  padding: 1px 5px;
+  max-width: 130px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.a32-doc-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.a32-doc-actions button {
+  padding: 6px 10px;
+  border: 1px solid var(--line2);
+  color: var(--ink);
+  background: var(--white);
+  font-weight: 600;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.a32-doc-actions button:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.a32-doc-actions button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}

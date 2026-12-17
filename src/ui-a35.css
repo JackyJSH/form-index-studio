@@ -1,0 +1,112 @@
+/* A35 UI: Zero-dependency transparent cutout controls (WCAG AA >=4.5:1 in dark & light themes). */
+.a35-cutout-card {
+  margin: 8px 0 10px;
+  padding: 9px 10px;
+  background: var(--card);
+  border: 1px solid var(--line2);
+  border-left: 3px solid var(--accent2);
+  border-radius: 3px;
+  color: var(--ink);
+}
+#baseRotation .a35-cutout-card {
+  margin: 6px 0 2px;
+  padding: 7px 10px;
+}
+.a35-cutout-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.a35-cutout-head strong {
+  font: 700 11.5px/1.2 var(--sans);
+  color: var(--ink);
+}
+.a35-cutout-head small {
+  font: 600 9.5px/1 var(--mono);
+  color: var(--grey);
+  letter-spacing: .04em;
+}
+.a35-cutout-modes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px;
+  margin-bottom: 4px;
+}
+.a35-cutout-modes button,
+.a35-cutout-holes button {
+  padding: 5px 4px;
+  font: 600 11px/1.15 var(--sans);
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.a35-cutout-modes button:hover,
+.a35-cutout-holes button:hover {
+  border-color: var(--accent);
+}
+.a35-cutout-modes button.on,
+.a35-cutout-holes button.on {
+  background: var(--ink);
+  color: var(--on-ink);
+  border-color: var(--ink);
+}
+.a35-cutout-body {
+  margin-top: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.a35-cutout-body[hidden] {
+  display: none !important;
+}
+.a35-cutout-row {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--ink2);
+}
+.a35-cutout-row span {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.a35-cutout-row input[type="number"] {
+  width: 100%;
+  padding: 2px 4px;
+  font: 600 11px/1.2 var(--mono);
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 2px;
+}
+.a35-cutout-extra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+.a35-cutout-extra label[hidden],
+.a35-cutout-holes button[hidden] {
+  display: none !important;
+}
+.a35-cutout-extra label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 600 11px/1.2 var(--sans);
+  color: var(--ink);
+}
+.a35-cutout-tip {
+  margin: 5px 0 0;
+  font: 400 10.5px/1.4 var(--sans);
+  color: var(--grey);
+}

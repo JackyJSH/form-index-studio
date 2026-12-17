@@ -1,0 +1,30 @@
+{
+  "name": "form-index-studio",
+  "version": "0.35.0",
+  "description": "Zero-dependency offline single-file HTML multi-layer graphic post-processing studio (190 effects, native flood-white cutout, CJK vertical typography, AI playbooks & headless CLI).",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JackyJSH/form-index-studio.git"
+  },
+  "keywords": [
+    "canvas",
+    "image-editor",
+    "graphic-design",
+    "post-processing",
+    "offline-first",
+    "single-file-html",
+    "ai-agent",
+    "editorial-design"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "guide": "node cli/form-index-render-a35.mjs guide",
+    "playbooks": "node cli/form-index-render-a35.mjs playbooks",
+    "catalog": "node cli/form-index-render-a35.mjs catalog"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
