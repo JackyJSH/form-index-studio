@@ -38,6 +38,9 @@ function initFramebox() {
       let box;
       if (mode === 'move') {
         box = {...snap.box, x:snap.box.x+dx/R.width, y:snap.box.y+dy/R.height};
+        if (typeof a36SnapMoveBox === 'function') {
+          box = a36SnapMoveBox(snap, box, R, ev);
+        }
       } else {
         const local = rotateVector(dx,dy,-angle);
         box = resizeBox(snap.box,mode,local.x/R.width,local.y/R.height,ev.shiftKey || !!groupedRotation);
@@ -63,6 +66,7 @@ function initFramebox() {
       active = null;
       el.removeEventListener('pointermove',move);
       for (const type of ['pointerup','pointercancel','lostpointercapture']) el.removeEventListener(type,finish);
+      if (typeof a36ClearSnapGuides === 'function') a36ClearSnapGuides();
       endFast();
       buildParams();
     };

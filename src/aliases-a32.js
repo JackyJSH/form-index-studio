@@ -71,6 +71,46 @@ const A32_SYNONYM_GROUPS = [
   [
     ['挖空', '裁切', '镂空', '遮罩', '蒙版', '剪纸', '拼贴', '切片', 'cutout', 'mask', 'collage'],
     ['image', 'elrect', 'diecut', 'negativespace', 'cutout', 'tornedge', 'photomontage', 'phototypo', 'forecrop']
+  ],
+  [
+    ['丁达尔', '光束', '光线栈', '体积光', '空气射线', '主光轴', '射线光', '耶稣光', 'tyndall', 'godrays', 'lightbeam', 'volumetric'],
+    ['lightbeam']
+  ],
+  [
+    ['受光', '边缘光', '轮廓光', '环境光', '背光', '去贴纸感', '立绘打光', '重打光', '白灯笼脸', 'relight', 'rimlight', 'ao'],
+    ['relight']
+  ],
+  [
+    ['封膜', '印刷封膜', '高反差保留', '微锐化', '末级统一', '矿石白', '抬黑', '胶片封膜', 'highpass', 'printseal', 'acutance'],
+    ['printseal']
+  ],
+  [
+    ['同角网点', '单角网点', '渐变网点', '半调幕', '零彩偏网点', '舟味网点', '波点渐变', 'monohalftone', 'halftone-curtain'],
+    ['monohalftone']
+  ],
+  [
+    ['跨界字', '双极字', '刀切字', '双色切字', '正负反白', '阴阳字', 'knifetype', 'dual-polarity', 'split-type'],
+    ['knifetype']
+  ],
+  [
+    ['建筑线稿', '先锋线稿', '白盒线稿', '线稿场', '信息场', '技术线稿', '空间呼吸线稿', 'ariiol', 'archline', 'blueprint-line'],
+    ['archline']
+  ],
+  [
+    ['票据', '车票', '档案签', '标本签', '热敏贴', '工业铭牌', '三段票', '副券', '条形码', 'ticket', 'specimentag', 'thermal-tag', 'barcode'],
+    ['specimentag']
+  ],
+  [
+    ['斑驳', '印章磨损', '咬纹', '飞白', '干墨', '残墨', '剥落墨迹', 'distress', 'inkwear', 'grunge', 'blendif'],
+    ['inkwear']
+  ],
+  [
+    ['亚克力', '塑封袋', '标本袋', '折射框', '玻璃厚边', '焦散边', '透明封套', 'acrylic', 'sleeve', 'refraction', 'caustic'],
+    ['acrylicframe']
+  ],
+  [
+    ['导视箭', '箭头', '穿插箭头', '共轴箭', '构成箭头', '测距线', '动线箭头', 'guidearrow', 'chevron', 'arrow'],
+    ['guidearrow']
   ]
 ];
 

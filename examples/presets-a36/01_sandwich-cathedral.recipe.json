@@ -1,0 +1,1543 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 2160,
+    "height": 2880,
+    "anchor": "center",
+    "fill": "solid-full",
+    "color": "#EFF3FB"
+  },
+  "base": {
+    "frame": {
+      "x": 0.172,
+      "y": 0.002,
+      "w": 0.686,
+      "h": 0.915
+    }
+  },
+  "layers": [
+    {
+      "key": "elrect",
+      "label": "底纸 · 圣殿冷白冰蓝典藏渐层纸基",
+      "opacity": 1,
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#F3F6FC",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#DFE7F8",
+        "gradientAngle": 146,
+        "feather": 0
+      }
+    },
+    {
+      "key": "editgrid",
+      "label": "底纹 · 典藏建筑编辑栏格",
+      "opacity": 0.12,
+      "blend": "multiply",
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "cols": 6,
+        "rows": 8,
+        "margin": 0.054,
+        "gutter": 0.12,
+        "fill": 0,
+        "ink": "#27387A"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "壁龛 · 左上非对称深钴靛紫壁龛",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.054,
+        "y": 0.068,
+        "w": 0.306,
+        "h": 0.302
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#192252",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#303B7C",
+        "gradientAngle": 135,
+        "feather": 0
+      }
+    },
+    {
+      "key": "stencilrepeat",
+      "label": "花窗 · 壁龛冰蓝菱形花窗底纹",
+      "opacity": 0.22,
+      "blend": "screen",
+      "frame": {
+        "x": 0.054,
+        "y": 0.068,
+        "w": 0.306,
+        "h": 0.302
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "cells": 12,
+        "web": 0.044,
+        "motif": "diamond",
+        "bg": "clear",
+        "ink": "#8CC4FA",
+        "paper": "#192252"
+      }
+    },
+    {
+      "key": "diagonalfield",
+      "label": "斜带 · 穿背深钴动力学斜向力场",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.054,
+        "y": 0.058,
+        "w": 0.892,
+        "h": 0.884
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "angle": -28,
+        "offset": 0.05,
+        "width": 0.24,
+        "opacity": 0.9,
+        "field": "#202A5E",
+        "ink": "#83B4FA"
+      }
+    },
+    {
+      "key": "orbitmandala",
+      "label": "星环 · 头冠后淡雅哥特同心星轨",
+      "opacity": 0.3,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.24,
+        "y": 0.036,
+        "w": 0.56,
+        "h": 0.42
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "nodes": 10,
+        "bands": 4,
+        "spread": 0.32,
+        "ink": "#293A82",
+        "mark": "#76AEFA"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "背字 · 穿背巨型拉丁序数 I（双色描边）",
+      "opacity": 0.32,
+      "frame": {
+        "x": 0.2,
+        "y": 0.075,
+        "w": 0.68,
+        "h": 0.54
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "template": "custom",
+        "text": "I · 01",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.42,
+        "face": "geo",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#253478",
+        "fontCustom": "Georgia",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "1",
+        "outline": "2",
+        "fit": "shrink",
+        "width": 0.85,
+        "strokeWidth": 0.014,
+        "strokeInk": "#89B8FC",
+        "shadow": 0.02,
+        "shadowInk": "#B88CE2",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "展框 · 主画面建筑细线框（置于主体后实现猫耳破框）",
+      "opacity": 0.68,
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.054,
+        "y": 0.068,
+        "w": 0.892,
+        "h": 0.874,
+        "fill": "0",
+        "thick": 0.0014,
+        "color": "#202E6A",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#89B8FC",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "borderchain",
+      "label": "边轨 · 圣殿古典菱纹外画框",
+      "opacity": 0.36,
+      "blend": "multiply",
+      "frame": {
+        "x": 0,
+        "y": 0.018,
+        "w": 1,
+        "h": 0.972
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "repeats": 24,
+        "inset": 0.044,
+        "scale": 0.0076,
+        "motif": "rhombus",
+        "ink": "#22306E",
+        "accent": "#76AEFA"
+      }
+    },
+    {
+      "key": "frostpanel",
+      "label": "光学带 · 左下穿插式磨砂玻璃测绘条（位于主体腿部后方真夹心）",
+      "opacity": 0.9,
+      "range": {
+        "x": 0.054,
+        "y": 0.692,
+        "w": 0.486,
+        "h": 0.068,
+        "featherPx": 2
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "width": 1,
+        "height": 1,
+        "blur": 0.016,
+        "tint": 0.44,
+        "glass": "#E4EEFC"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "光学框 · 磨砂玻璃带深钴细边线",
+      "opacity": 0.82,
+      "frame": {
+        "x": 0.054,
+        "y": 0.692,
+        "w": 0.486,
+        "h": 0.068
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "0",
+        "thick": 0.012,
+        "color": "#233478",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#89B8FC",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "日志 · 磨砂带清晰光学读数（避开右侧腿部穿透区）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.068,
+        "y": 0.698,
+        "w": 0.34,
+        "h": 0.025
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "template": "custom",
+        "text": "OPTICAL LOG · 465nm PRISM · 2160×2880",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.38,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#15214E",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elline",
+      "label": "标尺线 · 磨砂带内细水平基准线",
+      "opacity": 0.68,
+      "frame": {
+        "x": 0.068,
+        "y": 0.722,
+        "w": 0.33,
+        "h": 0.012
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 1,
+        "ang": 0,
+        "thick": 0.065,
+        "mode": "0",
+        "count": 6,
+        "color": "#3856A8",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#5A8AF2"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "刻度读数 · 远离横线清晰等宽索引",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.068,
+        "y": 0.734,
+        "w": 0.33,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g01-bg",
+        "name": "01 背景复合空间构架"
+      },
+      "params": {
+        "template": "custom",
+        "text": "ST/101      ST/102      ST/103      ST/104",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.38,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#203376",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "image",
+      "label": "主体外廓 · 基米 A 破框全抠透层（彻底清净发卷封闭白洞 + 双重影）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.172,
+        "y": 0.002,
+        "w": 0.686,
+        "h": 0.915
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 28,
+        "feather": 0.8,
+        "decontaminate": 0.99,
+        "innerHoles": true
+      },
+      "shadow": {
+        "ao": 0.44,
+        "cast": 0.24,
+        "angle": 48,
+        "distance": 20,
+        "blur": 24,
+        "color": "#141b42"
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 破框中景主体（18点贴袖多边形护洞零白洞 + 受光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "image",
+      "label": "主体多边形核保 · 27点精准贴袖轮廓（正比长腿版 · 0 发卷白洞 · 0 误挖白衣拖鞋）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.172,
+        "y": 0.002,
+        "w": 0.686,
+        "h": 0.915
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 14,
+        "feather": 1,
+        "decontaminate": 0.88
+      },
+      "range": {
+        "tool": "poly",
+        "nodes": [
+          {
+            "x": 0.355,
+            "y": 0.082
+          },
+          {
+            "x": 0.645,
+            "y": 0.082
+          },
+          {
+            "x": 0.64,
+            "y": 0.25
+          },
+          {
+            "x": 0.658,
+            "y": 0.278
+          },
+          {
+            "x": 0.672,
+            "y": 0.32
+          },
+          {
+            "x": 0.708,
+            "y": 0.388
+          },
+          {
+            "x": 0.746,
+            "y": 0.46
+          },
+          {
+            "x": 0.788,
+            "y": 0.522
+          },
+          {
+            "x": 0.812,
+            "y": 0.562
+          },
+          {
+            "x": 0.758,
+            "y": 0.566
+          },
+          {
+            "x": 0.68,
+            "y": 0.544
+          },
+          {
+            "x": 0.662,
+            "y": 0.578
+          },
+          {
+            "x": 0.648,
+            "y": 0.648
+          },
+          {
+            "x": 0.634,
+            "y": 0.72
+          },
+          {
+            "x": 0.636,
+            "y": 0.974
+          },
+          {
+            "x": 0.362,
+            "y": 0.974
+          },
+          {
+            "x": 0.364,
+            "y": 0.72
+          },
+          {
+            "x": 0.338,
+            "y": 0.578
+          },
+          {
+            "x": 0.32,
+            "y": 0.544
+          },
+          {
+            "x": 0.242,
+            "y": 0.566
+          },
+          {
+            "x": 0.188,
+            "y": 0.562
+          },
+          {
+            "x": 0.212,
+            "y": 0.522
+          },
+          {
+            "x": 0.252,
+            "y": 0.46
+          },
+          {
+            "x": 0.292,
+            "y": 0.388
+          },
+          {
+            "x": 0.328,
+            "y": 0.32
+          },
+          {
+            "x": 0.34,
+            "y": 0.278
+          },
+          {
+            "x": 0.36,
+            "y": 0.25
+          }
+        ],
+        "featherPx": 1.5
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 破框中景主体（18点贴袖多边形护洞零白洞 + 受光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "relight",
+      "label": "受光重整 · 左上冷冰蓝边缘光与克制靛紫背光 AO",
+      "opacity": 0.36,
+      "maskBelow": true,
+      "range": {
+        "x": 0.172,
+        "y": 0.002,
+        "w": 0.686,
+        "h": 0.915,
+        "featherPx": 4
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 破框中景主体（18点贴袖多边形护洞零白洞 + 受光）"
+      },
+      "params": {
+        "rimAmt": 0.52,
+        "aoAmt": 0.18,
+        "angle": -132,
+        "rimWidth": 8,
+        "aoWrap": 0.28,
+        "desat": 0.05,
+        "rimColor": "#EEF6FF",
+        "aoColor": "#1A2250"
+      }
+    },
+    {
+      "key": "image",
+      "label": "标本窗 01 底色 · 保留品红×金黄双色异瞳原彩基色",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.068,
+        "y": 0.394,
+        "w": 0.178,
+        "h": 0.104
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.393,
+        "y": 0.174,
+        "w": 0.214,
+        "h": 0.094
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#161e46"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {}
+    },
+    {
+      "key": "risostencil",
+      "label": "标本窗 01 叠网 · 精细双色孔版微网叠印（完好保留金黄×品红异瞳）",
+      "mode": "layer",
+      "opacity": 0.44,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.068,
+        "y": 0.394,
+        "w": 0.178,
+        "h": 0.104
+      },
+      "crop": {
+        "x": 0.393,
+        "y": 0.174,
+        "w": 0.214,
+        "h": 0.094
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {
+        "cell": 0.0046,
+        "offset": 0.004,
+        "load": 0.84,
+        "a": "#24368A",
+        "b": "#D84F9E",
+        "paper": "#FFFFFF"
+      }
+    },
+    {
+      "key": "lithogrit",
+      "label": "标本窗 02 · 猫耳绒毛拖鞋精细钴蓝石版版画",
+      "mode": "layer",
+      "opacity": 1,
+      "frame": {
+        "x": 0.068,
+        "y": 0.526,
+        "w": 0.178,
+        "h": 0.104
+      },
+      "crop": {
+        "x": 0.353,
+        "y": 0.858,
+        "w": 0.294,
+        "h": 0.129
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#161e46"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {
+        "rough": 1.45,
+        "grain": 260,
+        "seed": 17,
+        "ink": "#1C296A",
+        "paper": "#EDF3FC"
+      }
+    },
+    {
+      "key": "cyanprint",
+      "label": "标本窗 03 · 棱镜星形发夹普鲁士蓝晒显微",
+      "mode": "layer",
+      "opacity": 1,
+      "frame": {
+        "x": 0.752,
+        "y": 0.122,
+        "w": 0.176,
+        "h": 0.16
+      },
+      "crop": {
+        "x": 0.534,
+        "y": 0.08,
+        "w": 0.166,
+        "h": 0.113
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#161e46"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {
+        "expose": 0.98,
+        "grain": 0.055,
+        "blue": "#193884",
+        "paper": "#F0F5FC"
+      }
+    },
+    {
+      "key": "isolines",
+      "label": "标本窗 04 · 机能星形腿环等高线测绘图谱（精准对题 GARTER）",
+      "mode": "layer",
+      "opacity": 1,
+      "frame": {
+        "x": 0.752,
+        "y": 0.304,
+        "w": 0.176,
+        "h": 0.16
+      },
+      "crop": {
+        "x": 0.502,
+        "y": 0.576,
+        "w": 0.172,
+        "h": 0.117
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#161e46"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {
+        "source": "image",
+        "levels": 16,
+        "smooth": 0.01,
+        "major": 4,
+        "weight": 0.0022,
+        "bg": "paper",
+        "ink": "#203074",
+        "paper": "#F2F5FC"
+      }
+    },
+    {
+      "key": "image",
+      "label": "标本窗 05 · 卫衣星形拉链吊坠 1:1 原色超清微距",
+      "opacity": 1,
+      "frame": {
+        "x": 0.752,
+        "y": 0.486,
+        "w": 0.176,
+        "h": 0.156
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.401,
+        "y": 0.296,
+        "w": 0.198,
+        "h": 0.132
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#161e46"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#1E2A62"
+      },
+      "group": {
+        "id": "g03-spec",
+        "name": "03 五扇异质工艺微距标本窗（全平衡）"
+      },
+      "params": {}
+    },
+    {
+      "key": "printmarks",
+      "label": "定位标 · 典藏四角裁切对位标",
+      "opacity": 0.86,
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.022,
+        "weight": 0.0014,
+        "ink": "#1C295E"
+      }
+    },
+    {
+      "key": "orbitmandala",
+      "label": "星轨图谱 · 左上壁龛多心棱镜星体几何线图",
+      "opacity": 0.42,
+      "blend": "screen",
+      "frame": {
+        "x": 0.072,
+        "y": 0.092,
+        "w": 0.264,
+        "h": 0.2
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "nodes": 6,
+        "bands": 3,
+        "spread": 0.3,
+        "ink": "#76B6FF",
+        "mark": "#D8B4FF"
+      }
+    },
+    {
+      "key": "hudreticle",
+      "label": "瞄准仪 · 左上深钴壁龛高对比纯粹星环准星（去 3px 内置微字）",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.122,
+        "y": 0.128,
+        "w": 0.164,
+        "h": 0.124
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "radius": 0.42,
+        "rings": 2,
+        "heading": 32,
+        "label": "",
+        "ink": "#89D4FF",
+        "accent": "#FFFFFF"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "准星读数 · 清晰大号 12px 冰蓝光学波长标（取代 3px 糊字）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.092,
+        "y": 0.258,
+        "w": 0.22,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "template": "custom",
+        "text": "STAR // 465nm",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#B8E4FF",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.08,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "胶囊框 · 右栏顶部纤细外挂 PRISM·03 细线标（零压窗零厚重）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.854,
+        "y": 0.091,
+        "w": 0.074,
+        "h": 0.021
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "0",
+        "thick": 0.032,
+        "color": "#1E2E6E",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#19265C",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "胶囊字 · 右栏纤细清雅 PRISM·03 标牌字",
+      "opacity": 1,
+      "frame": {
+        "x": 0.856,
+        "y": 0.092,
+        "w": 0.07,
+        "h": 0.019
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "template": "custom",
+        "text": "PRISM·03",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.48,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.1,
+        "color": "#16235A",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "brackets",
+      "label": "区域框 · 右栏 03–05 三窗纯粹编目括号（去内置 6px 微字）",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.738,
+        "y": 0.092,
+        "w": 0.204,
+        "h": 0.572
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "label": " ",
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.96,
+        "h": 0.942,
+        "length": 0.09,
+        "ink": "#182458",
+        "accent": "#4F88F0"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "右栏眉标 · 清晰高对比 PLATES 03–05 独立大字（取代 6px 虚字）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.744,
+        "y": 0.09,
+        "w": 0.104,
+        "h": 0.023
+      },
+      "group": {
+        "id": "g04-frame",
+        "name": "04 清晰大字准星、胶囊引线与编目框"
+      },
+      "params": {
+        "template": "custom",
+        "text": "PLATES 03–05",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#16235A",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "眉题 · 顶左等宽典藏档案眉题",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.054,
+        "y": 0.011,
+        "w": 0.46,
+        "h": 0.03
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "ARCHIVUM STELLARIS  ·  FOLIO I",
+        "x": 0,
+        "y": 0.54,
+        "size": 0.36,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#1D2B64",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.08,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "色标 01 · 卫衣冰白 #DCE6FA",
+      "opacity": 1,
+      "frame": {
+        "x": 0.822,
+        "y": 0.014,
+        "w": 0.026,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.34,
+        "mode": "0",
+        "color": "#DCE6FA",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#db7256",
+        "angle": 20,
+        "wave": 0.37,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 0.76,
+        "step": 1.35,
+        "stagger": "1"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "色标 02 · 星蓝发色 #7A8CE0",
+      "opacity": 1,
+      "frame": {
+        "x": 0.854,
+        "y": 0.014,
+        "w": 0.026,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.34,
+        "mode": "0",
+        "color": "#7A8CE0",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#db7256",
+        "angle": 20,
+        "wave": 0.37,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 0.76,
+        "step": 1.35,
+        "stagger": "1"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "色标 03 · 薰衣草尾 #C489D8",
+      "opacity": 1,
+      "frame": {
+        "x": 0.886,
+        "y": 0.014,
+        "w": 0.026,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.34,
+        "mode": "0",
+        "color": "#C489D8",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#db7256",
+        "angle": 20,
+        "wave": 0.37,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 0.76,
+        "step": 1.35,
+        "stagger": "1"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "色标 04 · 靛夜短裙 #1F2654",
+      "opacity": 1,
+      "frame": {
+        "x": 0.918,
+        "y": 0.014,
+        "w": 0.026,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.34,
+        "mode": "0",
+        "color": "#1F2654",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#db7256",
+        "angle": 20,
+        "wave": 0.37,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 0.76,
+        "step": 1.35,
+        "stagger": "1"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "主标 01 · 人文衬线斜体 Astralis",
+      "opacity": 1,
+      "frame": {
+        "x": 0.066,
+        "y": 0.774,
+        "w": 0.38,
+        "h": 0.098
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "Astralis",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "geo",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#162050",
+        "fontCustom": "Georgia",
+        "rotation": 0,
+        "tracking": 0.01,
+        "italic": "1",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.032,
+        "shadowInk": "#7FB8FC",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "主标 02 · 紧缩无衬线 KIMI ARCHIVE I",
+      "opacity": 1,
+      "frame": {
+        "x": 0.068,
+        "y": 0.84,
+        "w": 0.42,
+        "h": 0.066
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "KIMI ARCHIVE I",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.42,
+        "face": "sans",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#25398A",
+        "fontCustom": "Bahnschrift",
+        "rotation": 0,
+        "tracking": 0.07,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.8,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "副标 · 霞鹜铭心宋中文典藏铭文",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.068,
+        "y": 0.908,
+        "w": 0.68,
+        "h": 0.036
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "星铃元气卫衣 · 棱镜发夹与腿饰测绘图版  /  PLATE 01",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.3,
+        "color": "#111A46",
+        "fontCustom": "霞鹜铭心宋",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "目录 · 右下五扇标本工艺清朗索引（精准对题 GARTER）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.72,
+        "y": 0.696,
+        "w": 0.214,
+        "h": 0.114
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "01 / OCULUS RISO-2C\n02 / SLIPPER LITHOGRIT\n03 / PRISM CYANOTYPE\n04 / GARTER ISOLINES\n05 / STAR ZIPPER MACRO",
+        "x": 1,
+        "y": 0.12,
+        "size": 0.09,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.62,
+        "color": "#152256",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.95,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "sealtype",
+      "label": "方印 · 右下深钴蓝厚墨木刻风圣殿方印",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.832,
+        "y": 0.832,
+        "w": 0.104,
+        "h": 0.08
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "text": "星铃图录",
+        "size": 0.84,
+        "weight": 0.072,
+        "style": "reverse",
+        "ink": "#162666",
+        "paper": "#EFF3FB"
+      }
+    },
+    {
+      "key": "inkwear",
+      "label": "印泥咬纹 · 圣殿方印微木刻古朴残墨",
+      "opacity": 0.56,
+      "maskBelow": true,
+      "range": {
+        "x": 0.832,
+        "y": 0.832,
+        "w": 0.104,
+        "h": 0.08
+      },
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "amount": 0.34,
+        "mode": "paper",
+        "scale": 1.2,
+        "lumaHigh": 0.78,
+        "streak": 0.22,
+        "paperInk": "#E8EFFB",
+        "seed": 19
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "封膜 · 末级博物馆棉纸印刷统一",
+      "opacity": 0.54,
+      "group": {
+        "id": "g05-type",
+        "name": "05 典雅双语落款、索引、厚墨方印与封膜"
+      },
+      "params": {
+        "acutance": 0.44,
+        "radius": 1.4,
+        "grain": 0.16,
+        "inkFloor": 0.1,
+        "whiteClamp": 0.1,
+        "warmth": -0.04,
+        "seed": 11
+      }
+    }
+  ]
+}

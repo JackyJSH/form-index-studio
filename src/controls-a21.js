@@ -22,12 +22,22 @@ const a21Primary = {
   palettebar:'auto style axis showHex count size gap labelInk',
   papergrain:'preset amount scale fiber warmth',
   lensblur:'focus radius bokeh cx cy clearRadius falloff',
-  meshgrad:'bg paper intensity radius c1 c2 c3 c4'
+  meshgrad:'bg paper intensity radius c1 c2 c3 c4',
+  lightbeam:'rays core wash guide angle spread sourceX sourceY coreColor tintColor',
+  relight:'rimAmt aoAmt angle rimWidth aoWrap desat rimColor aoColor',
+  printseal:'acutance radius grain inkFloor whiteClamp warmth',
+  monohalftone:'cell ramp shape screenAngle gradAngle startLoad endLoad bg ink paper',
+  knifetype:'text mode face fontCustom size splitPos splitAngle inkA inkB slabColor',
+  archline:'detail threshold minFade breathRadius focusX focusY bg ticks ink paper',
+  specimentag:'style axis code header meta w h paper ink accent',
+  inkwear:'amount mode scale lumaHigh streak paperInk',
+  acrylicframe:'shape wall refract gloss caustic w h glassColor',
+  guidearrow:'style thick x1 y1 x2 y2 gapStart gapEnd label color accent'
 };
 
 const a21Details=new Set();
 const a21Fine=new Set(['seed','phase','jitter','rough','grain','wear','fiber','chirp','fadeEdge','round','tracking']);
-const a21Pairs=[['x','y'],['cx','cy'],['dx','dy'],['ox','oy'],['rx','ry'],['vx','vy'],['offsetX','offsetY'],['shadowX','shadowY'],['x1','y1'],['x2','y2'],['x3','y3'],['x4','y4'],['w','h'],['width','height']];
+const a21Pairs=[['x','y'],['cx','cy'],['dx','dy'],['ox','oy'],['rx','ry'],['vx','vy'],['offsetX','offsetY'],['shadowX','shadowY'],['sourceX','sourceY'],['focusX','focusY'],['gapStart','gapEnd'],['x1','y1'],['x2','y2'],['x3','y3'],['x4','y4'],['w','h'],['width','height']];
 
 function a21ControlPlan(key,list,params={}){
   const primaryKeys=(a22BasicPrimary(key,params)||a21Primary[key])?.split(' ');
@@ -61,7 +71,7 @@ function a21ParamHtml(key,list,params){
 
 const a21FullTransform=new Set(('halftone linegraph hazard pointlineplane moire pixel lenticular screenink dotregister photohex stencilrepeat petalrepeat '+
   'softenedtitle phototypo depthheadline emblemfield nestedglyph modularletters pathwords copyflow inkoverlap wiremark ratioseries fragmenttile iconstats stretchhead offgrid ruleset windowplanes '+
-  'weatherform colorveil marklockup marksafe horizonstudy sanslevels silkfold formmorph hudreticle glyphgrid tonalmark brushgraft contactshade plantplates fontcollision datapost easeframes ambiguouscube reliefknob borderchain').split(' '));
+  'weatherform colorveil marklockup marksafe horizonstudy sanslevels silkfold formmorph hudreticle glyphgrid tonalmark brushgraft contactshade plantplates fontcollision datapost easeframes ambiguouscube reliefknob borderchain monohalftone specimentag guidearrow knifetype').split(' '));
 const a21ScaleOnly=new Set('reliefplates creviceshade risostencil surfacecallout'.split(' '));
 const a21PositionOnly=new Set('forecrop navquadrants foldstaples'.split(' '));
 function a21TransformHtml(L){

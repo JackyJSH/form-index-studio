@@ -1,0 +1,1356 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 2560,
+    "height": 3840,
+    "anchor": "center",
+    "fill": "solid-full",
+    "color": "#F4EFE6"
+  },
+  "layers": [
+    {
+      "key": "meshgrad",
+      "label": "美术纸光韵 · 310g 暖棉白极柔纸面呼吸明暗",
+      "opacity": 0.42,
+      "group": {
+        "id": "g01-paper",
+        "name": "01 310g 暖棉美术纸底与留白秩序"
+      },
+      "params": {
+        "bg": "paper",
+        "paper": "#F4EFE6",
+        "intensity": 0.24,
+        "radius": 0.92,
+        "c1": "#FAF7F1",
+        "x1": 0.22,
+        "y1": 0.14,
+        "r1": 0.9,
+        "c2": "#EFE7DA",
+        "x2": 0.86,
+        "y2": 0.88,
+        "r2": 0.82,
+        "c3": "#F6F2EA",
+        "x3": 0.16,
+        "y3": 0.84,
+        "r3": 0.86,
+        "c4": "#EDE5D6",
+        "x4": 0.84,
+        "y4": 0.18,
+        "r4": 0.78
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "卡片外细框 · 博物馆装帧极细内缩边线",
+      "opacity": 0.22,
+      "group": {
+        "id": "g01-paper",
+        "name": "01 310g 暖棉美术纸底与留白秩序"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.032,
+        "y": 0.022,
+        "w": 0.936,
+        "h": 0.956,
+        "fill": "0",
+        "thick": 0.001,
+        "color": "#5C6874",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#5C6874",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "画芯外细框 · 均匀留白呼吸内框线",
+      "opacity": 0.34,
+      "group": {
+        "id": "g02-art",
+        "name": "02 无损原画芯与美术馆内缩细框"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.066,
+        "y": 0.058,
+        "w": 0.868,
+        "h": 0.331531,
+        "fill": "0",
+        "thick": 0.0011,
+        "color": "#384B5F",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#384B5F",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "主画芯 · 沙海门列触鲸少女（1:1 完整无损原比例嵌入）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.075,
+        "y": 0.064,
+        "w": 0.85,
+        "h": 0.319531
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "shadow": {
+        "ao": 0.24,
+        "cast": 0.14,
+        "angle": 128,
+        "distance": 14,
+        "blur": 24,
+        "color": "#1e2630"
+      },
+      "group": {
+        "id": "g02-art",
+        "name": "02 无损原画芯与美术馆内缩细框"
+      },
+      "params": {}
+    },
+    {
+      "key": "elline",
+      "label": "刊头左细线 · CARTE POSTALE 引导细线",
+      "opacity": 0.32,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.215,
+        "y": 0.456,
+        "len": 0.185,
+        "ang": 0,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "刊头右细线 · CARTE POSTALE 引导细线",
+      "opacity": 0.32,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.785,
+        "y": 0.456,
+        "len": 0.185,
+        "ang": 0,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "法式刊头 · CARTE POSTALE 衬线刊头",
+      "opacity": 0.88,
+      "frame": {
+        "x": 0.28,
+        "y": 0.436,
+        "w": 0.44,
+        "h": 0.04
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "CARTE  POSTALE",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "geo",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#18304B",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.34,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "副刊眉 · 博物馆印制年份标识",
+      "opacity": 0.58,
+      "frame": {
+        "x": 0.24,
+        "y": 0.471,
+        "w": 0.52,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "ÉDITION DE MUSÉE  ·  ARCHIVE NO. 02",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.32,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#486077",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.22,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "中轴竖分线 · 寄语与收件区经典中分细线",
+      "opacity": 0.28,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.548,
+        "y": 0.728,
+        "len": 0.345,
+        "ang": 90,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "中文主标题 · 海来找她",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.075,
+        "y": 0.5364,
+        "w": 0.43,
+        "h": 0.0812
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "海来找她",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#18304B",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "英文副标题 · THE SEA CAME FOR HER",
+      "opacity": 0.72,
+      "frame": {
+        "x": 0.078,
+        "y": 0.602,
+        "w": 0.43,
+        "h": 0.028
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "THE SEA CAME FOR HER",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.36,
+        "face": "geo",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#486077",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.2,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "手写短诗寄语 · 实寄明信片诗意题句",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.078,
+        "y": 0.654,
+        "w": 0.44,
+        "h": 0.175
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "沙丘尽头第七道门，\n深海与满月在掌心停驻。\n此刻潮声很轻，\n寄给远方守望灯塔的你。",
+        "x": 0.02,
+        "y": 0.15,
+        "size": 0.112,
+        "face": "kai",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.78,
+        "color": "#1E3348",
+        "fontCustom": "演示悠然小楷",
+        "rotation": 0,
+        "tracking": 0.09,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.78,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "画内吸色 01 · 深海钴蓝 #173B64",
+      "opacity": 0.96,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.08,
+        "y": 0.858,
+        "w": 0.036,
+        "h": 0.013,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#173B64",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#173B64",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "画内吸色 02 · 潮汐水青 #4CA4C6",
+      "opacity": 0.96,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.128,
+        "y": 0.858,
+        "w": 0.036,
+        "h": 0.013,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#4CA4C6",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#4CA4C6",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "画内吸色 03 · 沙海暖金 #D4B483",
+      "opacity": 0.96,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.176,
+        "y": 0.858,
+        "w": 0.036,
+        "h": 0.013,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#D4B483",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#D4B483",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "编目尾注 · 纸克重与馆藏编号",
+      "opacity": 0.72,
+      "frame": {
+        "x": 0.078,
+        "y": 0.878,
+        "w": 0.45,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "COTTON 310G  ·  100×150 MM  ·  #173B64 / #4CA4C6 / #D4B483",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.31,
+        "face": "mono",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#3D5266",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.07,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "收件题签 · 远方观海人手写收件行",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.59,
+        "y": 0.758,
+        "w": 0.34,
+        "h": 0.038
+      },
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "text": "À  ·  远方观海人  收",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "kai",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#23384C",
+        "fontCustom": "演示悠然小楷",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "收件栏横线 01",
+      "opacity": 0.28,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.758,
+        "y": 0.799,
+        "len": 0.22,
+        "ang": 0,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "收件栏横线 02",
+      "opacity": 0.28,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.758,
+        "y": 0.844,
+        "len": 0.22,
+        "ang": 0,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "收件栏横线 03",
+      "opacity": 0.28,
+      "group": {
+        "id": "g03-typo",
+        "name": "03 法式明信片刊头、短诗寄语与三枚画内吸色"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.758,
+        "y": 0.889,
+        "len": 0.22,
+        "ang": 0,
+        "thick": 0.001,
+        "mode": "0",
+        "count": 2,
+        "color": "#486077",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#486077"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "邮票白纸底卡 · 物理接触影邮票纸背",
+      "opacity": 1,
+      "frame": {
+        "x": 0.726562,
+        "y": 0.555208,
+        "w": 0.185938,
+        "h": 0.167708
+      },
+      "shadow": {
+        "ao": 0.34,
+        "cast": 0.16,
+        "angle": 128,
+        "distance": 8,
+        "blur": 12,
+        "color": "#262d35"
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#FDFBF6",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#FDFBF6",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "邮票上缘真圆齿孔 · 1:1.84 均匀正圆半圆凹口",
+      "opacity": 1,
+      "frame": {
+        "x": 0.726562,
+        "y": 0.544271,
+        "w": 0.185938,
+        "h": 0.014583
+      },
+      "range": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.1357,
+        "mode": "1",
+        "color": "#F4EFE6",
+        "shape": "circle",
+        "gap": 0.5,
+        "outline": "0",
+        "endInk": "#F4EFE6",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "邮票下缘真圆齿孔 · 1:1.84 均匀正圆半圆凹口",
+      "opacity": 1,
+      "frame": {
+        "x": 0.726562,
+        "y": 0.719271,
+        "w": 0.185938,
+        "h": 0.014583
+      },
+      "range": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.5
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.1357,
+        "mode": "1",
+        "color": "#F4EFE6",
+        "shape": "circle",
+        "gap": 0.5,
+        "outline": "0",
+        "endInk": "#F4EFE6",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "邮票左缘真圆齿孔 · 1:1.84 均匀正圆半圆凹口",
+      "opacity": 1,
+      "frame": {
+        "x": 0.710156,
+        "y": 0.555208,
+        "w": 0.021875,
+        "h": 0.167708
+      },
+      "range": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 1
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.1357,
+        "mode": "1",
+        "color": "#F4EFE6",
+        "shape": "circle",
+        "gap": 0.5,
+        "outline": "0",
+        "endInk": "#F4EFE6",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "邮票右缘真圆齿孔 · 1:1.84 均匀正圆半圆凹口",
+      "opacity": 1,
+      "frame": {
+        "x": 0.907031,
+        "y": 0.555208,
+        "w": 0.021875,
+        "h": 0.167708
+      },
+      "range": {
+        "x": 0,
+        "y": 0,
+        "w": 0.5,
+        "h": 1
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.1357,
+        "mode": "1",
+        "color": "#F4EFE6",
+        "shape": "circle",
+        "gap": 0.5,
+        "outline": "0",
+        "endInk": "#F4EFE6",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "image",
+      "label": "邮票画芯 · 满月巨鲸与指尖涟漪（1:1 洁净裁切零杂边）",
+      "opacity": 0.97,
+      "frame": {
+        "x": 0.742062,
+        "y": 0.568708,
+        "w": 0.154938,
+        "h": 0.122208
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.064499,
+        "y": 0.032,
+        "w": 0.267001,
+        "h": 0.56
+      },
+      "border": {
+        "width": 1.5,
+        "color": "#264668"
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {}
+    },
+    {
+      "key": "bokashi",
+      "label": "邮资微暗角 · 80¢ 背后极柔渐隐深海微影（零硬边护字）",
+      "opacity": 0.44,
+      "range": {
+        "x": 0.742062,
+        "y": 0.568708,
+        "w": 0.088,
+        "h": 0.044,
+        "featherPx": 34
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "ink": "#0D243C",
+        "density": 0.68,
+        "angle": 135,
+        "edge": 0,
+        "fade": 0.72
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "邮票面值 · 80¢ 航空邮资活字",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.749062,
+        "y": 0.568308,
+        "w": 0.068,
+        "h": 0.0348
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "text": "80¢",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "geo",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#FDFBF4",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.07,
+        "shadowInk": "#0B1E33",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#0B1E33",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "邮票底铭 · AIRMAIL · POSTE",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.726562,
+        "y": 0.694917,
+        "w": 0.185938,
+        "h": 0.024
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "text": "AIRMAIL  ·  POSTE",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.31,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#18304B",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "圆形日戳外环 · POSTE MER 墨印外圈",
+      "opacity": 0.8,
+      "blend": "multiply",
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.60525,
+        "y": 0.608167,
+        "w": 0.1375,
+        "h": 0.091667,
+        "fill": "0",
+        "thick": 0.0024,
+        "color": "#1E344A",
+        "shape": "ellipse",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#1E344A",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "圆形日戳内环 · 邮戳双圈细环",
+      "opacity": 0.72,
+      "blend": "multiply",
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.637672,
+        "y": 0.629781,
+        "w": 0.072656,
+        "h": 0.048438,
+        "fill": "0",
+        "thick": 0.0014,
+        "color": "#1E344A",
+        "shape": "ellipse",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#1E344A",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "日戳上弦桥线 · 精确内圆弦长（0px 穿帮出头）",
+      "opacity": 0.72,
+      "blend": "multiply",
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.67087,
+        "y": 0.643263,
+        "len": 0.04191,
+        "ang": -11,
+        "thick": 0.0011,
+        "mode": "0",
+        "count": 2,
+        "color": "#1E344A",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#1E344A"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "日戳下弦桥线 · 精确内圆弦长（0px 穿帮出头）",
+      "opacity": 0.72,
+      "blend": "multiply",
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.67713,
+        "y": 0.664737,
+        "len": 0.04191,
+        "ang": -11,
+        "thick": 0.0011,
+        "mode": "0",
+        "count": 2,
+        "color": "#1E344A",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#1E344A"
+      }
+    },
+    {
+      "key": "pathwords",
+      "label": "日戳上弧环文 · P·O·S·T·E M·E·R 顺上圆环弧线弯曲贴环",
+      "opacity": 0.86,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.618479,
+        "y": 0.605336,
+        "w": 0.09375,
+        "h": 0.038021
+      },
+      "rotation": -11,
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "curve": 0.42,
+        "size": 0.14,
+        "title": "P | O | S | T | E | · | M | E | R",
+        "follow": "tangent",
+        "ink": "#1C3248"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "日戳中心日期 · 29·XII·2026",
+      "opacity": 0.88,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.618,
+        "y": 0.6445,
+        "w": 0.112,
+        "h": 0.019
+      },
+      "rotation": -11,
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "template": "custom",
+        "text": "29·XII·2026",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.33,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#192F45",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "pathwords",
+      "label": "日戳下弧环文 · D·U·N·E·S · 0·2 顺下圆环弧线弯曲贴环",
+      "opacity": 0.84,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.638654,
+        "y": 0.665154,
+        "w": 0.088281,
+        "h": 0.038021
+      },
+      "rotation": -11,
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "curve": -0.42,
+        "size": 0.135,
+        "title": "D | U | N | E | S | · | 0 | 2",
+        "follow": "tangent",
+        "ink": "#1C3248"
+      }
+    },
+    {
+      "key": "opwave",
+      "label": "正弦波浪消印戳 · 主油墨层（4道优雅邮局波浪实线自然淡出）",
+      "opacity": 0.84,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.734396,
+        "y": 0.605955,
+        "w": 0.125,
+        "h": 0.054688
+      },
+      "rotation": -11,
+      "range": {
+        "x": 0,
+        "y": 0.15,
+        "w": 0.9,
+        "h": 0.7,
+        "featherPx": 32
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "count": 6,
+        "frequency": 3,
+        "amp": 0.042,
+        "density": 1,
+        "weight": 0.009,
+        "ink": "#162A40"
+      }
+    },
+    {
+      "key": "opwave",
+      "label": "正弦波浪消印戳 · 压印增厚层（模拟实体橡胶戳压墨厚度）",
+      "opacity": 0.68,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.734507,
+        "y": 0.606339,
+        "w": 0.125,
+        "h": 0.054688
+      },
+      "rotation": -11,
+      "range": {
+        "x": 0,
+        "y": 0.15,
+        "w": 0.88,
+        "h": 0.7,
+        "featherPx": 32
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "count": 6,
+        "frequency": 3,
+        "amp": 0.042,
+        "density": 1,
+        "weight": 0.009,
+        "ink": "#162A40"
+      }
+    },
+    {
+      "key": "inkwear",
+      "label": "干墨咬纹 · 仅在浅色棉纸邮戳区吃进纸纤维（零伤蓝鲸票芯）",
+      "opacity": 0.72,
+      "blendIf": {
+        "target": "below",
+        "min": 0.56,
+        "max": 1,
+        "feather": 0.1
+      },
+      "range": {
+        "x": 0.588,
+        "y": 0.586,
+        "w": 0.16,
+        "h": 0.136,
+        "featherPx": 10
+      },
+      "group": {
+        "id": "g04-stamp",
+        "name": "04 真圆齿孔邮票 × 弧形环字日戳 × 正弦波浪消印"
+      },
+      "params": {
+        "amount": 0.58,
+        "mode": "paper",
+        "scale": 1.15,
+        "lumaHigh": 0.78,
+        "streak": 0.3,
+        "paperInk": "#F4EFE6",
+        "seed": 42
+      }
+    },
+    {
+      "key": "papergrain",
+      "label": "棉纸纤维 · 全幅 310g 暖棉美术纸质感统一",
+      "opacity": 0.42,
+      "group": {
+        "id": "g05-seal",
+        "name": "05 棉纸肌理与末级印刷封膜"
+      },
+      "params": {
+        "preset": "cotton",
+        "amount": 0.28,
+        "scale": 1.05,
+        "fiber": 0.48,
+        "warmth": 0.08,
+        "seed": 26
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "印刷封膜 · 末级 HighPass 矿石纸微锐封层",
+      "opacity": 0.42,
+      "group": {
+        "id": "g05-seal",
+        "name": "05 棉纸肌理与末级印刷封膜"
+      },
+      "params": {
+        "acutance": 0.36,
+        "radius": 1.4,
+        "grain": 0.14,
+        "inkFloor": 0.1,
+        "whiteClamp": 0.08,
+        "warmth": 0.04,
+        "seed": 64
+      }
+    }
+  ]
+}

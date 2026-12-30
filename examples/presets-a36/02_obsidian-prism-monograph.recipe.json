@@ -1,0 +1,1185 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 2700,
+    "height": 4000,
+    "anchor": "center",
+    "fill": "solid-full",
+    "color": "#070A14"
+  },
+  "base": {
+    "frame": {
+      "x": 0.198,
+      "y": 0.036,
+      "w": 0.745,
+      "h": 0.752
+    }
+  },
+  "layers": [
+    {
+      "key": "meshgrad",
+      "label": "黑曜石暗底 · 深邃天鹅绒黑曜石与冷靛星辉四锚空间",
+      "opacity": 1,
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "bg": "paper",
+        "paper": "#070A14",
+        "intensity": 0.46,
+        "radius": 0.88,
+        "c1": "#0E152B",
+        "x1": 0.22,
+        "y1": 0.16,
+        "r1": 0.8,
+        "c2": "#1E183F",
+        "x2": 0.62,
+        "y2": 0.34,
+        "r2": 0.74,
+        "c3": "#0A1022",
+        "x3": 0.18,
+        "y3": 0.84,
+        "r3": 0.76,
+        "c4": "#141D38",
+        "x4": 0.8,
+        "y4": 0.74,
+        "r4": 0.68
+      }
+    },
+    {
+      "key": "editgrid",
+      "label": "建筑栏格 · 美术馆纤细钛银暗底网格",
+      "opacity": 0.1,
+      "blend": "screen",
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "cols": 6,
+        "rows": 8,
+        "margin": 0.052,
+        "gutter": 0.14,
+        "fill": 0,
+        "ink": "#8AA6E6"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "斜光阶带 · 穿背冷紫银低调建筑斜切光面",
+      "opacity": 0.32,
+      "range": {
+        "x": 0.052,
+        "y": 0.054,
+        "w": 0.896,
+        "h": 0.748
+      },
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.12,
+        "y": 0.33,
+        "w": 0.98,
+        "h": 0.135,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#1E2854",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": -22,
+        "gradient": "linear",
+        "endInk": "#382464",
+        "gradientAngle": 10,
+        "feather": 0
+      }
+    },
+    {
+      "key": "orbitmandala",
+      "label": "星芒轨环 · 冠后精密银青同心建筑星轨",
+      "opacity": 0.3,
+      "blend": "screen",
+      "frame": {
+        "x": 0.31,
+        "y": 0.045,
+        "w": 0.56,
+        "h": 0.38
+      },
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "nodes": 8,
+        "bands": 4,
+        "spread": 0.31,
+        "ink": "#8CB8FF",
+        "mark": "#D49AF8"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "背景巨数 · 穿背建筑浮雕感斜体描边 09",
+      "opacity": 0.22,
+      "frame": {
+        "x": 0.28,
+        "y": 0.1,
+        "w": 0.64,
+        "h": 0.44
+      },
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "template": "custom",
+        "text": "09",
+        "x": 0.62,
+        "y": 0.52,
+        "size": 0.46,
+        "face": "geo",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.1,
+        "color": "#94B2FA",
+        "fontCustom": "Georgia",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "1",
+        "outline": "2",
+        "fit": "shrink",
+        "width": 0.9,
+        "strokeWidth": 0.012,
+        "strokeInk": "#A5C0FF",
+        "shadow": 0,
+        "shadowInk": "#070A14",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#A5C0FF",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "lightbeam",
+      "label": "展厅侧光 · 右上极克制冷月光棱镜体积光束",
+      "opacity": 0.24,
+      "blend": "screen",
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "rays": 0.46,
+        "core": 0.28,
+        "wash": 0.2,
+        "guide": 0.16,
+        "angle": 134,
+        "spread": 0.4,
+        "sourceX": 0.88,
+        "sourceY": -0.04,
+        "coreColor": "#EBF3FF",
+        "tintColor": "#9C92F5",
+        "seed": 29
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "主展框 · 美术馆纤细钛银画框（置于主体后令猫耳与靴底自然破框）",
+      "opacity": 0.48,
+      "group": {
+        "id": "g01-obsidian-stage",
+        "name": "01 深黑曜石冷钛建筑空间与星轨背景"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.052,
+        "y": 0.054,
+        "w": 0.896,
+        "h": 0.892,
+        "fill": "0",
+        "thick": 0.0012,
+        "color": "#90A8E0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#90A8E0",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "10MP 全彩主廓 · 夜展 09 完整全彩高清破框立绘（tol=12 零伤手掌 · 清净发卷白洞 + 双影）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.198,
+        "y": 0.036,
+        "w": 0.745,
+        "h": 0.752
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 12,
+        "feather": 1,
+        "decontaminate": 0.94,
+        "innerHoles": true
+      },
+      "shadow": {
+        "ao": 0.56,
+        "cast": 0.36,
+        "angle": 135,
+        "distance": 24,
+        "blur": 32,
+        "color": "#02040a"
+      },
+      "group": {
+        "id": "g02-hero-fullcolor",
+        "name": "02 10MP 全彩高清主体破框站立（40点多边形核保 + 画廊重打光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "image",
+      "label": "主体精准多边形核保 · 40点贴身护死双掌、银白机能服、过膝袜与战靴（0 发卷洞 · 0 尾缝洞）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.198,
+        "y": 0.036,
+        "w": 0.745,
+        "h": 0.752
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 9,
+        "feather": 0.9,
+        "decontaminate": 0.86
+      },
+      "range": {
+        "tool": "poly",
+        "nodes": [
+          {
+            "x": 0.305,
+            "y": 0.025
+          },
+          {
+            "x": 0.638,
+            "y": 0.025
+          },
+          {
+            "x": 0.662,
+            "y": 0.138
+          },
+          {
+            "x": 0.618,
+            "y": 0.245
+          },
+          {
+            "x": 0.64,
+            "y": 0.296
+          },
+          {
+            "x": 0.672,
+            "y": 0.268
+          },
+          {
+            "x": 0.728,
+            "y": 0.268
+          },
+          {
+            "x": 0.736,
+            "y": 0.312
+          },
+          {
+            "x": 0.732,
+            "y": 0.408
+          },
+          {
+            "x": 0.654,
+            "y": 0.425
+          },
+          {
+            "x": 0.688,
+            "y": 0.495
+          },
+          {
+            "x": 0.728,
+            "y": 0.565
+          },
+          {
+            "x": 0.66,
+            "y": 0.588
+          },
+          {
+            "x": 0.592,
+            "y": 0.588
+          },
+          {
+            "x": 0.556,
+            "y": 0.668
+          },
+          {
+            "x": 0.655,
+            "y": 0.742
+          },
+          {
+            "x": 0.744,
+            "y": 0.855
+          },
+          {
+            "x": 0.738,
+            "y": 0.986
+          },
+          {
+            "x": 0.592,
+            "y": 0.986
+          },
+          {
+            "x": 0.582,
+            "y": 0.78
+          },
+          {
+            "x": 0.514,
+            "y": 0.695
+          },
+          {
+            "x": 0.491,
+            "y": 0.695
+          },
+          {
+            "x": 0.491,
+            "y": 0.535
+          },
+          {
+            "x": 0.464,
+            "y": 0.535
+          },
+          {
+            "x": 0.464,
+            "y": 0.695
+          },
+          {
+            "x": 0.49,
+            "y": 0.78
+          },
+          {
+            "x": 0.546,
+            "y": 0.99
+          },
+          {
+            "x": 0.372,
+            "y": 0.99
+          },
+          {
+            "x": 0.365,
+            "y": 0.78
+          },
+          {
+            "x": 0.352,
+            "y": 0.602
+          },
+          {
+            "x": 0.282,
+            "y": 0.568
+          },
+          {
+            "x": 0.314,
+            "y": 0.485
+          },
+          {
+            "x": 0.354,
+            "y": 0.425
+          },
+          {
+            "x": 0.264,
+            "y": 0.408
+          },
+          {
+            "x": 0.258,
+            "y": 0.312
+          },
+          {
+            "x": 0.266,
+            "y": 0.268
+          },
+          {
+            "x": 0.322,
+            "y": 0.268
+          },
+          {
+            "x": 0.36,
+            "y": 0.296
+          },
+          {
+            "x": 0.382,
+            "y": 0.245
+          },
+          {
+            "x": 0.338,
+            "y": 0.138
+          }
+        ],
+        "featherPx": 2
+      },
+      "group": {
+        "id": "g02-hero-fullcolor",
+        "name": "02 10MP 全彩高清主体破框站立（40点多边形核保 + 画廊重打光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "relight",
+      "label": "画廊受光重整 · 右上冷月光银青轮廓光与深黑曜石 AO 融底",
+      "opacity": 0.34,
+      "maskBelow": true,
+      "range": {
+        "x": 0.198,
+        "y": 0.036,
+        "w": 0.745,
+        "h": 0.752,
+        "featherPx": 4
+      },
+      "group": {
+        "id": "g02-hero-fullcolor",
+        "name": "02 10MP 全彩高清主体破框站立（40点多边形核保 + 画廊重打光）"
+      },
+      "params": {
+        "rimAmt": 0.52,
+        "aoAmt": 0.24,
+        "angle": -44,
+        "rimWidth": 9,
+        "aoWrap": 0.3,
+        "desat": 0.03,
+        "rimColor": "#EBF4FF",
+        "aoColor": "#070B1A"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "窗 I 暗蓝绒底 · 深午夜蓝宝石珠宝托盘（独立微框零割裂）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.072,
+        "y": 0.104,
+        "w": 0.186,
+        "h": 0.132
+      },
+      "shadow": {
+        "ao": 0.52,
+        "cast": 0.28,
+        "angle": 135,
+        "distance": 14,
+        "blur": 20,
+        "color": "#02040a"
+      },
+      "border": {
+        "width": 1.6,
+        "color": "#A4BEFF"
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#0D152E",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#182246",
+        "gradientAngle": 135,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "工艺微距窗 I · 棱镜星形发夹 1:1 完整高定全彩微距（零畸变零切眼）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.072,
+        "y": 0.104,
+        "w": 0.186,
+        "h": 0.132
+      },
+      "fit": "cover",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 16,
+        "feather": 1,
+        "decontaminate": 0.9
+      },
+      "crop": {
+        "x": 0.53,
+        "y": 0.048,
+        "w": 0.156,
+        "h": 0.11
+      },
+      "border": {
+        "width": 1.6,
+        "color": "#A4BEFF"
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "窗 I 注记 · FIG.01 // PRISM HAIRCLIP",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.072,
+        "y": 0.242,
+        "w": 0.186,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.01 // PRISM CLIP",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#C8DAFF",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#070A14",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#A4BEFF",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "窗 II 暗蓝绒底 · 与窗 I 100% 统一深蓝宝石底托（消除发灰割裂）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.072,
+        "y": 0.588,
+        "w": 0.186,
+        "h": 0.148
+      },
+      "shadow": {
+        "ao": 0.52,
+        "cast": 0.28,
+        "angle": 135,
+        "distance": 14,
+        "blur": 20,
+        "color": "#02040a"
+      },
+      "border": {
+        "width": 1.6,
+        "color": "#A4BEFF"
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#0D152E",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#182246",
+        "gradientAngle": 135,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "工艺微距窗 II · 镭射机能腰挂与金属扣件 1:1 零畸变高锐全彩微距",
+      "opacity": 1,
+      "frame": {
+        "x": 0.072,
+        "y": 0.588,
+        "w": 0.186,
+        "h": 0.148
+      },
+      "fit": "cover",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 14,
+        "feather": 1,
+        "decontaminate": 0.9
+      },
+      "crop": {
+        "x": 0.545,
+        "y": 0.422,
+        "w": 0.196,
+        "h": 0.154
+      },
+      "border": {
+        "width": 1.6,
+        "color": "#A4BEFF"
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {}
+    },
+    {
+      "key": "archline",
+      "label": "窗 II 银线高光 · 极微弱滤色钛银棱线勾勒扣件结构（保持全彩通透）",
+      "mode": "layer",
+      "opacity": 0.24,
+      "blend": "screen",
+      "frame": {
+        "x": 0.072,
+        "y": 0.588,
+        "w": 0.186,
+        "h": 0.148
+      },
+      "crop": {
+        "x": 0.545,
+        "y": 0.422,
+        "w": 0.196,
+        "h": 0.154
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {
+        "detail": 0.54,
+        "threshold": 0.2,
+        "minFade": 0.72,
+        "breathRadius": 0.88,
+        "focusX": 0.5,
+        "focusY": 0.5,
+        "bg": "clear",
+        "ticks": "0",
+        "ink": "#B8D6FF",
+        "paper": "#0D152E"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "窗 II 注记 · FIG.02 // PRISM TASSET",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.072,
+        "y": 0.742,
+        "w": 0.186,
+        "h": 0.02
+      },
+      "group": {
+        "id": "g03-craft-plates",
+        "name": "03 左侧双联统一全彩高定珠宝微距窗（棱镜发夹 / 镭射机能腰挂）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.02 // PRISM TASSET",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#C8DAFF",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#070A14",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#A4BEFF",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "顶眉左 · 现代美术馆单页典藏刊头",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.052,
+        "y": 0.015,
+        "w": 0.52,
+        "h": 0.024
+      },
+      "group": {
+        "id": "g04-gallery-meta",
+        "name": "04 美术馆眉题、画内四色点与右上编目"
+      },
+      "params": {
+        "template": "custom",
+        "text": "NOCTURNE GALLERY  ·  OBSIDIAN PRISM MONOGRAPH",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#C8D7F8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.08,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#070A14",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#A4BEFF",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "palettebar",
+      "label": "色标 · 顶右四色银白紫棱画内色点",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.77,
+        "y": 0.012,
+        "w": 0.178,
+        "h": 0.03
+      },
+      "group": {
+        "id": "g04-gallery-meta",
+        "name": "04 美术馆眉题、画内四色点与右上编目"
+      },
+      "params": {
+        "auto": "0",
+        "style": "dots",
+        "axis": "h",
+        "showHex": "0",
+        "count": 4,
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.3,
+        "gap": 0.56,
+        "align": "2",
+        "colors": "#F5F7FE | #9D9BF0 | #C591EA | #222D54",
+        "labelInk": "#DCE6FF",
+        "stroke": 0.34
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "右上展签 · 暗夜画廊准确 10MP PNG 档案列（宽松避让右发尖 · 右侧中下保持纯粹暗黑曜石呼吸区）",
+      "opacity": 0.88,
+      "frame": {
+        "x": 0.764,
+        "y": 0.068,
+        "w": 0.172,
+        "h": 0.102
+      },
+      "group": {
+        "id": "g04-gallery-meta",
+        "name": "04 美术馆眉题、画内四色点与右上编目"
+      },
+      "params": {
+        "template": "custom",
+        "text": "NIGHT EXHIBITION 09\nSERIES // TITANIUM\nARCHIVE // 10MP PNG\nSCALE  // 2592×3878",
+        "x": 1,
+        "y": 0.12,
+        "size": 0.115,
+        "face": "mono",
+        "align": "2",
+        "bold": "0",
+        "lh": 1.65,
+        "color": "#C0D2F4",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#070A14",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#A4BEFF",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "printmarks",
+      "label": "定位标 · 钛银画廊四角纤细裁切标",
+      "opacity": 0.62,
+      "group": {
+        "id": "g04-gallery-meta",
+        "name": "04 美术馆眉题、画内四色点与右上编目"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.02,
+        "weight": 0.0012,
+        "ink": "#8CA6DE"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "台座基准线 · 战靴下方纤细钛银水平建筑基准线",
+      "opacity": 0.62,
+      "frame": {
+        "x": 0.068,
+        "y": 0.802,
+        "w": 0.864,
+        "h": 0.008
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 1,
+        "ang": 0,
+        "thick": 0.045,
+        "mode": "0",
+        "count": 4,
+        "color": "#8EA8E6",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#C591EA"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "英文主标题 · 舒展斜体高定衬线 Obsidian Prism",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.068,
+        "y": 0.816,
+        "w": 0.44,
+        "h": 0.046
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "Obsidian Prism",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.46,
+        "face": "geo",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.15,
+        "color": "#A8C4FF",
+        "fontCustom": "Georgia",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "1",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#03050C",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#C591EA",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "中文大主标 · 爱点风雅黑先锋建筑宽距排印 星芒夜展 · 银棱档案",
+      "opacity": 1,
+      "frame": {
+        "x": 0.068,
+        "y": 0.858,
+        "w": 0.58,
+        "h": 0.056
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "星芒夜展 · 银棱档案",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.48,
+        "face": "hei",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.15,
+        "color": "#F5F8FF",
+        "fontCustom": "爱点风雅黑",
+        "rotation": 0,
+        "tracking": 0.1,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0.018,
+        "shadowInk": "#03050C",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#9D9BF0",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "中文副题 · 猫啃网臻雅宋温润美术馆展陈铭文",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.068,
+        "y": 0.912,
+        "w": 0.64,
+        "h": 0.029
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "夜展零九机能单页画廊典藏  ·  全彩主体与棱镜星轨构图",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.45,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.2,
+        "color": "#CAD8F6",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#03050C",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#9D9BF0",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "elline",
+      "label": "右栏竖隔线 · 纤细钛银版次分割线",
+      "opacity": 0.48,
+      "frame": {
+        "x": 0.728,
+        "y": 0.822,
+        "w": 0.012,
+        "h": 0.108
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 0.96,
+        "ang": 90,
+        "thick": 0.045,
+        "mode": "0",
+        "count": 4,
+        "color": "#8EA8E6",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#C591EA"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "右栏版号 · 典雅衬线大号 No. 09",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.75,
+        "y": 0.818,
+        "w": 0.182,
+        "h": 0.068
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "No. 09",
+        "x": 1,
+        "y": 0.52,
+        "size": 0.48,
+        "face": "geo",
+        "align": "2",
+        "bold": "0",
+        "lh": 1.1,
+        "color": "#EEF3FF",
+        "fontCustom": "Georgia",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "1",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#03050C",
+        "vertical": "0",
+        "leading": 1.1,
+        "offsetShadow": 0,
+        "shadowColor": "#9D9BF0",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "右栏印记 · PLATE 02 / FULL-COLOR 10MP",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.75,
+        "y": 0.89,
+        "w": 0.182,
+        "h": 0.044
+      },
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "PLATE 02 // ARCHIVE\nFULL-COLOR 10MP",
+        "x": 1,
+        "y": 0.28,
+        "size": 0.24,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.48,
+        "color": "#B8C8EE",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#070A14",
+        "shadow": 0,
+        "shadowInk": "#03050C",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#9D9BF0",
+        "shadowX": 2,
+        "shadowY": 2
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "画廊封膜 · 末级深黑曜石银盐微粒与暗部压实",
+      "opacity": 0.48,
+      "group": {
+        "id": "g05-editorial-footer",
+        "name": "05 现代先锋中英排印台座与暗夜封膜（0 票签）"
+      },
+      "params": {
+        "acutance": 0.42,
+        "radius": 1.4,
+        "grain": 0.16,
+        "inkFloor": 0.06,
+        "whiteClamp": 0.08,
+        "warmth": -0.05,
+        "seed": 22
+      }
+    }
+  ]
+}

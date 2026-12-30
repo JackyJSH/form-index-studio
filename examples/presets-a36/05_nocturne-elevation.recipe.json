@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "layers": [
+    {
+      "key": "lightbeam",
+      "label": "丁达尔光束 · 顺左拱门主光轴滤色物理射线栈",
+      "opacity": 0.48,
+      "blend": "screen",
+      "group": {
+        "id": "g01-light",
+        "name": "01 物理丁达尔光束、护焦散景与羽化压底"
+      },
+      "params": {
+        "rays": 0.5,
+        "core": 0.35,
+        "wash": 0.24,
+        "guide": 0.18,
+        "angle": 44,
+        "spread": 0.34,
+        "sourceX": 0.25,
+        "sourceY": -0.06,
+        "coreColor": "#FFF6DB",
+        "tintColor": "#F0B646",
+        "seed": 52
+      }
+    },
+    {
+      "key": "lensblur",
+      "label": "护焦散景 · 保护浑天仪泉心锐利与边缘电影景深",
+      "opacity": 0.48,
+      "group": {
+        "id": "g01-light",
+        "name": "01 物理丁达尔光束、护焦散景与羽化压底"
+      },
+      "params": {
+        "focus": "radial",
+        "radius": 11,
+        "bokeh": 0.44,
+        "cx": 0.44,
+        "cy": 0.54,
+        "clearRadius": 0.36,
+        "falloff": 0.3,
+        "angle": 0
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "拭染压底 · 左上暗拱廊大羽化柔和托字底雾",
+      "opacity": 0.88,
+      "range": {
+        "x": 0,
+        "y": 0,
+        "w": 0.38,
+        "h": 0.68,
+        "featherPx": 140
+      },
+      "group": {
+        "id": "g01-light",
+        "name": "01 物理丁达尔光束、护焦散景与羽化压底"
+      },
+      "params": {
+        "ink": "#061114",
+        "density": 0.88,
+        "angle": 0,
+        "edge": 0.22,
+        "fade": 0.72
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "拭染补暗 · 左上挂灯亮区柔和衰减托亮字",
+      "opacity": 0.62,
+      "range": {
+        "x": 0,
+        "y": 0,
+        "w": 0.34,
+        "h": 0.56,
+        "featherPx": 120
+      },
+      "group": {
+        "id": "g01-light",
+        "name": "01 物理丁达尔光束、护焦散景与羽化压底"
+      },
+      "params": {
+        "ink": "#071418",
+        "density": 0.8,
+        "angle": 90,
+        "edge": 0.16,
+        "fade": 0.76
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "右缘托暗 · 为右侧立面高程标尺与右下材质条柔和压暗亮木箱",
+      "opacity": 0.86,
+      "range": {
+        "x": 0.72,
+        "y": 0.5,
+        "w": 0.28,
+        "h": 0.5,
+        "featherPx": 90
+      },
+      "group": {
+        "id": "g01-light",
+        "name": "01 物理丁达尔光束、护焦散景与羽化压底"
+      },
+      "params": {
+        "ink": "#061318",
+        "density": 0.86,
+        "angle": 180,
+        "edge": 0.28,
+        "fade": 0.72
+      }
+    },
+    {
+      "key": "editgrid",
+      "label": "测绘栏格 · 全幅极淡 Blend-If 高光避让建筑网格",
+      "opacity": 0.12,
+      "blendIf": {
+        "target": "below",
+        "min": 0.04,
+        "max": 0.54,
+        "feather": 0.16
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "cols": 12,
+        "rows": 6,
+        "margin": 0.032,
+        "gutter": 0.16,
+        "fill": 0,
+        "ink": "#DFC284"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "建筑展框 · 21:9 四周古铜金纤细内图框",
+      "opacity": 0.56,
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.024,
+        "y": 0.044,
+        "w": 0.952,
+        "h": 0.912,
+        "fill": "0",
+        "thick": 0.0011,
+        "color": "#E6C276",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#E6C276",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "测绘金线 · 纯粹金色斜引线锚定浑天仪与右侧铜版窗（零死像素废条）",
+      "opacity": 0.84,
+      "frame": {
+        "x": 0.545,
+        "y": 0.255,
+        "w": 0.23,
+        "h": 0.12
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 0.98,
+        "ang": -12,
+        "thick": 0.016,
+        "mode": "0",
+        "count": 4,
+        "color": "#F0CA7A",
+        "dash": "solid",
+        "cap": "round",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#F0CA7A"
+      }
+    },
+    {
+      "key": "cyanprint",
+      "label": "浑天仪测绘窗 · 墨绿×鎏金古铜浑天仪星环铜版蚀刻剖析图",
+      "mode": "layer",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.768,
+        "y": 0.072,
+        "w": 0.188,
+        "h": 0.442
+      },
+      "crop": {
+        "x": 0.34,
+        "y": 0.28,
+        "w": 0.24,
+        "h": 0.46
+      },
+      "shadow": {
+        "ao": 0.48,
+        "cast": 0.26,
+        "angle": 48,
+        "distance": 14,
+        "blur": 20,
+        "color": "#040e12"
+      },
+      "border": {
+        "width": 2,
+        "color": "#E9C474"
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "expose": 1.02,
+        "grain": 0.055,
+        "blue": "#0E292B",
+        "paper": "#F8E8BC"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "高程底条 · 浑天仪剖析窗底部加厚清晰深青栏",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.768,
+        "y": 0.456,
+        "w": 0.188,
+        "h": 0.058
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#07151A",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#07151A",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "高程注记 · 放大清晰版 FIG.05 // ARMILLARY +108M（预览 ≥10px）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.774,
+        "y": 0.46,
+        "w": 0.176,
+        "h": 0.05
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.05 // ARMILLARY +108M",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.42,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#FAE7B8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "标高标尺暗条 · 右侧纵向深青半透托字条（彻底防止撞木箱泛白）",
+      "opacity": 0.76,
+      "frame": {
+        "x": 0.902,
+        "y": 0.532,
+        "w": 0.054,
+        "h": 0.278
+      },
+      "border": {
+        "width": 1.2,
+        "color": "#D4B064"
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#07161B",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#07161B",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "立面高程尺 · 右侧高对比金色标高柱",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.905,
+        "y": 0.542,
+        "w": 0.046,
+        "h": 0.262
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "template": "custom",
+        "text": "+120M\n+108M\n+064M\n+032M\n+000M",
+        "x": 1,
+        "y": 0.12,
+        "size": 0.088,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 2.02,
+        "color": "#FAE4A8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#040E12",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printmarks",
+      "label": "标尺 · 四角暖金宽银幕定位十字",
+      "opacity": 0.72,
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 博物馆古铜金建筑测绘骨架与浑天仪详图"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.026,
+        "weight": 0.0016,
+        "ink": "#E8C276"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "史诗主标 · 左上柔暗拱廊香萃潮汐宋正体大题",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.044,
+        "y": 0.072,
+        "w": 0.265,
+        "h": 0.268
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "沉星水道\n金枝回声",
+        "x": 0,
+        "y": 0.26,
+        "size": 0.34,
+        "face": "sans",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.3,
+        "color": "#FCF6E8",
+        "fontCustom": "香萃潮汐宋 W40",
+        "rotation": 0,
+        "tracking": 0.1,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.85,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.024,
+        "shadowInk": "#050E11",
+        "vertical": "0",
+        "leading": 1.22,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elline",
+      "label": "光源细线 · 主副标间暖琥珀水平分割线",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.044,
+        "y": 0.354,
+        "w": 0.165,
+        "h": 0.024
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 1,
+        "ang": 0,
+        "thick": 0.075,
+        "mode": "0",
+        "count": 6,
+        "color": "#F4AC0A",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.043,
+        "density": 0.24,
+        "taper": 0,
+        "cross": 78,
+        "crossInk": "#a96952"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "左侧档案注记柱 · 清晰可读世界观建筑经纬铭文",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.044,
+        "y": 0.39,
+        "w": 0.215,
+        "h": 0.165
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "NOCTURNE ELEVATION · V\nARMILLARY CISTERN FOLIO\nSOLAR AXIS : 44° NORTH\nDATUM : +108.0M VAULT",
+        "x": 0,
+        "y": 0.16,
+        "size": 0.145,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.65,
+        "color": "#F7EFE0",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.02,
+        "shadowInk": "#050E11",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "材质归类头 · 放大至 9px 清晰右对齐标头（抗视频压缩）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.692,
+        "y": 0.818,
+        "w": 0.264,
+        "h": 0.048
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "MATERIAL // MOSS · BRONZE · SOLAR",
+        "x": 1,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#F8E3A6",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.98,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.03,
+        "shadowInk": "#040E12",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "palettebar",
+      "label": "材质色条 · 右下严格右齐 x=1222 基准线的四材质宽色块",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.72,
+        "y": 0.866,
+        "w": 0.236,
+        "h": 0.036
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "auto": "1",
+        "style": "swatches",
+        "axis": "h",
+        "showHex": "0",
+        "count": 4,
+        "x": 1,
+        "y": 0.5,
+        "size": 0.36,
+        "gap": 0.36,
+        "align": "2",
+        "colors": "#2A434A | #725D46 | #A77746 | #E3CE8A",
+        "labelInk": "#FAF0D6",
+        "stroke": 0.65
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "色值清晰行 · 放大至 9px 清晰右齐十六进制材质码",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.692,
+        "y": 0.906,
+        "w": 0.264,
+        "h": 0.044
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "2A434A · 725D46 · A77746 · E3CE8A",
+        "x": 1,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#FCF2D8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.98,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.03,
+        "shadowInk": "#040E12",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "电影封膜 · 末级高反差银盐颗粒与油墨抬黑",
+      "opacity": 0.54,
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、清晰材质条与电影封膜"
+      },
+      "params": {
+        "acutance": 0.44,
+        "radius": 1.6,
+        "grain": 0.18,
+        "inkFloor": 0.12,
+        "whiteClamp": 0.1,
+        "warmth": 0.08,
+        "seed": 55
+      }
+    }
+  ]
+}

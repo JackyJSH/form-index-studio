@@ -17,7 +17,8 @@ const effectFiles = [
   ...['print','pattern','layout'].map(group => 'effects-a17-' + group + '.js'),
   ...['image','form','layout','finish'].map(group => 'effects-a19-' + group + '.js'),
   ...['image','form'].map(group => 'effects-a20-' + group + '.js'),
-  'effects-a35.js'
+  'effects-a35.js',
+  'effects-a36.js'
 ];
 const a10Sources = effectFiles.map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n');
 const refs = JSON.parse(fs.readFileSync(path.join(repoRoot, 'data/technique-refs.json'), 'utf8'));
@@ -25,7 +26,7 @@ const pictures = 0;
 let s=fs.readFileSync(path.join(root,'baseline-v0.5.html'),'utf8');
 const marker='  /* ============ 效果器联动外观（随激活的效果叠加） ============ */';
 const a=s.indexOf(marker),b=s.indexOf('</style>',a);if(a<0||b<0)throw Error('Missing CSS marker');
-s=s.slice(0,a)+fs.readFileSync(path.join(root,'branch.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a2.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a8.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a11.css'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'ui-a12.css'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-a12.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a13.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a15.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a16.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a18.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a21.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a22.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'presets-a23.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a25.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a26.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a27.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a29.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a32.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a33.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a34.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a35.css'),'utf8')+'\n'+s.slice(b);
+s=s.slice(0,a)+fs.readFileSync(path.join(root,'branch.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a2.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a8.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a11.css'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'ui-a12.css'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-a12.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a13.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a15.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a16.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a18.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a21.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a22.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'presets-a23.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a25.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a26.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a27.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a29.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a32.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a33.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a34.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a35.css'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a36.css'),'utf8')+'\n'+s.slice(b);
 s=s.replace("mode: 'layer',                       // 'layer' = 独立图层框 / 'filter' = 整幅滤镜（跟随原图）", "mode: defaultLayerMode(k),");
 s=s.replace("L.mask = false; L.mode = 'layer';", "L.mask = false; setLayerMode(L,defaultLayerMode(L.key));");
 s=s.replace("t === 'layer' ? LAYER_DEFAULTS[k] : (E.params.find", "t === 'layer' ? (k === 'mode' ? defaultLayerMode(L.key) : LAYER_DEFAULTS[k]) : (E.params.find");
@@ -44,8 +45,8 @@ s=s.replace('const k1 = clamp((t - f1)*P1 + .5, 0, 1), k2 = clamp((t - f2)*P2 + 
  'const edge=p.fadeEdge?clamp(Math.min(x,w-1-x,y,h-1-y)/(periodScale*p.fadeEdge),0,1):1;\n      const fade=edge*edge*(3-2*edge);\n      const k1 = clamp((t - f1)*P1 + .5, 0, 1)*fade, k2 = clamp((t - f2)*P2 + .5, 0, 1)*fade;');
 const inject=['effects-a2.js','basics-a3.js','effects-a4.js','effects-a5.js','effects-a6.js','image-a7.js','effects-a9.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n')+'\n'+a10Sources+'\n'+fs.readFileSync(path.join(root,'controls-a21.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'basics-a22.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'basics-a35.js'),'utf8');
 s=s.replace('const '+String.fromCharCode(36)+' = s => document.querySelector(s);',inject+'\nconst '+String.fromCharCode(36)+' = s => document.querySelector(s);');
-s=s.replace('<title>FORM INDEX STUDIO v0.5 · 形态索引工作台</title>','<title>FORM INDEX STUDIO · EDITORIAL A35</title>');
-s=s.replace('<span class="ver">V0.5</span>','<span class="ver">EDITORIAL A35</span><span id="branchStatus"></span>');
+s=s.replace('<title>FORM INDEX STUDIO v0.5 · 形态索引工作台</title>','<title>FORM INDEX STUDIO · EDITORIAL A36</title>');
+s=s.replace('<span class="ver">V0.5</span>','<span class="ver">EDITORIAL A36</span><span id="branchStatus"></span>');
 s=s.replace(
   "  srcZoom: 1, srcX: .5, srcY: .5, fxZoom: 1, fxX: 0, fxY: 0,",
   "  srcZoom: 1, srcX: .5, srcY: .5, fit: 'stretch', fxZoom: 1, fxX: 0, fxY: 0,"
@@ -71,7 +72,7 @@ function replaceBlock(start,end,text){
  const a=s.indexOf(start),b=s.indexOf(end,a);if(a<0||b<0)throw Error('Missing A7 block '+start);
  s=s.slice(0,a)+text+'\n\n'+s.slice(b);
 }
-replaceBlock('function renderTo(ctx, W, H, tag) {','function render() {',['geometry-a13.js','range-a11.js','mask-a26.js','rotation-a14.js','cutout-a35.js','transforms-a27.js','preview-cache-a28.js','performance-a30.js','core-a7.js'].map(file=>fs.readFileSync(path.join(root,file),'utf8')).join('\n'));
+replaceBlock('function renderTo(ctx, W, H, tag) {','function render() {',['geometry-a13.js','range-a11.js','mask-a26.js','rotation-a14.js','cutout-a35.js','transforms-a27.js','preview-cache-a28.js','performance-a30.js','compositing-a36.js','core-a7.js'].map(file=>fs.readFileSync(path.join(root,file),'utf8')).join('\n'));
 replaceBlock('function loadFile(filesIn) {','function loadUrl(u)', '');
 s=s.replace('const W0 = img.naturalWidth, H0 = img.naturalHeight;','const W0 = docSize().w, H0 = docSize().h;');
 s=s.replace('const W = img.naturalWidth, H = img.naturalHeight;','const W = docSize().w, H = docSize().h;');
@@ -94,7 +95,7 @@ s=s.replace('width=device-width,initial-scale=1','width=device-width,initial-sca
 replaceBlock('function syncChips() {','function loadUrl(u)', 'function syncChips() {}');
 s=s.replace('const put = (k, v, t) => { if (t === \'layer\') L[k] = v; else L.p[k] = v; };',
   'const put = (k, v, t) => { if (t !== \'layer\') L.p[k] = v; else if (k === \'mode\') setLayerMode(L,v); else L[k] = v; };');
-s=s.replace('L.p = JSON.parse(JSON.stringify(src.p));','L.p = JSON.parse(JSON.stringify(src.p)); L.range = copyRange(src.range); L.crop = src.crop ? {...src.crop} : null; L.cutout = src.cutout ? {...src.cutout} : null; L.border = src.border ? {...src.border} : null; L.label = src.label; L.materialTransform = src.materialTransform ? {...src.materialTransform} : undefined; L.effectTransform = src.effectTransform ? {...src.effectTransform} : undefined;');
+s=s.replace('L.p = JSON.parse(JSON.stringify(src.p));','L.p = JSON.parse(JSON.stringify(src.p)); L.range = copyRange(src.range); L.crop = src.crop ? {...src.crop} : null; L.cutout = src.cutout ? {...src.cutout} : null; L.shadow = src.shadow ? {...src.shadow} : null; L.blendIf = src.blendIf ? {...src.blendIf} : null; L.border = src.border ? {...src.border} : null; L.label = src.label; L.materialTransform = src.materialTransform ? {...src.materialTransform} : undefined; L.effectTransform = src.effectTransform ? {...src.effectTransform} : undefined;');
 s=s.replace('if (doBase) BASE = { x: 0, y: 0, w: 1, h: 1 };','if (doBase) BASE = { x: 0, y: 0, w: 1, h: 1, range: BASE.range, cutout: BASE.cutout };');
 s=s.replace('覆盖当前画布，无独立图片框。','默认覆盖整幅画布，可用「作用范围」绘制局部区域。');
 s=s.replace("L.mask = false; L.mode = 'layer';", "L.mask = false; setLayerMode(L,'layer');");
@@ -178,15 +179,15 @@ const bodyScriptIdx=s.indexOf('<script>\nwindow.onerror')>=0?s.indexOf('<script>
 const bodyOpenIdx=s.indexOf('<body>');
 if(!headMatch||bodyOpenIdx<0||bodyScriptIdx<0)throw Error('Cannot extract clean template skeleton');
 const cleanTemplate={
-  headHtml:headMatch[1],
+  headMeta:'<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">',
   bodyHtml:s.slice(bodyOpenIdx+'<body>'.length,bodyScriptIdx).trim()
 };
 s=s.slice(0,bodyScriptIdx)+'<script data-fi-core>\nwindow.__FI_CLEAN_TEMPLATE__='+JSON.stringify(cleanTemplate).replaceAll('<','\\u003c')+';\n</script>\n<script data-fi-core>'+s.slice(bodyScriptIdx+'<script>'.length);
 
 const aiGuide=vm.runInNewContext(fs.readFileSync(path.join(root,'ai-guide-a34.js'),'utf8')+'\nA34_AI_GUIDE;');
-const expectedPlaybooks=['sandwich-archive','asymmetric-contact-proof','nocturne-elevation','cyber-specimen-hud','gallery-vandal-exhibit'];
-if(!aiGuide||aiGuide.edition!=='A35'||JSON.stringify((aiGuide.playbooks||[]).map(p=>p.id))!==JSON.stringify(expectedPlaybooks)){
-  throw Error('Invalid A35 AI guide playbooks list');
+const expectedPlaybooks=['sandwich-archive','ariiol-blueprint-slice','asymmetric-contact-proof','nocturne-elevation','cyber-specimen-hud','gallery-vandal-exhibit'];
+if(!aiGuide||aiGuide.edition!=='A36'||JSON.stringify((aiGuide.playbooks||[]).map(p=>p.id))!==JSON.stringify(expectedPlaybooks)){
+  throw Error('Invalid A36 AI guide playbooks list');
 }
 for(const pb of aiGuide.playbooks){
   for(const grp of pb.groupsSkeleton||[]){
@@ -198,10 +199,10 @@ for(const pb of aiGuide.playbooks){
 const aiGuideJson=JSON.stringify(aiGuide).replaceAll('<','\\u003c');
 const aiGuideTag='\n<script id="fi-ai-guide" type="application/json" data-fi-core>\n'+aiGuideJson+'\n</script>';
 const aiGuideBytes=Buffer.byteLength(aiGuideTag,'utf8');
-if(aiGuideBytes>25*1024)throw Error('A35 #fi-ai-guide exceeds 25 KB hard budget: '+aiGuideBytes+' bytes');
+if(aiGuideBytes>25*1024)throw Error('A36 #fi-ai-guide exceeds 25 KB hard budget: '+aiGuideBytes+' bytes');
 
 const demoAssets='\n<script data-fi-demo-assets>\nconst BRANCH_REFS='+JSON.stringify(refs).replaceAll('<','\\u003c')+';\nwindow.__FI_BRANCH_REFS__=BRANCH_REFS;\n</script>';
-const addon='\n<script data-fi-core>\nwindow.__FI_BRANCH_REFS__=window.__FI_BRANCH_REFS__||{};\n'+fs.readFileSync(path.join(root,'branch.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a2.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a7.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a8.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a11.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'ui-a12.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-core-a12.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-presets-a12.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'presets-a23.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'strip-export-a24.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'collage-ui-a12.js'),'utf8')+'\n'+['history-a13.js','transforms-ui-a27.js','rotation-ui-a14.js','ui-a13.js','ui-a15.js','ui-a18.js','groups-a21.js','ui-a22.js','canvas-a25.js','canvas-ui-a25.js','aliases-a32.js','performance-a32.js','ui-a32.js','automation-a32.js','ui-a33.js','ui-a34.js','ui-a35.js'].map(file=>fs.readFileSync(path.join(root,file),'utf8')).join('\n')+'\n</script>\n';
+const addon='\n<script data-fi-core>\nwindow.__FI_BRANCH_REFS__=window.__FI_BRANCH_REFS__||{};\n'+fs.readFileSync(path.join(root,'branch.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a2.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a7.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a8.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'ui-a11.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'ui-a12.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-core-a12.js'),'utf8')+String.fromCharCode(10)+fs.readFileSync(path.join(root,'collage-presets-a12.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'presets-a23.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'strip-export-a24.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'collage-ui-a12.js'),'utf8')+'\n'+['history-a13.js','transforms-ui-a27.js','rotation-ui-a14.js','ui-a13.js','ui-a15.js','ui-a18.js','groups-a21.js','ui-a22.js','canvas-a25.js','canvas-ui-a25.js','aliases-a32.js','performance-a32.js','ui-a32.js','automation-a32.js','ui-a33.js','ui-a34.js','ui-a35.js','ui-a36.js'].map(file=>fs.readFileSync(path.join(root,file),'utf8')).join('\n')+'\n</script>\n';
 s=s.replace('</body>',aiGuideTag+demoAssets+addon+'</body>');
 for(const m of s.matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/g)){
   if(/\btype=["']application\/json["']/i.test(m[1]||''))JSON.parse(m[2]);
@@ -248,17 +249,17 @@ const staticCatalog=vm.runInNewContext(
         }))
       };
     });
-    return { edition: 'A35', count: effects.length, blends, aiGuide, effects };
+    return { edition: 'A36', count: effects.length, blends, aiGuide, effects };
   })();
   `,
   { localStorage: { getItem: () => null }, BRANCH_REFS: refs, aiGuide }
 );
 
-fs.writeFileSync(path.join(distDir, 'form-index-studio-a35.html'), s);
-fs.writeFileSync(path.join(distDir, 'form-index-catalog-a35.json'), JSON.stringify(staticCatalog) + '\n');
+fs.writeFileSync(path.join(distDir, 'form-index-studio-a36.html'), s);
+fs.writeFileSync(path.join(distDir, 'form-index-catalog-a36.json'), JSON.stringify(staticCatalog) + '\n');
 fs.writeFileSync(path.join(docsDir, 'index.html'), s);
 console.log(JSON.stringify({
-  edition: 'A35',
+  edition: 'A36',
   terms: Object.keys(refs).length,
   catalog: staticCatalog.count,
   blends: staticCatalog.blends.length,

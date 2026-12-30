@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "layers": [
+    {
+      "key": "lightbeam",
+      "label": "星仪光束 · 顺左后金色星仪光轴极克制丁达尔柔光",
+      "opacity": 0.22,
+      "blend": "screen",
+      "blendIf": {
+        "target": "below",
+        "min": 0,
+        "max": 0.78,
+        "feather": 0.16
+      },
+      "group": {
+        "id": "g01-atmo",
+        "name": "01 星仪光轴丁达尔与底部高羽化暗夜字底"
+      },
+      "params": {
+        "rays": 0.34,
+        "core": 0.16,
+        "wash": 0.14,
+        "guide": 0.08,
+        "angle": 36,
+        "spread": 0.42,
+        "sourceX": 0.24,
+        "sourceY": 0.12,
+        "coreColor": "#FFF4DA",
+        "tintColor": "#7FA8F8",
+        "seed": 36
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "底缘暗夜羽化 · 底部局部柔和暗靛渐变稳住字底反差",
+      "opacity": 0.86,
+      "range": {
+        "x": 0,
+        "y": 0.56,
+        "w": 1,
+        "h": 0.44,
+        "featherPx": 80
+      },
+      "group": {
+        "id": "g01-atmo",
+        "name": "01 星仪光轴丁达尔与底部高羽化暗夜字底"
+      },
+      "params": {
+        "ink": "#070B18",
+        "density": 0.84,
+        "angle": 270,
+        "edge": 0.02,
+        "fade": 0.44
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "左下字底加强 · 局部左下角斜羽化星夜压底（零伤白衣与星仪球）",
+      "opacity": 0.88,
+      "range": {
+        "x": 0,
+        "y": 0.56,
+        "w": 0.53,
+        "h": 0.44,
+        "featherPx": 105
+      },
+      "group": {
+        "id": "g01-atmo",
+        "name": "01 星仪光轴丁达尔与底部高羽化暗夜字底"
+      },
+      "params": {
+        "ink": "#050814",
+        "density": 0.88,
+        "angle": 322,
+        "edge": 0.05,
+        "fade": 0.58
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "职业菱形外框 · 极简纯平面术师星仪菱徽",
+      "opacity": 0.95,
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.044,
+        "y": 0.648,
+        "w": 0.028,
+        "h": 0.05,
+        "fill": "0",
+        "thick": 0.0019,
+        "color": "#F0CE7E",
+        "shape": "diamond",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#F0CE7E",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "职业菱形内核 · 香槟金星核点缀",
+      "opacity": 0.98,
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.053,
+        "y": 0.664,
+        "w": 0.01,
+        "h": 0.018,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#F0CE7E",
+        "shape": "diamond",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#F0CE7E",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "六星金芒星徽 · 六颗锐利纯平面香槟金星",
+      "opacity": 1,
+      "frame": {
+        "x": 0.08,
+        "y": 0.6265,
+        "w": 0.3,
+        "h": 0.069
+      },
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "★ ★ ★ ★ ★ ★",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#F0CE7E",
+        "fontCustom": "猫啃网臻雅宋",
+        "rotation": 0,
+        "tracking": 0.15,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.08,
+        "shadowInk": "#080D1F",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#080D1F",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "精英阶段二标 · ELITE II // 精英阶段二 · CASTER · STARWEAVER",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.08,
+        "y": 0.6806,
+        "w": 0.45,
+        "h": 0.0408
+      },
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "ELITE II // 精英阶段二 · CASTER · STARWEAVER",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "sans",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#E2ECFF",
+        "fontCustom": "爱点风雅黑",
+        "rotation": 0,
+        "tracking": 0.16,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.07,
+        "shadowInk": "#050916",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#050916",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "干员英文大代号 · AST（高定笔直锐利古典衬线阔距主标）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.039,
+        "y": 0.6461,
+        "w": 0.21,
+        "h": 0.2838
+      },
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "AST",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "geo",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#F6F8FF",
+        "fontCustom": "香萃潮汐宋 W40",
+        "rotation": 0,
+        "tracking": 0.18,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.06,
+        "shadowInk": "#040814",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#040814",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "代号分隔竖金线 · AST 与中文名号之间的精致竖线",
+      "opacity": 0.72,
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.232,
+        "y": 0.794,
+        "len": 0.038,
+        "ang": 90,
+        "thick": 0.0014,
+        "mode": "0",
+        "count": 2,
+        "color": "#D8B86E",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#D8B86E"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "干员中文名号 · 阿斯特 · 奇美拉观测者（紧实平衡字距）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.248,
+        "y": 0.7588,
+        "w": 0.34,
+        "h": 0.0784
+      },
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "阿斯特 · 奇美拉观测者",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#F3E4C2",
+        "fontCustom": "香萃潮汐宋 W40",
+        "rotation": 0,
+        "tracking": 0.11,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.06,
+        "shadowInk": "#040814",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#040814",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "主标金色前导细线 · 锚定视觉基线",
+      "opacity": 0.95,
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.088,
+        "y": 0.864,
+        "len": 0.088,
+        "ang": 0,
+        "thick": 0.0024,
+        "mode": "0",
+        "count": 2,
+        "color": "#F0CE7E",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#F0CE7E"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "主标冰银延伸细线 · 极细高定横轴",
+      "opacity": 0.54,
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.285,
+        "y": 0.864,
+        "len": 0.306,
+        "ang": 0,
+        "thick": 0.0011,
+        "mode": "0",
+        "count": 2,
+        "color": "#C6D3EA",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#C6D3EA"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "干员精炼档案码 · 六星术师与观测台档案号（去重精炼）",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.042,
+        "y": 0.882,
+        "w": 0.5,
+        "h": 0.034
+      },
+      "group": {
+        "id": "g02-anchor",
+        "name": "02 左下六星精二主锚点（星徽/职业标/双语代号）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "六星术师  |  OP-ARC-06  //  CHIMERA OBSERVATORY · FILE 06",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "sans",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#DCE6F8",
+        "fontCustom": "爱点风雅黑",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.06,
+        "shadowInk": "#040814",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#040814",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "右缘局部字垫 · 极窄右中下羽化暗带护住竖排语音可读性",
+      "opacity": 0.74,
+      "range": {
+        "x": 0.865,
+        "y": 0.36,
+        "w": 0.135,
+        "h": 0.56,
+        "featherPx": 72
+      },
+      "group": {
+        "id": "g03-quote",
+        "name": "03 右侧极克制竖排晋升语音与观测细线"
+      },
+      "params": {
+        "ink": "#060A16",
+        "density": 0.82,
+        "angle": 180,
+        "edge": 0.03,
+        "fade": 0.58
+      }
+    },
+    {
+      "key": "elline",
+      "label": "星轨竖向刻线 · 单侧呼应极细观测标线",
+      "opacity": 0.68,
+      "group": {
+        "id": "g03-quote",
+        "name": "03 右侧极克制竖排晋升语音与观测细线"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.956,
+        "y": 0.648,
+        "len": 0.24,
+        "ang": 90,
+        "thick": 0.0012,
+        "mode": "0",
+        "count": 2,
+        "color": "#D8B86E",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#D8B86E"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "刻线星锚点 · 极简金菱终标",
+      "opacity": 0.95,
+      "group": {
+        "id": "g03-quote",
+        "name": "03 右侧极克制竖排晋升语音与观测细线"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.956,
+        "y": 0.415,
+        "r": 0.0058,
+        "mode": "0",
+        "color": "#F0CE7E",
+        "shape": "diamond",
+        "gap": 0.08,
+        "outline": "0",
+        "endInk": "#F0CE7E",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 0.8,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "精二晋升语音 · 竖排单侧极克制台词（完整14字轻柔微影）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.902,
+        "y": 0.39,
+        "w": 0.048,
+        "h": 0.52
+      },
+      "group": {
+        "id": "g03-quote",
+        "name": "03 右侧极克制竖排晋升语音与观测细线"
+      },
+      "params": {
+        "template": "custom",
+        "text": "星轨既定，龙翼之下皆为观测域。",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.045,
+        "face": "song",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#F4F7FF",
+        "fontCustom": "香萃潮汐宋 W40",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0.042,
+        "shadowInk": "#040814",
+        "vertical": "1",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#040814",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "高定封膜 · 末级轻锐化与暗部统一",
+      "opacity": 0.36,
+      "group": {
+        "id": "g04-seal",
+        "name": "04 末级高定封膜"
+      },
+      "params": {
+        "acutance": 0.34,
+        "radius": 1.3,
+        "grain": 0.1,
+        "inkFloor": 0.08,
+        "whiteClamp": 0.06,
+        "warmth": 0.02,
+        "seed": 36
+      }
+    }
+  ]
+}

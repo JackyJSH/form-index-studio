@@ -1,15 +1,16 @@
-# Changelog · FORM INDEX STUDIO 演进全史（A04 → A35）
+# Changelog · FORM INDEX STUDIO 演进全史（A04 → A36）
 
-本项目自 `v0.5` 起步，历经 **32 轮完整迭代（A04 → A35）**，从单页 Canvas 2D 滤镜实验一路演进为「人类可双击离线精修 + AI 可毫秒查词/批量跑配方交付轻量化可续改四件套」的零依赖多图层平面后期工作台。
+本项目自 `v0.5` 起步，历经 **33 轮完整迭代（A04 → A36）**，从单页 Canvas 2D 滤镜实验一路演进为「人类可双击离线精修 + AI 可毫秒查词/批量跑配方交付轻量化可续改四件套」的零依赖多图层平面后期工作台。
 
 每一轮的详细变更说明与验证记录完整保存于 [`docs/changelogs/`](docs/changelogs/)。
 
 ---
 
-## 核心里程碑速览（A31 → A35）
+## 核心里程碑速览（A31 → A36）
 
 | 版本 | 主题 | 关键突破 | 详细日志 |
 | --- | --- | --- | --- |
+| **A36** | **200 项效果里程碑：实体物理光线栈 + 双重投影 + Blend-If + 内嵌字体 + 导演遥测** | 效果库跨入 **`200` 项**整百里程碑；新增 `lightbeam` / `relight` / `printseal` / `monohalftone` / `knifetype` / `archline` / `specimentag` / `inkwear` / `acrylicframe` / `guidearrow` 10 项实体合成与先锋平面效果；底层新增 `layer.shadow` 双重物理投影、`layer.blendIf` 亮度穿透、CLI `--font` 离线字体内嵌与 `audit` 四维 QA 遥测；工作台新增画布智能磁吸对齐线、一键对齐与 `Ctrl+D` 复制层；`#fi-ai-guide` 升至 **6 套路数**（新增 `ariiol-blueprint-slice`） | [change-A36.md](docs/changelogs/change-A36.md) |
 | **A35** | **零依赖去白底抠图 + 专业排印 + 自动色卡 + 3 项实体质感** | 效果库扩至 **190 项**；新增四边连通域透明去白底 `cutout`（防误挖白衣/白丝/眼白 + 柔羽 + 反混去白晕）；`eltext` 支持东方右→左竖排、`leading` 行距与单层硬边色偏微影；新增 `palettebar` 画内自动吸色色标条与 `papergrain` / `lensblur` / `meshgrad`；自动化回归 `102/102` 全绿 | [change-A35.md](docs/changelogs/change-A35.md) |
 | **A34** | **内置 5 套 AI 设计预设路数与自发现规范** | 将 7 组跨风格实战沉淀为 `<script id="fi-ai-guide">`（`<19 KiB`），内置 4 步视觉诊断 + 6 条红线 + 5 套高完成度设计路数（`sandwich-archive`、`asymmetric-contact-proof`、`nocturne-elevation`、`cyber-specimen-hud`、`gallery-vandal-exhibit`），支持纯 Node `<200ms` 毫秒查询 `guide` / `playbooks` | [change-A34.md](docs/changelogs/change-A34.md) |
 | **A33** | **34 层高压实战根治与 76.9% 极速瘦身** | `exportEditableHTML()` 剥离演示死重使交付包减重 **76.9%**；左下角标 0 遮挡；左栏全高滚动 + 分组一键收展；128 MP 多检查点前缀缓存将 34 层顶层连拖压至 `45 ms/步`；新增 `canvas.fill: "solid-full"`、`fit: "cover"|"contain"`、11 种混合模式与局部滤镜原生 `border` | [change-A33.md](docs/changelogs/change-A33.md) |
@@ -18,10 +19,11 @@
 
 ---
 
-## 完整 32 代演进明细（A04 → A35）
+## 完整 33 代演进明细（A04 → A36）
 
 | 版本 | 重点演进摘要 | 原始迭代日志 |
 | --- | --- | --- |
+| **A36** | 200 项里程碑：10 项实体光线/先锋平面效果、`layer.shadow` 双重投影、`layer.blendIf`、`--font` 离线字体内嵌、`audit` 遥测、智能磁吸与第 6 套 `ariiol-blueprint-slice` 路数 | [change-A36.md](docs/changelogs/change-A36.md) |
 | **A35** | 内置零依赖四边连通去白底 `cutout`、`eltext` 竖排/行距/硬边偏影、`palettebar` 自动吸色条、`papergrain` / `lensblur` / `meshgrad`（共 190 项） | [change-A35.md](docs/changelogs/change-A35.md) |
 | **A34** | 内置 `#fi-ai-guide` 自发现施工规范与 5 套多图层设计预设路数，纯 Node 毫秒查 `guide` / `playbooks` | [change-A34.md](docs/changelogs/change-A34.md) |
 | **A33** | `.editable.html` 剥离死重瘦身 76.9%、零遮挡舞台、多检查点前缀缓存、`solid-full` / `fit` / 11 混合模式 / 滤镜边框 | [change-A33.md](docs/changelogs/change-A33.md) |

@@ -12218,5 +12218,658 @@
       }
     ],
     "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "lightbeam": {
+    "term": {
+      "id": "contrast",
+      "title": "对比",
+      "en": "Contrast",
+      "category": "构图知觉",
+      "kind": "形式原则",
+      "summary": "通过可辨认的差异建立区分、强调与张力，差异可来自明暗、色彩、大小、形状、方向或质感。",
+      "how": "先确定需要区分的两组信息，再选择最有效的一两种差异；减少其他无关变化。",
+      "distinction": "对比不限于黑白或强烈色彩，也不等于文字可访问性所用的亮度对比度数值；后者只是某类可量化的颜色对比指标。",
+      "history": "对比是跨媒介的基本组织原则，没有适用于所有领域的单一发明时间。现代设计教学把多种差异归为可主动控制的变量；具体的色彩对比理论与版式对比仍须分别讨论。",
+      "example": "Müller Brockmann, Josef：《Juni-Festwochen Zürich 1950》，1950；Cassandre：《Normandie》，1935；Aubrey Beardsley；出版 John Lane：《The Toilette of Salome II》，1894绘制；1907出版",
+      "sources": [
+        {
+          "title": "Adobe Education — The Principles of Design",
+          "url": "https://cdn.edex.adobe.com/v3/uploads/resourceFile/2018/8866937e-391e-4f27-a7e9-4708a3c2e613.f4716e3f-0ee7-4cdc-9fd9-9e082bfa7918.pdf"
+        }
+      ],
+      "movements": [],
+      "year": null,
+      "era": "跨时期概念",
+      "visual": "geometry",
+      "palette": [
+        "#133C2D",
+        "#F3E7C5",
+        "#EA693C"
+      ],
+      "keywords": [
+        "反差",
+        "形式对比",
+        "contrast",
+        "visual contrast",
+        "Contrast"
+      ],
+      "references": [
+        "real-vam-o696513",
+        "real-vam-o1405126",
+        "real-vam-o78219"
+      ]
+    },
+    "works": [
+      {
+        "id": "real-vam-o696513",
+        "title": "Juni-Festwochen Zürich 1950",
+        "creator": "Müller Brockmann, Josef",
+        "date": "1950",
+        "url": "https://collections.vam.ac.uk/item/O696513/",
+        "credit": "Victoria and Albert Museum, London；E.929-1965",
+        "rights": "V&A馆藏图像；使用受馆方条款约束，未标注为开放授权；https://www.vam.ac.uk/info/va-websites-terms-conditions",
+        "techniques": [
+          "contrast",
+          "visual-hierarchy",
+          "proximity"
+        ],
+        "note": "戏剧人物的动态轮廓占据上方，底部演出信息以分组小字形成第二阅读层级。"
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "relight": {
+    "term": {
+      "id": "digital-blade-runner-noir-pyramid",
+      "title": "以人物与城市叠合制造技术压迫",
+      "en": "Noir portrait above a technological city",
+      "category": "构图系统",
+      "year": 1982,
+      "era": "1982",
+      "movements": [
+        "赛博朋克图形"
+      ],
+      "summary": "人物、武器、建筑和斜向光束构成压缩的纵向空间，让故事人物仿佛被城市结构包围。",
+      "how": "把人物情绪放在上半部，以尺度缩小的建筑填入下半部；用光束和面部朝向统一视线，标题置于稳定底区。",
+      "history": "设计档案将海报署名 John Alvin，年份为1982。它提供的是电影传播图像中的赛博朋克参照，其暖金色也提醒人们不要把该类型简化为蓝紫霓虹。",
+      "example": "John Alvin：《Blade Runner 美国电影海报》，1982",
+      "sources": [
+        {
+          "title": "People’s Graphic Design Archive：John Alvin，Blade Runner",
+          "url": "https://peoplesgdarchive.org/item/110/blade-runner"
+        }
+      ],
+      "visual": "diagonal",
+      "palette": [
+        "#191F26",
+        "#D5B779",
+        "#9D3037"
+      ],
+      "workReference": {
+        "title": "Blade Runner 美国电影海报",
+        "creator": "John Alvin",
+        "date": "1982",
+        "url": "https://peoplesgdarchive.org/item/110/blade-runner",
+        "image": "https://thumbs.peoplesgdarchive.org/static/media-items/image/274/upto-1440x3094/61ba2541/1/BladeRunnerPoster.jpeg",
+        "note": "设计档案所收录的真实海报，作品图包含原始电影标题及演职员文字。"
+      },
+      "contemporary": true,
+      "topicGroup": "digital",
+      "topics": [
+        "cyberpunk"
+      ],
+      "diagram": "hud",
+      "keywords": [
+        "赛博朋克图形",
+        "Cyberpunk Graphics"
+      ],
+      "references": [
+        "case-digital-blade-runner-noir-pyramid"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-digital-blade-runner-noir-pyramid",
+        "title": "Blade Runner 美国电影海报",
+        "creator": "John Alvin",
+        "date": "1982",
+        "url": "https://peoplesgdarchive.org/item/110/blade-runner",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "设计档案所收录的真实海报，作品图包含原始电影标题及演职员文字。",
+        "techniques": [
+          "digital-blade-runner-noir-pyramid"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "printseal": {
+    "term": {
+      "id": "digital-image-objects-versioning",
+      "title": "让展览文献继续改变原作",
+      "en": "Documentation becomes another version",
+      "category": "图像处理",
+      "year": 2015,
+      "era": "2015",
+      "movements": [
+        "后互联网图像"
+      ],
+      "summary": "实体雕塑与被处理的展示照片相互补充，作品不再只存在于一次现场观看中。",
+      "how": "比较物件轮廓、地面和遮挡关系；把传播图作为独立构图再次处理，并明确记录它与现场物件的差异。",
+      "history": "艺术家说明，每次正式记录都会修改展示照片。所示2015年图像应作为作品的一部分阅读，不能把它当作未经处理的空间证据。",
+      "example": "Artie Vierkant：《Image Objects：2015 展览文献图》，2015",
+      "sources": [
+        {
+          "title": "Artie Vierkant：Image Objects，2015",
+          "url": "http://artievierkant.com/imageobjects2015.php"
+        },
+        {
+          "title": "China Art Objects：Image Objects，2011年展览文本",
+          "url": "https://www.chinaartobjects.com/exhibitions/artie-vierkant"
+        }
+      ],
+      "visual": "collage",
+      "palette": [
+        "#F2F0EB",
+        "#E45859",
+        "#8A9C94"
+      ],
+      "workReference": {
+        "title": "Image Objects：2015 展览文献图",
+        "creator": "Artie Vierkant",
+        "date": "2015",
+        "url": "http://artievierkant.com/imageobjects2015.php",
+        "image": "http://artievierkant.com/images/shows/2015_imageobjects_mf/AV_MF_Install-3_4_s.jpg",
+        "note": "艺术家官网正式发布图；该系列有意修改展示记录，因此文献图本身也是作品的一部分。"
+      },
+      "contemporary": true,
+      "topicGroup": "digital",
+      "topics": [
+        "post-internet"
+      ],
+      "diagram": "netcollage",
+      "keywords": [
+        "后互联网图像",
+        "Post-Internet Art and Images"
+      ],
+      "references": [
+        "case-digital-image-objects-versioning"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-digital-image-objects-versioning",
+        "title": "Image Objects：2015 展览文献图",
+        "creator": "Artie Vierkant",
+        "date": "2015",
+        "url": "http://artievierkant.com/imageobjects2015.php",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "艺术家官网正式发布图；该系列有意修改展示记录，因此文献图本身也是作品的一部分。",
+        "techniques": [
+          "digital-image-objects-versioning"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "monohalftone": {
+    "term": {
+      "id": "topic-risottopia-100",
+      "title": "RISOTTOPIA：四种画法共享一套专色",
+      "en": "RISOTTOPIA — RISO CLUB 100",
+      "category": "色彩印刷",
+      "year": 2025,
+      "era": "2020年代",
+      "movements": [],
+      "summary": "同一套明信片让线描、几何色面和家具式构形共享有限专色，展示 Riso 可以容纳不同图像风格。",
+      "how": "比较四张作品的实色、网点与留白，观察同一油墨组怎样生成不同色彩关系，再看包装如何把多位作者统一成一套。",
+      "history": "RISOTTO 第100期没有继续通常的城市主题，而以策划者邀请的设计者组成专辑；官方记录明确写出2025年11月与四色油墨。图片是实际印刷成品，不能据表面颗粒反推所有作品都用同一种绘画材料。",
+      "example": "Gabriella Marcella 策划；Barbara Stauffacher Solomon、Nathalie Du Pasquier、Peter Shire、Gabriella Marcella；RISOTTO 印制：《RISOTTOPIA — RISO CLUB #100》，2025年11月",
+      "sources": [
+        {
+          "title": "RISOTTO：RISO CLUB No.100 RISOTTOPIA",
+          "url": "https://risottostudio.com/products/100-risottopia-riso-club-back-issue"
+        },
+        {
+          "title": "Oddities Prints：Risograph 工艺说明",
+          "url": "https://www.odditiesprints.com/risograph"
+        }
+      ],
+      "visual": "halftone",
+      "palette": [
+        "#F34C25",
+        "#59BDD5",
+        "#171917"
+      ],
+      "workReference": {
+        "title": "RISOTTOPIA — RISO CLUB #100",
+        "creator": "Gabriella Marcella 策划；Barbara Stauffacher Solomon、Nathalie Du Pasquier、Peter Shire、Gabriella Marcella；RISOTTO 印制",
+        "date": "2025年11月",
+        "url": "https://risottostudio.com/products/100-risottopia-riso-club-back-issue",
+        "image": "https://risottostudio.com/cdn/shop/files/RC_100_PLP_grey_800x.jpg?v=1773063378",
+        "note": "原图包含四张印刷品及包装；图注作者依官方包装与项目说明核对。"
+      },
+      "contemporary": true,
+      "topicGroup": "material",
+      "topics": [
+        "risograph"
+      ],
+      "diagram": "riso",
+      "keywords": [
+        "孔版印刷与 Riso 视觉",
+        "Risograph / Riso graphics"
+      ],
+      "references": [
+        "case-topic-risottopia-100"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-topic-risottopia-100",
+        "title": "RISOTTOPIA — RISO CLUB #100",
+        "creator": "Gabriella Marcella 策划；Barbara Stauffacher Solomon、Nathalie Du Pasquier、Peter Shire、Gabriella Marcella；RISOTTO 印制",
+        "date": "2025年11月",
+        "url": "https://risottostudio.com/products/100-risottopia-riso-club-back-issue",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "原图包含四张印刷品及包装；图注作者依官方包装与项目说明核对。",
+        "techniques": [
+          "topic-risottopia-100"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "knifetype": {
+    "term": {
+      "id": "integrated-display-lettering",
+      "title": "标题字与图像互嵌",
+      "en": "Integrated Display Lettering",
+      "category": "字体排印",
+      "year": 1896,
+      "era": "19世纪末—20世纪初",
+      "movements": [
+        "新艺术",
+        "商业海报"
+      ],
+      "summary": "字不只是图片的说明，而是画面里的形状。",
+      "how": "让标题占据画面结构位置，将人物、纹样或边框穿过字面，同时保留关键字的可识别轮廓。",
+      "history": "彩色海报把新艺术的装饰语言带入街头广告。穆夏在JOB海报中让品牌字样、人物与装饰形成连续关系，说明商业识别与审美组织可以同时发生；这并不是文字图像结合的最早例子，而是近代大众印刷中极具影响的实践。",
+      "example": "Mucha：《JOB卷烟纸广告》，馆藏日期字段为1897年前；简述标为1898（记录有差异）；Mucha, Alphonse：《La Dame aux Camélias》，1896；Alphonse Mucha：《JOB 卷烟纸广告》，1896",
+      "sources": [
+        {
+          "title": "Mucha Foundation · Poster for Job cigarette paper (1896)",
+          "url": "https://www.muchafoundation.org/gallery/browse-works/object/44"
+        },
+        {
+          "title": "The Met · Art Nouveau",
+          "url": "https://www.metmuseum.org/pt/essays/art-nouveau"
+        }
+      ],
+      "visual": "type",
+      "palette": [
+        "#E6D8AE",
+        "#8B704B",
+        "#485747"
+      ],
+      "references": [
+        "real-vam-o89346",
+        "real-vam-o76331",
+        "legacy-whiplash-line"
+      ]
+    },
+    "works": [
+      {
+        "id": "real-vam-o89346",
+        "title": "JOB卷烟纸广告",
+        "creator": "Mucha",
+        "date": "馆藏日期字段为1897年前；简述标为1898（记录有差异）",
+        "url": "https://collections.vam.ac.uk/item/O89346/",
+        "credit": "Victoria and Albert Museum, London；E.1287-1963；Given by Eric Estorick",
+        "rights": "V&A馆藏图像；使用受馆方条款约束，未标注为开放授权；https://www.vam.ac.uk/info/va-websites-terms-conditions",
+        "techniques": [
+          "whiplash-line",
+          "integrated-display-lettering",
+          "ornamental-page-frame"
+        ],
+        "note": "卷曲长发与烟气在人物周围反复转折，装饰边框和巨大的JOB字样成为同一幅广告构图。"
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "archline": {
+    "term": {
+      "id": "black-white-silhouette",
+      "title": "黑白剪影与疏密反差",
+      "en": "Black-and-white Silhouette",
+      "category": "图像处理",
+      "year": 1893,
+      "era": "19世纪末",
+      "movements": [
+        "新艺术",
+        "唯美主义",
+        "日本主义"
+      ],
+      "summary": "大片黑白留空与极细装饰相撞，形成锐利又精致的画面。",
+      "how": "只用纯黑纯白，先安排两三块大形，再把细线纹样集中在一处，保留整片空白。",
+      "history": "比亚兹莱以黑白线描形成高度个人化的插图语言，维多利亚与阿尔伯特博物馆指出其作品与惠斯勒装饰及日本春画的联系。疏密和剪影是更普遍的构图资源，不能全部归为新艺术发明；他的贡献在于将这些资源压缩为强烈的书刊图像。",
+      "example": "Aubrey Beardsley；出版 John Lane：《The Toilette of Salome II》，1894绘制；1907出版；Saul Bass：《Otto Preminger’s Anatomy of a Murder（唱片封套）》，1959；Aubrey Beardsley：《The Peacock Skirt / 孔雀裙》，1893",
+      "sources": [
+        {
+          "title": "V&A · Aubrey Beardsley – decadence & desire",
+          "url": "https://www.vam.ac.uk/articles/aubrey-beardsley-decadence-desire"
+        }
+      ],
+      "visual": "ornament",
+      "palette": [
+        "#F6F1E7",
+        "#171916",
+        "#8E927B"
+      ],
+      "references": [
+        "real-vam-o78219",
+        "real-lacma-165689",
+        "legacy-black-white-silhouette"
+      ]
+    },
+    "works": [
+      {
+        "id": "real-vam-o78219",
+        "title": "The Toilette of Salome II",
+        "creator": "Aubrey Beardsley；出版 John Lane",
+        "date": "1894绘制；1907出版",
+        "url": "https://collections.vam.ac.uk/item/O78219/",
+        "credit": "Victoria and Albert Museum, London；E.433-1972；Given by Michael Harari, in memory of his father, Ralph A. Harari",
+        "rights": "V&A馆藏图像；使用受馆方条款约束，未标注为开放授权；https://www.vam.ac.uk/info/va-websites-terms-conditions",
+        "techniques": [
+          "black-white-silhouette",
+          "figure-ground-vignette",
+          "negative-space",
+          "contrast"
+        ],
+        "note": "裙摆黑色实面、大片纸白与细线陈设并置，形体的重量依靠黑白面积而非连续明暗塑造。"
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "specimentag": {
+    "term": {
+      "id": "rudnick-trance-pass",
+      "title": "把数字俱乐部视觉做成身份卡",
+      "en": "Club identity as a simulated access card",
+      "category": "字体排印",
+      "year": 2017,
+      "era": "官网2017年收录，制作年未注明",
+      "movements": [
+        "锐舞与俱乐部图形",
+        "酸性图形"
+      ],
+      "summary": "HyperTranceMafia 把证件卡轮廓、人物头像和夸张立体字拼成带有组织身份意味的视觉。",
+      "how": "先用圆角卡片和穿孔建立物件感，再让压缩立体字盖住头像；保持斜放的整体透视，背景留黑以突出边缘。",
+      "history": "图像出自 Rudnick 自己的 TranceParty3 项目页。页面日期是2017年收录节点，不足以证明派对或图像创作发生于该年；这里关注物件模拟与俱乐部归属符号的结合。",
+      "example": "David Rudnick：《TranceParty3：HyperTranceMafia 视觉》，官网2017年收录；制作年未注明",
+      "sources": [
+        {
+          "title": "作品原图与创作者资料",
+          "url": "https://davidrudnick.org/project/tranceparty3/"
+        }
+      ],
+      "visual": "type",
+      "palette": [
+        "#24BD9F",
+        "#D8559B",
+        "#151419"
+      ],
+      "workReference": {
+        "title": "TranceParty3：HyperTranceMafia 视觉",
+        "creator": "David Rudnick",
+        "date": "官网2017年收录；制作年未注明",
+        "url": "https://davidrudnick.org/project/tranceparty3/",
+        "image": "https://davidrudnick.org/wp-content/uploads/2017/04/HyperTranceMafia.png"
+      },
+      "contemporary": true,
+      "topicGroup": "acid",
+      "topics": [
+        "acid"
+      ],
+      "keywords": [
+        "酸性设计",
+        "酸性图形"
+      ],
+      "references": [
+        "case-rudnick-trance-pass"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-rudnick-trance-pass",
+        "title": "TranceParty3：HyperTranceMafia 视觉",
+        "creator": "David Rudnick",
+        "date": "官网2017年收录；制作年未注明",
+        "url": "https://davidrudnick.org/project/tranceparty3/",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "HyperTranceMafia 把证件卡轮廓、人物头像和夸张立体字拼成带有组织身份意味的视觉。",
+        "techniques": [
+          "rudnick-trance-pass"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "inkwear": {
+    "term": {
+      "id": "topic-drme-night-land",
+      "title": "The Night Land：手工痕迹进入唱片包装",
+      "en": "The Night Land",
+      "category": "图像处理",
+      "year": 2017,
+      "era": "2010年代",
+      "movements": [],
+      "summary": "高饱和手绘痕迹、剪影般形体与边缘文字构成唱片封套，让材料感承担音乐气氛而非只作背景噪点。",
+      "how": "对照正背面色区与笔触方向，看黑色形体怎样让图像集中；再把标题、曲目和书脊当作一个包装系统阅读。",
+      "history": "唱片发行方明确署名 Artwork by Dr. Me，并标注2017年3月发行。工作室档案提供整幅封套设计图；画面支持讨论混合媒材与手工痕迹，但不足以断言每一层都经过剪纸或扫描。",
+      "example": "DR.ME（Ryan Doyle、Mark Edwards）；Talaboman / R&S Records：《Talaboman — The Night Land（唱片包装）》，2017",
+      "sources": [
+        {
+          "title": "Talaboman / R&S Records：《The Night Land》发行与设计署名",
+          "url": "https://talaboman.bandcamp.com/album/the-night-land"
+        },
+        {
+          "title": "DR.ME：官方作品档案 DUMP",
+          "url": "https://dr-me.com/DUMP"
+        },
+        {
+          "title": "DR.ME：工作室简介",
+          "url": "https://dr-me.com/"
+        }
+      ],
+      "visual": "collage",
+      "palette": [
+        "#F13D1A",
+        "#21CD54",
+        "#101020"
+      ],
+      "workReference": {
+        "title": "Talaboman — The Night Land（唱片包装）",
+        "creator": "DR.ME（Ryan Doyle、Mark Edwards）；Talaboman / R&S Records",
+        "date": "2017",
+        "url": "https://talaboman.bandcamp.com/album/the-night-land",
+        "image": "https://freight.cargo.site/t/original/i/663da01a8f5fc9b3ad3619824355aa95ab5278799174515b4029224f44a58df8/TALABOMAN_12-GATEFOLD_1.jpg",
+        "note": "真实发行唱片的封套展开图。具体原材料未在本次采用来源中逐层公开，故不将画面臆称为某种胶片或油画材料。"
+      },
+      "contemporary": true,
+      "topicGroup": "material",
+      "topics": [
+        "material-collage"
+      ],
+      "diagram": "papercollage",
+      "keywords": [
+        "模拟材料与数字拼贴",
+        "Material collage / Hybrid image-making"
+      ],
+      "references": [
+        "case-topic-drme-night-land"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-topic-drme-night-land",
+        "title": "Talaboman — The Night Land（唱片包装）",
+        "creator": "DR.ME（Ryan Doyle、Mark Edwards）；Talaboman / R&S Records",
+        "date": "2017",
+        "url": "https://talaboman.bandcamp.com/album/the-night-land",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "真实发行唱片的封套展开图。具体原材料未在本次采用来源中逐层公开，故不将画面臆称为某种胶片或油画材料。",
+        "techniques": [
+          "topic-drme-night-land"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "acrylicframe": {
+    "term": {
+      "id": "castro-new-rave-metal",
+      "title": "用金属骨架穿过艳色平面",
+      "en": "Metal framework over saturated planes",
+      "category": "图像处理",
+      "year": 2018,
+      "era": "2018年访谈收录，制作年未注明",
+      "movements": [
+        "酸性图形",
+        "锐舞与俱乐部图形"
+      ],
+      "summary": "New Rave 把亮银框架、尖角标题和高饱和底色叠在一起，使平面看起来兼有硬度与黏性。",
+      "how": "先读大块色区，再看银色构件如何跨越色块；标题保持尖锐，框架局部软化，信息小字维持稳定行列。",
+      "history": "Castro 在2018年访谈中把自己的实践联系到利马地下音乐、朋克与个人文化经验。作品不能简化为统一的欧洲锐舞复古公式；此处分析来自原图，未推定具体渲染工具。",
+      "example": "Jonathan Castro：《New Rave 海报》，2018年访谈收录；制作年未注明",
+      "sources": [
+        {
+          "title": "作品原图与创作者资料",
+          "url": "https://eyeondesign.aiga.org/design-magic-happens-when-you-mix-peruvian-shamanism-black-metal/"
+        }
+      ],
+      "visual": "geometry",
+      "palette": [
+        "#FF2D9C",
+        "#FFC91C",
+        "#B3D9D7"
+      ],
+      "workReference": {
+        "title": "New Rave 海报",
+        "creator": "Jonathan Castro",
+        "date": "2018年访谈收录；制作年未注明",
+        "url": "https://eyeondesign.aiga.org/design-magic-happens-when-you-mix-peruvian-shamanism-black-metal/",
+        "image": "https://eyeondesign.aiga.org/wp-content/uploads/2018/11/new-rave-poster-jonathan-castro-aiga..jpg"
+      },
+      "contemporary": true,
+      "topicGroup": "acid",
+      "topics": [
+        "acid"
+      ],
+      "keywords": [
+        "酸性设计",
+        "酸性图形"
+      ],
+      "references": [
+        "case-castro-new-rave-metal"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-castro-new-rave-metal",
+        "title": "New Rave 海报",
+        "creator": "Jonathan Castro",
+        "date": "2018年访谈收录；制作年未注明",
+        "url": "https://eyeondesign.aiga.org/design-magic-happens-when-you-mix-peruvian-shamanism-black-metal/",
+        "credit": "原作发布者 / 馆藏机构",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "New Rave 把亮银框架、尖角标题和高饱和底色叠在一起，使平面看起来兼有硬度与黏性。",
+        "techniques": [
+          "castro-new-rave-metal"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
+  },
+  "guidearrow": {
+    "term": {
+      "id": "diagonal-axis",
+      "title": "对角线构图",
+      "en": "Diagonal composition",
+      "category": "构图知觉",
+      "kind": "构图方法",
+      "summary": "让主要文字、图形或视线沿斜向轴线组织，使版面产生方向感、推进感和偏离水平秩序的张力。",
+      "how": "先确定一条主要斜轴，再让标题、人物视线或色块顺轴排列；保留稳定的辅助信息区。",
+      "distinction": "对角线构图关注整页的组织方向；单独把一个元素旋转几度，并不一定形成贯穿版面的斜向关系。",
+      "history": "斜向组织早于现代设计，不能归为某个流派的发明。二十世纪二十年代的构成主义海报，把斜向文字与几何分区发展成鲜明的公共传播语言。",
+      "example": "亚历山大·罗德琴科 Alexander Rodchenko：《电影眼（Cinema-Eye）电影海报》，1924",
+      "sources": [
+        {
+          "title": "MoMA：《The Russian Avant-Garde Book》馆藏研究，含《电影眼》海报",
+          "url": "https://www.moma.org/interactives/exhibitions/2002/russian/5_pdfs/rowell.pdf"
+        },
+        {
+          "title": "Merrill C. Berman Collection：Rodchenko 馆藏",
+          "url": "https://mcbcollection.com/aleksandr-rodchenko"
+        }
+      ],
+      "movements": [
+        "构成主义"
+      ],
+      "year": null,
+      "era": "跨时期构图方法",
+      "visual": "diagonal",
+      "palette": [
+        "#D94732",
+        "#181818",
+        "#EFE5CF"
+      ],
+      "keywords": [
+        "斜向构图",
+        "斜轴",
+        "diagonal axis"
+      ],
+      "workReference": {
+        "title": "电影眼（Cinema-Eye）电影海报",
+        "author": "亚历山大·罗德琴科 Alexander Rodchenko",
+        "year": "1924",
+        "source": "纽约现代艺术博物馆 MoMA",
+        "url": "https://www.moma.org/interactives/exhibitions/2002/russian/5_pdfs/rowell.pdf",
+        "note": "观察斜向文字带如何与垂直、水平信息形成方向冲突；来源为馆方研究出版物中的图版。",
+        "image": "https://images.squarespace-cdn.com/content/v1/5e68e6f8d34bcf00a52fd5a6/1618006818792-NSW06PCBVDSUWRBIKRLC/Rodchenko_Kino_Eye.jpg"
+      },
+      "expanded": true,
+      "references": [
+        "case-diagonal-axis"
+      ]
+    },
+    "works": [
+      {
+        "id": "case-diagonal-axis",
+        "title": "电影眼（Cinema-Eye）电影海报",
+        "creator": "亚历山大·罗德琴科 Alexander Rodchenko",
+        "date": "1924",
+        "url": "https://www.moma.org/interactives/exhibitions/2002/russian/5_pdfs/rowell.pdf",
+        "credit": "纽约现代艺术博物馆 MoMA",
+        "rights": "作品及图片版权归相应权利人",
+        "medium": "设计 / 出版作品",
+        "note": "观察斜向文字带如何与垂直、水平信息形成方向冲突；来源为馆方研究出版物中的图版。",
+        "techniques": [
+          "diagonal-axis"
+        ]
+      }
+    ],
+    "scope": "关联技法：此效果借用词条的部分视觉原理，是参数化演示，不等同于原工艺或完整设计方法。"
   }
 }

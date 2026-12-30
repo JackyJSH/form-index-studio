@@ -168,6 +168,33 @@ FI.automation = (() => {
     if (value.color !== undefined) out.color = hexColor(value.color, path + '.color').toLowerCase();
     return mode === 'none' ? null : out;
   }
+  function shadowSpec(value, path) {
+    if (value === null) return null;
+    fields(value, ['ao', 'cast', 'angle', 'distance', 'blur', 'color'], path);
+    const ao = value.ao !== undefined ? number(value.ao, 0, 1, path + '.ao') : 0.45;
+    const cast = value.cast !== undefined ? number(value.cast, 0, 1, path + '.cast') : 0.32;
+    const angle = value.angle !== undefined ? number(value.angle, -180, 180, path + '.angle') : 128;
+    const distance = value.distance !== undefined ? number(value.distance, 0, 160, path + '.distance') : 18;
+    const blur = value.blur !== undefined ? number(value.blur, 0, 96, path + '.blur') : 22;
+    const color = value.color !== undefined ? hexColor(value.color, path + '.color').toLowerCase() : '#0a101d';
+    return typeof a36NormalizeShadow === 'function'
+      ? a36NormalizeShadow({ ao, cast, angle, distance, blur, color })
+      : (ao <= 0.003 && cast <= 0.003 ? null : { ao, cast, angle, distance, blur, color });
+  }
+  function blendIfSpec(value, path) {
+    if (value === null) return null;
+    fields(value, ['target', 'min', 'max', 'feather', 'invert'], path);
+    const target = value.target ?? 'below';
+    if (!['below', 'self'].includes(target)) throw Error(path + '.target 需要 below 或 self');
+    const min = value.min !== undefined ? number(value.min, 0, 1, path + '.min') : 0;
+    const max = value.max !== undefined ? number(value.max, 0, 1, path + '.max') : 1;
+    if (min > max) throw Error(path + '.min 不能大于 max');
+    const feather = value.feather !== undefined ? number(value.feather, 0, 0.5, path + '.feather') : 0.12;
+    const invert = value.invert !== undefined ? bool(value.invert, path + '.invert') : false;
+    return typeof a36NormalizeBlendIf === 'function'
+      ? a36NormalizeBlendIf({ target, min, max, feather, invert })
+      : { target, min, max, feather, ...(invert ? { invert: true } : {}) };
+  }
   function rangeNode(node, path) {
     fields(node, ['x', 'y', 'hx', 'hy'], path);
     const out = {
@@ -307,7 +334,7 @@ FI.automation = (() => {
     fields(spec, [
       'key', 'label', 'params', 'frame', 'opacity', 'mode', 'blend', 'visible', 'sourceIndex',
       'rotation', 'effectRotation', 'maskBelow', 'range', 'sourceView', 'patternTransform',
-      'crop', 'fit', 'cutout', 'border', 'materialTransform', 'effectTransform', 'group', 'stripIndex'
+      'crop', 'fit', 'cutout', 'shadow', 'blendIf', 'border', 'materialTransform', 'effectTransform', 'group', 'stripIndex'
     ], path);
     const effect = definition(spec.key);
     const layer = newLayer(spec.key);
@@ -354,6 +381,13 @@ FI.automation = (() => {
     if (spec.cutout !== undefined) {
       if (layer.mode !== 'layer' || effect.noSrc) throw Error(path + '.cutout 需要独立取源图层');
       layer.cutout = cutoutSpec(spec.cutout, path + '.cutout');
+    }
+    if (spec.shadow !== undefined) {
+      if (layer.mode !== 'layer') throw Error(path + '.shadow 需要独立图层模式 (mode:"layer")');
+      layer.shadow = shadowSpec(spec.shadow, path + '.shadow');
+    }
+    if (spec.blendIf !== undefined) {
+      layer.blendIf = blendIfSpec(spec.blendIf, path + '.blendIf');
     }
     if (spec.border !== undefined && spec.border !== null) {
       fields(spec.border, ['width', 'color'], path + '.border');
@@ -624,6 +658,14 @@ FI.automation = (() => {
           if (layerCutout) item.cutout = layerCutout;
         }
         if (L.crop) item.crop = copy(L.crop);
+        if (typeof a36NormalizeShadow === 'function') {
+          const layerShadow = a36NormalizeShadow(L.shadow);
+          if (layerShadow) item.shadow = layerShadow;
+        }
+      }
+      if (typeof a36NormalizeBlendIf === 'function') {
+        const layerBlendIf = a36NormalizeBlendIf(L.blendIf);
+        if (layerBlendIf) item.blendIf = layerBlendIf;
       }
       if (L.border?.width && (L.mode === 'layer' || L.range)) item.border = copy(L.border);
       if (L.fxRotation) item.effectRotation = L.fxRotation;
@@ -783,7 +825,7 @@ FI.automation = (() => {
       ctx.fillStyle = '#ECE8DC';
       ctx.font = '700 15px ' + sans;
       ctx.textBaseline = 'top';
-      ctx.fillText('FORM INDEX STUDIO · A35  /  ' + heading, pad + 12, 18);
+      ctx.fillText('FORM INDEX STUDIO · A36  /  ' + heading, pad + 12, 18);
       ctx.fillStyle = '#8B928E';
       ctx.font = '500 11px ' + mono;
       ctx.fillText('1:1 SAME-SCALE & ALIGNED FRAMING COMPARISON', pad + 12, 38);
@@ -816,7 +858,7 @@ FI.automation = (() => {
 
       const captions = [
         ['01 / BEFORE · 原图同尺度定位', srcW + ' × ' + srcH + ' px' + (expanded ? ' (置于 ' + docW + '×' + docH + ' 画布原位)' : '')],
-        ['02 / AFTER · A35 后处理成品', docW + ' × ' + docH + ' px · ' + activeLayers.length + ' 层启用']
+        ['02 / AFTER · A36 后处理成品', docW + ' × ' + docH + ' px · ' + activeLayers.length + ' 层启用']
       ];
 
       positions.forEach((pos, idx) => {
@@ -970,12 +1012,14 @@ FI.automation = (() => {
     for (const [i, asset] of images.entries()) {
       sources.push(await assetToSourceEntry(asset, i));
     }
+    const fonts = typeof a36ReferencedCustomFonts === 'function' ? a36ReferencedCustomFonts() : [];
     return {
       format: 'form-index-project-v1',
       version: 1,
-      studio: 'EDITORIAL A35',
+      studio: 'EDITORIAL A36',
       title: options.title || imgName || 'form-index-project',
       selectedIndex: layers.findIndex(l => l.id === selId),
+      ...(fonts.length ? { fonts } : {}),
       sources,
       recipe: exportRecipe()
     };
@@ -1007,6 +1051,15 @@ FI.automation = (() => {
 
     await FI.loadFiles(files);
     if (!img) throw Error('恢复内嵌源图失败');
+    if (Array.isArray(project.fonts) && typeof a36RegisterCustomFont === 'function') {
+      for (const f of project.fonts) {
+        if (f?.family && f?.dataUrl) {
+          try { await a36RegisterCustomFont(f.family, f.dataUrl, f.fileName || f.family); }
+          catch (e) { console.warn('恢复内嵌字体跳过：' + f.family, e); }
+        }
+      }
+      await document.fonts?.ready;
+    }
     await apply({ ...project.recipe, mode: 'replace' });
     if (typeof project.title === 'string' && project.title.trim()) {
       imgName = project.title.trim().replace(/\.[^.]+$/, '');
@@ -1027,22 +1080,33 @@ FI.automation = (() => {
   async function exportEditableHTML(options = {}) {
     fields(options, ['title', 'project'], 'exportEditableHTML');
     const tpl = window.__FI_CLEAN_TEMPLATE__;
-    if (!tpl?.headHtml || !tpl?.bodyHtml) throw Error('缺少单文件 HTML 干净模板骨架');
+    if (!tpl?.bodyHtml) throw Error('缺少单文件 HTML 干净模板骨架');
     const project = options.project || await exportProject(options.title ? { title: options.title } : {});
     const safeJson = JSON.stringify(project).replace(/</g, '\\u003c');
     const projectTag = '<script id="fi-embedded-project" type="application/json">' + safeJson + '</' + 'script>';
     let refsLiteTag = '';
     if (!document.getElementById('fi-refs-lite')) {
       const srcRefs = a33GetBranchRefs();
-      const lite = {};
+      const termPool = [], termIdx = new Map();
+      const scopePool = [], scopeIdx = new Map();
+      const compactMap = {};
       for (const [k, rec] of Object.entries(srcRefs)) {
-        lite[k] = {
-          ...rec,
-          works: (rec.works || []).map(({ inlineImage, ...rest }) => rest)
-        };
+        const tid = rec.term?.id || k;
+        if (!termIdx.has(tid)) {
+          termIdx.set(tid, termPool.length);
+          termPool.push(rec.term);
+        }
+        const sc = rec.scope || '';
+        if (!scopeIdx.has(sc)) {
+          scopeIdx.set(sc, scopePool.length);
+          scopePool.push(sc);
+        }
+        const liteWorks = (rec.works || []).map(({ inlineImage, ...rest }) => rest);
+        compactMap[k] = [termIdx.get(tid), scopeIdx.get(sc), liteWorks];
       }
-      refsLiteTag = '<script id="fi-refs-lite" data-fi-core>window.__FI_BRANCH_REFS__=' +
-        JSON.stringify(lite).replace(/</g, '\\u003c') + ';</' + 'script>\n';
+      const packed = JSON.stringify({ t: termPool, s: scopePool, m: compactMap }).replace(/</g, '\\u003c');
+      refsLiteTag = '<script id="fi-refs-lite" data-fi-core>(()=>{const P=' + packed +
+        ',R={};for(const[k,[ti,si,w]]of Object.entries(P.m))R[k]={term:P.t[ti],works:w,scope:P.s[si]};window.__FI_BRANCH_REFS__=R;})();</' + 'script>\n';
     }
     const coreScripts = [...document.querySelectorAll('script[data-fi-core]')]
       .map(sc => '<script' +
@@ -1050,8 +1114,15 @@ FI.automation = (() => {
         (sc.type ? ' type="' + esc(sc.type) + '"' : '') +
         ' data-fi-core>' + sc.textContent + '</' + 'script>')
       .join('\n');
-    const pageTitle = esc((options.title || project.title || 'FORM INDEX') + ' · FORM INDEX STUDIO A35 可编辑工作台');
-    const head = tpl.headHtml.replace(/<title>[\s\S]*?<\/title>/, '<title>' + pageTitle + '</title>');
+    const pageTitle = esc((options.title || project.title || 'FORM INDEX') + ' · FORM INDEX STUDIO A36 可编辑工作台');
+    let head;
+    if (tpl.headHtml) {
+      head = tpl.headHtml.replace(/<title>[\s\S]*?<\/title>/, '<title>' + pageTitle + '</title>');
+    } else {
+      const styles = [...document.head.querySelectorAll('style')].map(st => '<style>' + st.textContent + '</style>').join('\n');
+      head = (tpl.headMeta || '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">') +
+        '\n<title>' + pageTitle + '</title>\n' + styles;
+    }
     const html = '<!doctype html>\n<html lang="zh-CN">\n<head>\n' + head + '\n</head>\n<body>\n' +
       tpl.bodyHtml + '\n' + projectTag + '\n' + refsLiteTag + coreScripts + '\n</body>\n</html>\n';
     return new Blob([html], { type: 'text/html;charset=utf-8' });
@@ -1070,7 +1141,10 @@ FI.automation = (() => {
     renderComparisonPNG,
     exportProject,
     loadProject,
-    exportEditableHTML
+    exportEditableHTML,
+    registerFont: (family, dataUrl, fileName) => a36RegisterCustomFont(family, dataUrl, fileName),
+    listFonts: () => a36ListCustomFonts(),
+    audit: () => a36ComputeVisualAudit()
   });
 })();
 

@@ -21,12 +21,12 @@ function detectBrowser() {
       : ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/usr/bin/microsoft-edge'];
   return candidates.find(p => existsSync(p)) || candidates[0];
 }
-const distHtmlUrl = existsSync(fileURLToPath(new URL('../dist/form-index-studio-a35.html', import.meta.url)))
-  ? new URL('../dist/form-index-studio-a35.html', import.meta.url)
-  : new URL('./form-index-studio-a35.html', import.meta.url);
-const distCatalogUrl = existsSync(fileURLToPath(new URL('../dist/form-index-catalog-a35.json', import.meta.url)))
-  ? new URL('../dist/form-index-catalog-a35.json', import.meta.url)
-  : new URL('./form-index-catalog-a35.json', import.meta.url);
+const distHtmlUrl = existsSync(fileURLToPath(new URL('../dist/form-index-studio-a36.html', import.meta.url)))
+  ? new URL('../dist/form-index-studio-a36.html', import.meta.url)
+  : new URL('./form-index-studio-a36.html', import.meta.url);
+const distCatalogUrl = existsSync(fileURLToPath(new URL('../dist/form-index-catalog-a36.json', import.meta.url)))
+  ? new URL('../dist/form-index-catalog-a36.json', import.meta.url)
+  : new URL('./form-index-catalog-a36.json', import.meta.url);
 const studioHtmlPath = fileURLToPath(distHtmlUrl);
 const studioURL = distHtmlUrl.href;
 const catalogPath = fileURLToPath(distCatalogUrl);
@@ -171,7 +171,7 @@ export function formatGuideMarkdown(g = fastGuide()) {
     '## 三、6 条防踩坑与审美收手硬规 (hardRules)',
     ...g.hardRules.map(r => '- **' + r.title + '**：' + r.rule),
     '',
-    '## 四、5 套高完成度多图层设计预设路数概览 (playbooks)',
+    '## 四、' + g.playbooks.length + ' 套高完成度多图层设计预设路数概览 (playbooks)',
     ...g.playbooks.flatMap((pb, idx) => [
       '### ' + (idx + 1) + '. `' + pb.id + '` · ' + pb.title + '（' + pb.targetLayers + '）',
       '- **适用原图**：' + pb.whenToUse,
@@ -181,9 +181,10 @@ export function formatGuideMarkdown(g = fastGuide()) {
     ]),
     '',
     '## 五、深入钻取命令（纯 Node 毫秒直出，零 Chrome 启动）',
-    '- 查单套路数完整分组与参数配方：`node form-index-render-a35.mjs playbooks <id>`（或加 `--json`）',
-    '- 查 190 项手法目录 / 口语检索：`node form-index-render-a35.mjs catalog [关键词]`',
-    '- 查单项效果精确参数 Schema：`node form-index-render-a35.mjs describe <key...>`'
+    '- 查单套路数完整分组与参数配方：`node form-index-render-a36.mjs playbooks <id>`（或加 `--json`）',
+    '- 查 200 项手法目录 / 口语检索：`node form-index-render-a36.mjs catalog [关键词]`',
+    '- 查单项效果精确参数 Schema：`node form-index-render-a36.mjs describe <key...>`',
+    '- 跑四视图明度均衡与图层体检：`node form-index-render-a36.mjs audit <原图> <配方.json> [--font <字体.ttf>]`'
   ];
   return lines.join('\n');
 }
@@ -193,7 +194,7 @@ export function formatPlaybooksMarkdown(id) {
     const raw = loadStaticAiGuide();
     const list = fastPlaybooks();
     const lines = [
-      '# FORM INDEX STUDIO · ' + raw.edition + ' 5 套多图层设计预设路数摘要',
+      '# FORM INDEX STUDIO · ' + raw.edition + ' ' + list.length + ' 套多图层设计预设路数摘要',
       '',
       '> ' + raw.antiTemplatePledge,
       '',
@@ -207,7 +208,7 @@ export function formatPlaybooksMarkdown(id) {
         '- **收手红线**：' + pb.stoppingRule,
         ''
       ]),
-      '提示：运行 `node form-index-render-a35.mjs playbooks <id>` 查看该路数逐组参数与防翻车细节（加 `--json` 输出 JSON）。'
+      '提示：运行 `node form-index-render-a36.mjs playbooks <id>` 查看该路数逐组参数与防翻车细节（加 `--json` 输出 JSON）。'
     ];
     return lines.join('\n');
   }
@@ -328,7 +329,7 @@ async function runStudio(action) {
     import('node:os'),
     import('node:fs/promises')
   ]);
-  const temp = await mkdtemp(path.join(os.tmpdir(), 'form-index-a35-'));
+  const temp = await mkdtemp(path.join(os.tmpdir(), 'form-index-a36-'));
   const downloads = path.join(temp, 'downloads');
   const profile = path.join(temp, 'chrome');
   let chrome, browser, page, exited, chromeError;
@@ -374,7 +375,7 @@ async function runStudio(action) {
     };
     const navigation = await page.send('Page.navigate', { url: studioURL });
     if (navigation.errorText) throw Error(navigation.errorText);
-    await until(() => evaluate('window.FI?.automation?.version===1 && typeof window.FI?.automation?.exportEditableHTML==="function" && typeof window.FI?.automation?.guide==="function"').catch(() => false), 15000, 'A35 工具未就绪');
+    await until(() => evaluate('window.FI?.automation?.version===1 && typeof window.FI?.automation?.exportEditableHTML==="function" && typeof window.FI?.automation?.audit==="function"').catch(() => false), 15000, 'A36 工具未就绪');
     return await action({ browser, page, evaluate, downloads });
   } finally {
     if (browser) await Promise.race([browser.send('Browser.close').catch(() => {}), delay(2000)]);
@@ -411,13 +412,64 @@ async function ensureNotExists(targetPath, overwrite = false) {
   }
 }
 
+function parseFontArg(rawArg) {
+  const raw = String(rawArg || '').trim();
+  if (!raw) throw Error('--font 参数不能为空');
+  // Support "FamilyName=/path/to/font.ttf" while preserving Windows drive letters
+  const eqIdx = raw.indexOf('=');
+  if (eqIdx > 1 && !/^[a-zA-Z]:[\\/]/.test(raw.slice(0, eqIdx + 2))) {
+    const family = raw.slice(0, eqIdx).trim();
+    const filePath = path.resolve(raw.slice(eqIdx + 1).trim());
+    return { family, filePath };
+  }
+  const filePath = path.resolve(raw);
+  const family = path.basename(filePath, path.extname(filePath)).replace(/["\\]/g, '').trim();
+  return { family, filePath };
+}
+
+async function prepareFontEntries(fontSpecs = []) {
+  const { access, readFile } = await import('node:fs/promises');
+  const entries = [];
+  for (const item of fontSpecs) {
+    const parsed = typeof item === 'string' ? parseFontArg(item) : {
+      family: String(item.family || path.basename(item.filePath, path.extname(item.filePath))).trim(),
+      filePath: path.resolve(item.filePath)
+    };
+    await access(parsed.filePath, constants.R_OK);
+    const ext = path.extname(parsed.filePath).toLowerCase();
+    const mime = ext === '.otf' ? 'font/otf'
+      : ext === '.woff2' ? 'font/woff2'
+      : ext === '.woff' ? 'font/woff'
+      : 'font/ttf';
+    const buf = await readFile(parsed.filePath);
+    entries.push({
+      family: parsed.family,
+      fileName: path.basename(parsed.filePath),
+      dataUrl: 'data:' + mime + ';base64,' + buf.toString('base64')
+    });
+  }
+  return entries;
+}
+
+async function loadCustomFontsInPage(evaluate, fontEntries) {
+  const registered = [];
+  for (const entry of fontEntries) {
+    const res = await evaluate(`FI.automation.registerFont(${JSON.stringify(entry.family)}, ${JSON.stringify(entry.dataUrl)}, ${JSON.stringify(entry.fileName)})`);
+    registered.push(res);
+  }
+  if (registered.length) {
+    await evaluate('document.fonts.ready.then(() => true)');
+  }
+  return registered;
+}
+
 async function loadInputs(page, evaluate, inputs) {
-  await evaluate("(()=>{const file=document.createElement('input');file.id='a35-agent-input';file.type='file';file.multiple=true;file.hidden=true;document.body.append(file);return true})()");
+  await evaluate("(()=>{const file=document.createElement('input');file.id='a36-agent-input';file.type='file';file.multiple=true;file.hidden=true;document.body.append(file);return true})()");
   const { root } = await page.send('DOM.getDocument');
-  const { nodeId } = await page.send('DOM.querySelector', { nodeId: root.nodeId, selector: '#a35-agent-input' });
+  const { nodeId } = await page.send('DOM.querySelector', { nodeId: root.nodeId, selector: '#a36-agent-input' });
   await page.send('DOM.setFileInputFiles', { nodeId, files: inputs });
   const loaded = await evaluate(`(async()=>{
-    const control=document.getElementById('a35-agent-input');
+    const control=document.getElementById('a36-agent-input');
     await FI.loadFiles(control.files);
     control.remove();
     return FI.automation.state().sources;
@@ -442,18 +494,21 @@ async function downloadFromPage(downloads, downloadsMap, triggerExpression, labe
   return { path: path.join(downloads, completed.guid), meta };
 }
 
-export async function render(inputs, recipeFile, output, maxEdge) {
+export async function render(inputs, recipeFile, output, maxEdge, options = {}) {
   const { access, copyFile, readFile } = await import('node:fs/promises');
+  const { fonts = [], overwrite = false } = options;
   if (path.extname(output).toLowerCase() !== '.png') throw Error('输出文件需要 .png 扩展名');
   for (const input of inputs) await access(input, constants.R_OK);
   await access(path.dirname(output), constants.W_OK);
-  await ensureNotExists(output, false);
+  await ensureNotExists(output, overwrite);
+  const fontEntries = await prepareFontEntries(fonts);
   const recipe = JSON.parse((await readFile(recipeFile, 'utf8')).replace(/^\uFEFF/, ''));
   return runStudio(async ({ browser, page, evaluate, downloads }) => {
     const downloadsMap = new Map();
     browser.on('Browser.downloadProgress', event => { downloadsMap.set(event.guid, event); });
     await browser.send('Browser.setDownloadBehavior', { behavior: 'allowAndName', downloadPath: downloads, eventsEnabled: true });
     await loadInputs(page, evaluate, inputs);
+    const loadedFonts = await loadCustomFontsInPage(evaluate, fontEntries);
     const { path: rendered, meta: info } = await downloadFromPage(downloads, downloadsMap, () => evaluate(`(async()=>{
       const result=await FI.automation.apply(JSON.parse(${JSON.stringify(JSON.stringify(recipe))}));
       const blob=await FI.automation.renderPNG(${JSON.stringify(maxEdge ? { maxEdge } : {})});
@@ -463,14 +518,36 @@ export async function render(inputs, recipeFile, output, maxEdge) {
       return {layerIds:result.layerIds,layers:result.state.layers.length,bytes:blob.size};
     })()`), 'PNG');
     const pngInfo = await verifyPngHeader(rendered);
-    await copyFile(rendered, output, constants.COPYFILE_EXCL);
-    return { output, width: pngInfo.width, height: pngInfo.height, ...info };
+    await copyFile(rendered, output, overwrite ? 0 : constants.COPYFILE_EXCL);
+    return {
+      output,
+      width: pngInfo.width,
+      height: pngInfo.height,
+      ...(loadedFonts.length ? { fonts: loadedFonts.map(f => f.family) } : {}),
+      ...info
+    };
+  });
+}
+
+export async function audit(inputs, recipeFile, options = {}) {
+  const { access, readFile } = await import('node:fs/promises');
+  const { fonts = [] } = options;
+  for (const input of inputs) await access(input, constants.R_OK);
+  const fontEntries = await prepareFontEntries(fonts);
+  const recipe = JSON.parse((await readFile(recipeFile, 'utf8')).replace(/^\uFEFF/, ''));
+  return runStudio(async ({ page, evaluate }) => {
+    await loadInputs(page, evaluate, inputs);
+    await loadCustomFontsInPage(evaluate, fontEntries);
+    return evaluate(`(async()=>{
+      await FI.automation.apply(JSON.parse(${JSON.stringify(JSON.stringify(recipe))}));
+      return FI.automation.audit();
+    })()`);
   });
 }
 
 export async function deliver(inputs, recipeFile, outDir, options = {}) {
   const { access, copyFile, mkdir, readFile, stat, writeFile } = await import('node:fs/promises');
-  const { name, compareMaxEdge = 2400, overwrite = false } = options;
+  const { name, compareMaxEdge = 2400, overwrite = false, fonts = [] } = options;
   for (const input of inputs) await access(input, constants.R_OK);
   await mkdir(outDir, { recursive: true });
   await access(outDir, constants.W_OK);
@@ -485,6 +562,7 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
     await ensureNotExists(target, overwrite);
   }
 
+  const fontEntries = await prepareFontEntries(fonts);
   const recipe = JSON.parse((await readFile(recipeFile, 'utf8')).replace(/^\uFEFF/, ''));
   const copyFlags = overwrite ? 0 : constants.COPYFILE_EXCL;
 
@@ -494,9 +572,15 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
     await browser.send('Browser.setDownloadBehavior', { behavior: 'allowAndName', downloadPath: downloads, eventsEnabled: true });
 
     const sources = await loadInputs(page, evaluate, inputs);
+    const loadedFonts = await loadCustomFontsInPage(evaluate, fontEntries);
     const applied = await evaluate(`(async()=>{
       const res=await FI.automation.apply(JSON.parse(${JSON.stringify(JSON.stringify(recipe))}));
-      return {layerIds:res.layerIds,state:res.state,exportedRecipe:FI.automation.exportRecipe()};
+      return {
+        layerIds:res.layerIds,
+        state:res.state,
+        exportedRecipe:FI.automation.exportRecipe(),
+        audit:FI.automation.audit()
+      };
     })()`);
 
     // 1. Original-resolution finished PNG
@@ -513,7 +597,7 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
       throw Error('成品 PNG 尺寸不匹配文档尺寸：' + finalPngMeta.width + '×' + finalPngMeta.height + ' !== ' + canvasDims.w + '×' + canvasDims.h);
     }
 
-    // 2. Offline double-click editable multi-layer HTML (slim bundle without demo assets, preserving #fi-ai-guide)
+    // 2. Offline double-click editable multi-layer HTML (slim bundle without demo assets, preserving #fi-ai-guide & embedded fonts)
     const { path: rawHtml } = await downloadFromPage(downloads, downloadsMap, () => evaluate(`(async()=>{
       const blob=await FI.automation.exportEditableHTML({title:${JSON.stringify(prefix)}});
       const url=URL.createObjectURL(blob),a=document.createElement('a');
@@ -522,7 +606,7 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
       return blob.size;
     })()`), '可编辑单文件 HTML');
     const htmlContent = await readFile(rawHtml, 'utf8');
-    if (!htmlContent.includes('id="fi-embedded-project"') || !htmlContent.includes('EDITORIAL A35')) {
+    if (!htmlContent.includes('id="fi-embedded-project"') || !htmlContent.includes('EDITORIAL A36')) {
       throw Error('可编辑 HTML 缺少内嵌工程或版本标识');
     }
     if (htmlContent.includes('data-fi-demo-assets')) {
@@ -555,9 +639,10 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
     const src0 = sources[0];
     const expanded = canvasDims.w !== src0.width || canvasDims.h !== src0.height;
     return {
-      edition: 'A35',
+      edition: 'A36',
       prefix,
       source: { path: inputs[0], width: src0.width, height: src0.height, totalSources: sources.length },
+      ...(loadedFonts.length ? { fonts: loadedFonts.map(f => f.family) } : {}),
       canvas: {
         width: canvasDims.w,
         height: canvasDims.h,
@@ -568,6 +653,11 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
       layers: applied.state.layers.length,
       activeLayers: applied.state.layers.filter(l => l.on).length,
       layerIds: applied.layerIds,
+      audit: {
+        lumaBalance: applied.audit.lumaBalance,
+        thumbnail300: applied.audit.thumbnail300,
+        verdictHints: applied.audit.verdictHints
+      },
       files: {
         png: { path: pngOut, ...finalPngMeta },
         editableHtml: { path: htmlOut, bytes: htmlStat.size },
@@ -580,12 +670,13 @@ export async function deliver(inputs, recipeFile, outDir, options = {}) {
 
 const usage = [
   '用法',
-  '  form-index-render-a35.mjs guide [--json]',
-  '  form-index-render-a35.mjs playbooks [id] [--json]',
-  '  form-index-render-a35.mjs catalog [关键词...]',
-  '  form-index-render-a35.mjs describe <效果 key...>',
-  '  form-index-render-a35.mjs render <图片> <配方 JSON> <输出 PNG> [--max-edge <整数>] [--source <附加图片>]',
-  '  form-index-render-a35.mjs deliver <图片> <配方 JSON> <输出目录> [--name <前缀>] [--source <附加图片>] [--compare-max-edge <整数>] [--overwrite]'
+  '  form-index-render-a36.mjs guide [--json]',
+  '  form-index-render-a36.mjs playbooks [id] [--json]',
+  '  form-index-render-a36.mjs catalog [关键词...]',
+  '  form-index-render-a36.mjs describe <效果 key...>',
+  '  form-index-render-a36.mjs audit <图片> <配方 JSON> [--source <附加图片>] [--font <[名称=]字体路径>]',
+  '  form-index-render-a36.mjs render <图片> <配方 JSON> <输出 PNG> [--max-edge <整数>] [--source <附加图片>] [--font <[名称=]字体路径>] [--overwrite]',
+  '  form-index-render-a36.mjs deliver <图片> <配方 JSON> <输出目录> [--name <前缀>] [--source <附加图片>] [--font <[名称=]字体路径>] [--compare-max-edge <整数>] [--overwrite]'
 ].join('\n');
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(cliFilePath);
@@ -615,11 +706,24 @@ if (isMain) {
         result = args.length === 1
           ? await fastDescribe(args[0])
           : await Promise.all(args.map(k => fastDescribe(k)));
+      } else if (command === 'audit' && args.length >= 2) {
+        const inputs = [path.resolve(args[0])];
+        const recipeFile = path.resolve(args[1]);
+        const fonts = [];
+        for (let i = 2; i < args.length; i++) {
+          const flag = args[i];
+          if (flag === '--source' && args[i + 1]) inputs.push(path.resolve(args[++i]));
+          else if (flag === '--font' && args[i + 1]) fonts.push(args[++i]);
+          else throw Error(usage);
+        }
+        result = await audit(inputs, recipeFile, { fonts });
       } else if (command === 'render' && args.length >= 3) {
         const inputs = [path.resolve(args[0])];
         const recipeFile = path.resolve(args[1]);
         const output = path.resolve(args[2]);
         let maxEdge;
+        let overwrite = false;
+        const fonts = [];
         for (let i = 3; i < args.length; i++) {
           const flag = args[i];
           if (flag === '--max-edge' && args[i + 1]) {
@@ -629,9 +733,13 @@ if (isMain) {
             }
           } else if (flag === '--source' && args[i + 1]) {
             inputs.push(path.resolve(args[++i]));
+          } else if (flag === '--font' && args[i + 1]) {
+            fonts.push(args[++i]);
+          } else if (flag === '--overwrite') {
+            overwrite = true;
           } else throw Error(usage);
         }
-        result = await render(inputs, recipeFile, output, maxEdge);
+        result = await render(inputs, recipeFile, output, maxEdge, { fonts, overwrite });
       } else if (command === 'deliver' && args.length >= 3) {
         const inputs = [path.resolve(args[0])];
         const recipeFile = path.resolve(args[1]);
@@ -639,10 +747,12 @@ if (isMain) {
         let name;
         let compareMaxEdge = 2400;
         let overwrite = false;
+        const fonts = [];
         for (let i = 3; i < args.length; i++) {
           const flag = args[i];
           if (flag === '--name' && args[i + 1]) { name = args[++i]; }
           else if (flag === '--source' && args[i + 1]) { inputs.push(path.resolve(args[++i])); }
+          else if (flag === '--font' && args[i + 1]) { fonts.push(args[++i]); }
           else if (flag === '--compare-max-edge' && args[i + 1]) {
             compareMaxEdge = Number(args[++i]);
             if (!Number.isInteger(compareMaxEdge) || compareMaxEdge < 480 || compareMaxEdge > 8192) {
@@ -651,7 +761,7 @@ if (isMain) {
           } else if (flag === '--overwrite') { overwrite = true; }
           else throw Error(usage);
         }
-        result = await deliver(inputs, recipeFile, outDir, { name, compareMaxEdge, overwrite });
+        result = await deliver(inputs, recipeFile, outDir, { name, compareMaxEdge, overwrite, fonts });
       } else throw Error(usage);
       console.log(JSON.stringify(result, null, 2));
     }

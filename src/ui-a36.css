@@ -1,0 +1,152 @@
+/* A36 UI: Smart alignment guides, 1-click quick align bar, Physical Dual-Shadow & Luminance Blend-If cards (WCAG AA >= 4.5:1). */
+#a36SnapOverlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 16;
+  overflow: hidden;
+}
+#a36SnapOverlay[hidden] {
+  display: none !important;
+}
+.a36-guide-line {
+  position: absolute;
+  pointer-events: none;
+}
+.a36-guide-line.v {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #FF5A3C;
+  box-shadow: 0 0 0 0.5px rgba(15, 20, 28, 0.35);
+}
+.a36-guide-line.h {
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #FF5A3C;
+  box-shadow: 0 0 0 0.5px rgba(15, 20, 28, 0.35);
+}
+.a36-guide-line.peer {
+  background: #1FC8B8;
+}
+#opbar #a36SnapToggle {
+  border-left: 1px solid var(--bench-line);
+  border-right: 0;
+}
+.a36-card {
+  margin: 8px 0 10px;
+  padding: 9px 10px;
+  background: var(--card);
+  border: 1px solid var(--line2);
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+  color: var(--ink);
+}
+.a36-card.alt {
+  border-left-color: var(--accent2);
+}
+.a36-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.a36-card-head strong {
+  font: 700 11.5px/1.2 var(--sans);
+  color: var(--ink);
+}
+.a36-card-head small {
+  font: 600 9.5px/1 var(--mono);
+  color: var(--grey);
+  letter-spacing: .04em;
+}
+.a36-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.a36-preset-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px;
+  margin-bottom: 5px;
+}
+.a36-btn-grid button,
+.a36-preset-grid button,
+.a36-dup-btn {
+  padding: 5px 4px;
+  font: 600 11px/1.15 var(--sans);
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.a36-btn-grid button:hover,
+.a36-preset-grid button:hover,
+.a36-dup-btn:hover {
+  border-color: var(--accent);
+}
+.a36-preset-grid button.on {
+  background: var(--ink);
+  color: var(--on-ink);
+  border-color: var(--ink);
+}
+.a36-card-body {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.a36-card-body[hidden] {
+  display: none !important;
+}
+.a36-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--ink2);
+}
+.a36-row span {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.a36-row input[type="number"] {
+  width: 100%;
+  padding: 2px 4px;
+  font: 600 11px/1.2 var(--mono);
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--line2);
+  border-radius: 2px;
+}
+.a36-extra-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+  font: 600 11px/1.2 var(--sans);
+  color: var(--ink);
+}
+.a36-extra-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.a36-tip {
+  margin: 5px 0 0;
+  font: 400 10.5px/1.4 var(--sans);
+  color: var(--grey);
+}
+.a36-dup-btn {
+  padding: 2px 7px;
+  font-size: 10.5px;
+}

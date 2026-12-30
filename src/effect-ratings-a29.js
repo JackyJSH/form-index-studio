@@ -8,14 +8,14 @@ const A29_GRADES=[
 const A29_COMMON=new Set([
   // Core editing and color
   'elpoint','elline','elrect','eltext','image','palettebar',
-  'duotone','gradmap','meshgrad','selectivecolor','posterize','prussian','glow','splitink','colorveil',
+  'duotone','gradmap','meshgrad','selectivecolor','posterize','prussian','glow','splitink','colorveil','lightbeam','relight',
   // Print, drawing and repeatable image finishing
-  'papergrain','overprint','halftone','cutout','woodcut','comicdot','cyanprint','lithogrit','screenink',
+  'papergrain','printseal','monohalftone','overprint','halftone','cutout','woodcut','comicdot','cyanprint','lithogrit','screenink',
   'threshold','silhouette','pixel','channeloffset','lensblur','frostpanel','phosphorbloom',
-  'linegraph','contour','speedlines','modulargrid','editgrid','brackets','geopanel',
+  'linegraph','contour','archline','specimentag','speedlines','modulargrid','editgrid','brackets','geopanel',
   // Reusable framing, textures and type
-  'printmarks','cropsequence','ruleset','tornedge','diecut','dissolve','fibermask',
-  'stencilrepeat','flowribbon','borderchain','typorhythm','sealtype','sanslevels'
+  'printmarks','cropsequence','ruleset','tornedge','diecut','dissolve','fibermask','inkwear',
+  'stencilrepeat','flowribbon','borderchain','typorhythm','sealtype','sanslevels','knifetype'
 ]);
 
 const A29_CONDITIONAL=new Set([

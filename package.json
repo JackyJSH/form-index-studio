@@ -1,7 +1,7 @@
 {
   "name": "form-index-studio",
-  "version": "0.35.0",
-  "description": "Zero-dependency offline single-file HTML multi-layer graphic post-processing studio (190 effects, native flood-white cutout, CJK vertical typography, AI playbooks & headless CLI).",
+  "version": "0.36.0",
+  "description": "Zero-dependency offline single-file HTML multi-layer graphic post-processing studio (200 effects, dual physical shadows, Blend-If, native flood-white cutout, CJK vertical typography, embedded fonts, AI playbooks & headless CLI).",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -20,9 +20,9 @@
   ],
   "scripts": {
     "build": "node build.mjs",
-    "guide": "node cli/form-index-render-a35.mjs guide",
-    "playbooks": "node cli/form-index-render-a35.mjs playbooks",
-    "catalog": "node cli/form-index-render-a35.mjs catalog"
+    "guide": "node cli/form-index-render-a36.mjs guide",
+    "playbooks": "node cli/form-index-render-a36.mjs playbooks",
+    "catalog": "node cli/form-index-render-a36.mjs catalog"
   },
   "engines": {
     "node": ">=18.0.0"

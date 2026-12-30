@@ -1,0 +1,1372 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 2880,
+    "height": 2160,
+    "anchor": "center",
+    "fill": "solid-full",
+    "color": "#DDD2C2"
+  },
+  "layers": [
+    {
+      "key": "meshgrad",
+      "label": "手账桌光影 · 午后窗光斜洒暖燕麦棉纸氛围",
+      "opacity": 0.58,
+      "group": {
+        "id": "g01-desk",
+        "name": "01 暖燕麦手账桌面底板与午后光影"
+      },
+      "params": {
+        "bg": "paper",
+        "paper": "#DDD2C2",
+        "intensity": 0.34,
+        "radius": 0.9,
+        "c1": "#EDE5D7",
+        "x1": 0.18,
+        "y1": 0.15,
+        "r1": 0.88,
+        "c2": "#D3C5B0",
+        "x2": 0.84,
+        "y2": 0.85,
+        "r2": 0.86,
+        "c3": "#E4DACB",
+        "x3": 0.16,
+        "y3": 0.86,
+        "r3": 0.82,
+        "c4": "#CFC1AC",
+        "x4": 0.85,
+        "y4": 0.16,
+        "r4": 0.78
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "手账底点格 · 极淡 Hobonichi 风格暗点格纹",
+      "opacity": 0.14,
+      "group": {
+        "id": "g01-desk",
+        "name": "01 暖燕麦手账桌面底板与午后光影"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.002,
+        "mode": "1",
+        "color": "#6E5E4F",
+        "shape": "circle",
+        "gap": 0.028,
+        "outline": "0",
+        "endInk": "#6E5E4F",
+        "angle": 0,
+        "wave": 0,
+        "cycles": 1,
+        "minDot": 0.2,
+        "edgeAlpha": 0.8,
+        "step": 1.35,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "手账页面细边 · 复古纸页隐约框线",
+      "opacity": 0.18,
+      "group": {
+        "id": "g01-desk",
+        "name": "01 暖燕麦手账桌面底板与午后光影"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.026,
+        "y": 0.032,
+        "w": 0.948,
+        "h": 0.936,
+        "fill": "0",
+        "thick": 0.001,
+        "color": "#6B5B4B",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#6B5B4B",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "拍立得 A 相纸框 · 实体厚乳白拍立得相纸与双重投影",
+      "opacity": 1,
+      "frame": {
+        "x": 0.07725,
+        "y": 0.237778,
+        "w": 0.3375,
+        "h": 0.544444
+      },
+      "rotation": -3.2,
+      "shadow": {
+        "ao": 0.52,
+        "cast": 0.34,
+        "angle": 128,
+        "distance": 30,
+        "blur": 38,
+        "color": "#1e1711"
+      },
+      "border": {
+        "width": 1,
+        "color": "#E6DEC9"
+      },
+      "group": {
+        "id": "g02-polA",
+        "name": "02 拍立得 A · 奇美拉基米星仪神颜（-3.2° 实体相纸与手撕胶带）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#FAF7F0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#FAF7F0",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "拍立得 A 相片 · Ast 奇美拉基米 C4 星仪神颜（1:1 正方零拉伸）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.09194,
+        "y": 0.260074,
+        "w": 0.304167,
+        "h": 0.405556
+      },
+      "rotation": -3.2,
+      "fit": "cover",
+      "crop": {
+        "x": 0.17675,
+        "y": 0,
+        "w": 0.5625,
+        "h": 1
+      },
+      "border": {
+        "width": 1.5,
+        "color": "#D4CCBF"
+      },
+      "group": {
+        "id": "g02-polA",
+        "name": "02 拍立得 A · 奇美拉基米星仪神颜（-3.2° 实体相纸与手撕胶带）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "拍立得 A 手写批注 · 星仪初醒",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.105106,
+        "y": 0.680705,
+        "w": 0.298611,
+        "h": 0.059814
+      },
+      "rotation": -3.2,
+      "group": {
+        "id": "g02-polA",
+        "name": "02 拍立得 A · 奇美拉基米星仪神颜（-3.2° 实体相纸与手撕胶带）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "星仪初醒 · 金瞳与龙翼的午后",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "kai",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#2C303A",
+        "fontCustom": "清松手写体",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "拍立得 A 小号注脚 · INSTANT 600 // AST",
+      "opacity": 0.58,
+      "frame": {
+        "x": 0.106541,
+        "y": 0.734633,
+        "w": 0.298611,
+        "h": 0.02037
+      },
+      "rotation": -3.2,
+      "group": {
+        "id": "g02-polA",
+        "name": "02 拍立得 A · 奇美拉基米星仪神颜（-3.2° 实体相纸与手撕胶带）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "INSTANT 600  //  NO. 01  ·  AST CHIMERA",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#646B78",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "拍立得 A 手撕和纸胶带 · 半透雾霾蓝美纹纸（不规则手撕锯齿边缘）",
+      "opacity": 0.64,
+      "frame": {
+        "x": 0.175319,
+        "y": 0.224931,
+        "w": 0.102083,
+        "h": 0.031481
+      },
+      "rotation": 8.5,
+      "shadow": {
+        "ao": 0.16,
+        "cast": 0.08,
+        "angle": 128,
+        "distance": 4,
+        "blur": 6,
+        "color": "#26201a"
+      },
+      "range": {
+        "tool": "poly",
+        "nodes": [
+          {
+            "x": 0.955,
+            "y": 0
+          },
+          {
+            "x": 0.992,
+            "y": 0.125
+          },
+          {
+            "x": 0.942,
+            "y": 0.25
+          },
+          {
+            "x": 0.985,
+            "y": 0.375
+          },
+          {
+            "x": 0.935,
+            "y": 0.5
+          },
+          {
+            "x": 0.978,
+            "y": 0.625
+          },
+          {
+            "x": 0.948,
+            "y": 0.75
+          },
+          {
+            "x": 0.995,
+            "y": 0.875
+          },
+          {
+            "x": 0.958,
+            "y": 1
+          },
+          {
+            "x": 0.038,
+            "y": 1
+          },
+          {
+            "x": 0.005,
+            "y": 0.875
+          },
+          {
+            "x": 0.048,
+            "y": 0.75
+          },
+          {
+            "x": 0.018,
+            "y": 0.625
+          },
+          {
+            "x": 0.062,
+            "y": 0.5
+          },
+          {
+            "x": 0.015,
+            "y": 0.375
+          },
+          {
+            "x": 0.056,
+            "y": 0.25
+          },
+          {
+            "x": 0.008,
+            "y": 0.125
+          },
+          {
+            "x": 0.042,
+            "y": 0
+          }
+        ],
+        "featherPx": 0.8
+      },
+      "group": {
+        "id": "g02-polA",
+        "name": "02 拍立得 A · 奇美拉基米星仪神颜（-3.2° 实体相纸与手撕胶带）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#8EA8C0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#8EA8C0",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "拍立得 B 相纸框 · 错落叠放实体相纸与双重投影",
+      "opacity": 1,
+      "frame": {
+        "x": 0.441417,
+        "y": 0.282722,
+        "w": 0.329167,
+        "h": 0.530556
+      },
+      "rotation": 2.8,
+      "shadow": {
+        "ao": 0.56,
+        "cast": 0.38,
+        "angle": 128,
+        "distance": 34,
+        "blur": 42,
+        "color": "#1a140f"
+      },
+      "border": {
+        "width": 1,
+        "color": "#E6DEC9"
+      },
+      "group": {
+        "id": "g03-polB",
+        "name": "03 拍立得 B · 风铃水廊夕阳电车（+2.8° 错落叠层与手撕胶带）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#FAF7F0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#FAF7F0",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "拍立得 B 相片 · 青暑风铃水廊夕阳电车（1:1 纯实景零拉伸）",
+      "opacity": 1,
+      "sourceIndex": 1,
+      "frame": {
+        "x": 0.459763,
+        "y": 0.304999,
+        "w": 0.295833,
+        "h": 0.394444
+      },
+      "rotation": 2.8,
+      "fit": "cover",
+      "crop": {
+        "x": 0.4245,
+        "y": 0,
+        "w": 0.575,
+        "h": 1
+      },
+      "border": {
+        "width": 1.5,
+        "color": "#D4CCBF"
+      },
+      "group": {
+        "id": "g03-polB",
+        "name": "03 拍立得 B · 风铃水廊夕阳电车（+2.8° 错落叠层与手撕胶带）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "拍立得 B 手写批注 · 风铃与电车经过的水廊",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.452975,
+        "y": 0.714942,
+        "w": 0.291667,
+        "h": 0.05824
+      },
+      "rotation": 2.8,
+      "group": {
+        "id": "g03-polB",
+        "name": "03 拍立得 B · 风铃水廊夕阳电车（+2.8° 错落叠层与手撕胶带）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "风铃晃动，夕阳电车驶过水廊",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "kai",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#3A2F26",
+        "fontCustom": "清松手写体",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "拍立得 B 小号注脚 · INSTANT 600 // VERANDA",
+      "opacity": 0.58,
+      "frame": {
+        "x": 0.451754,
+        "y": 0.767633,
+        "w": 0.291667,
+        "h": 0.019444
+      },
+      "rotation": 2.8,
+      "group": {
+        "id": "g03-polB",
+        "name": "03 拍立得 B · 风铃水廊夕阳电车（+2.8° 错落叠层与手撕胶带）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "INSTANT 600  //  NO. 02  ·  SUMMER VERANDA",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.46,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#736355",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "拍立得 B 手撕和纸胶带 · 半透暖琥珀杏色美纹纸（不规则手撕锯齿边缘）",
+      "opacity": 0.68,
+      "frame": {
+        "x": 0.584032,
+        "y": 0.270832,
+        "w": 0.100694,
+        "h": 0.030556
+      },
+      "rotation": -11.5,
+      "shadow": {
+        "ao": 0.16,
+        "cast": 0.08,
+        "angle": 128,
+        "distance": 4,
+        "blur": 6,
+        "color": "#26201a"
+      },
+      "range": {
+        "tool": "poly",
+        "nodes": [
+          {
+            "x": 0.962,
+            "y": 0
+          },
+          {
+            "x": 0.932,
+            "y": 0.125
+          },
+          {
+            "x": 0.988,
+            "y": 0.25
+          },
+          {
+            "x": 0.946,
+            "y": 0.375
+          },
+          {
+            "x": 0.994,
+            "y": 0.5
+          },
+          {
+            "x": 0.938,
+            "y": 0.625
+          },
+          {
+            "x": 0.982,
+            "y": 0.75
+          },
+          {
+            "x": 0.944,
+            "y": 0.875
+          },
+          {
+            "x": 0.972,
+            "y": 1
+          },
+          {
+            "x": 0.022,
+            "y": 1
+          },
+          {
+            "x": 0.046,
+            "y": 0.875
+          },
+          {
+            "x": 0.016,
+            "y": 0.75
+          },
+          {
+            "x": 0.058,
+            "y": 0.625
+          },
+          {
+            "x": 0.006,
+            "y": 0.5
+          },
+          {
+            "x": 0.052,
+            "y": 0.375
+          },
+          {
+            "x": 0.012,
+            "y": 0.25
+          },
+          {
+            "x": 0.064,
+            "y": 0.125
+          },
+          {
+            "x": 0.036,
+            "y": 0
+          }
+        ],
+        "featherPx": 0.8
+      },
+      "group": {
+        "id": "g03-polB",
+        "name": "03 拍立得 B · 风铃水廊夕阳电车（+2.8° 错落叠层与手撕胶带）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#D4A874",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#D4A874",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "35mm 电影胶片黑基带 · 紧凑接触印相比例与双重投影",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.814,
+        "y": 0.192593,
+        "w": 0.146,
+        "h": 0.657407
+      },
+      "shadow": {
+        "ao": 0.54,
+        "cast": 0.32,
+        "angle": 128,
+        "distance": 22,
+        "blur": 28,
+        "color": "#16120e"
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.0015,
+        "color": "#151519",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#151519",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "35mm 胶片左齿孔列 · 密集精准透桌方齿孔",
+      "opacity": 0.94,
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.825,
+        "y": 0.521296,
+        "len": 0.47333,
+        "ang": 90,
+        "thick": 0.0062,
+        "mode": "0",
+        "count": 2,
+        "color": "#D4C7B4",
+        "dash": "dot",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#D4C7B4"
+      }
+    },
+    {
+      "key": "elline",
+      "label": "35mm 胶片右齿孔列 · 密集精准透桌方齿孔",
+      "opacity": 0.94,
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.949,
+        "y": 0.521296,
+        "len": 0.47333,
+        "ang": 90,
+        "thick": 0.0062,
+        "mode": "0",
+        "count": 2,
+        "color": "#D4C7B4",
+        "dash": "dot",
+        "cap": "butt",
+        "gap": 0.02,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 90,
+        "crossInk": "#D4C7B4"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "胶片顶铭 · KODAK 400 · 35MM",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.814,
+        "y": 0.204593,
+        "w": 0.146,
+        "h": 0.028
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "KODAK 400 · 35MM",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#D98A3C",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "35mm 帧 24A · 星仪水晶球微距（1:1 零拉伸洁净微距）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.834222,
+        "y": 0.240741,
+        "w": 0.105556,
+        "h": 0.117593
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.160819,
+        "y": 0.098,
+        "w": 0.242362,
+        "h": 0.36
+      },
+      "border": {
+        "width": 1,
+        "color": "#2E2E36"
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "胶片帧号 · 24A",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.814,
+        "y": 0.363334,
+        "w": 0.146,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "▲ 24A   SAFETY FILM",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#D98A3C",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "35mm 帧 25A · 奇美拉金瞳星发夹完整人像微距（1:1 零拉伸洁净微距）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.834222,
+        "y": 0.393519,
+        "w": 0.105556,
+        "h": 0.117593
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.446065,
+        "y": 0.0855,
+        "w": 0.19187,
+        "h": 0.285
+      },
+      "border": {
+        "width": 1,
+        "color": "#2E2E36"
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "胶片帧号 · 25A",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.814,
+        "y": 0.516112,
+        "w": 0.146,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "▲ 25A   SAFETY FILM",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#D98A3C",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "35mm 帧 26A · 玻璃风铃与疾驰夕阳电车纯空镜（1:1 零拉伸洁净微距）",
+      "opacity": 0.98,
+      "sourceIndex": 1,
+      "frame": {
+        "x": 0.834222,
+        "y": 0.546296,
+        "w": 0.105556,
+        "h": 0.117593
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.676987,
+        "y": 0.006,
+        "w": 0.150025,
+        "h": 0.218
+      },
+      "border": {
+        "width": 1,
+        "color": "#2E2E36"
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "胶片帧号 · 26A",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.814,
+        "y": 0.668889,
+        "w": 0.146,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "▲ 26A   SAFETY FILM",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#D98A3C",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "image",
+      "label": "35mm 帧 27A · 琉璃光球、暖黄提灯与夕阳水波（1:1 零拉伸洁净微距）",
+      "opacity": 0.98,
+      "sourceIndex": 1,
+      "frame": {
+        "x": 0.834222,
+        "y": 0.699074,
+        "w": 0.105556,
+        "h": 0.117593
+      },
+      "fit": "cover",
+      "crop": {
+        "x": 0.708653,
+        "y": 0.425,
+        "w": 0.192693,
+        "h": 0.28
+      },
+      "border": {
+        "width": 1,
+        "color": "#2E2E36"
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {}
+    },
+    {
+      "key": "eltext",
+      "label": "胶片帧号 · 27A",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.814,
+        "y": 0.821667,
+        "w": 0.146,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g04-film",
+        "name": "04 35mm 电影胶片齿孔缩略带（紧凑 4 格 1:1 零切脸微距）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "▲ 27A   SAFETY FILM",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.35,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#D98A3C",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "手账页眉主标 · FILM & INSTANT ARCHIVE",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.05,
+        "y": 0.0568,
+        "w": 0.5,
+        "h": 0.0624
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FILM & INSTANT ARCHIVE",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "geo",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#382D25",
+        "fontCustom": "汇文明朝体",
+        "rotation": 0,
+        "tracking": 0.16,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "手账页眉副标 · 双帧光影手账卷 04",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.052,
+        "y": 0.1085,
+        "w": 0.5,
+        "h": 0.035
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "双帧光影手账  ·  星仪与风铃水廊  //  ROLL 04",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "song",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#4F4236",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "复古日期印戳外框 · 砖红双线手账日期橡皮章",
+      "opacity": 0.78,
+      "blend": "multiply",
+      "blendIf": {
+        "target": "below",
+        "min": 0.08,
+        "max": 0.94,
+        "feather": 0.16
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.79,
+        "y": 0.064,
+        "w": 0.168,
+        "h": 0.086,
+        "fill": "0",
+        "thick": 0.0024,
+        "color": "#A83B30",
+        "shape": "round",
+        "radius": 0.12,
+        "rotation": -5,
+        "gradient": "solid",
+        "endInk": "#A83B30",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "日期印戳主字 · 29 DEC 2026",
+      "opacity": 0.84,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.79,
+        "y": 0.064,
+        "w": 0.168,
+        "h": 0.086
+      },
+      "rotation": -5,
+      "blendIf": {
+        "target": "below",
+        "min": 0.08,
+        "max": 0.94,
+        "feather": 0.16
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "29 DEC 2026\nDEVELOPED · NO.04",
+        "x": 0.5,
+        "y": 0.38,
+        "size": 0.195,
+        "face": "mono",
+        "align": "1",
+        "bold": "0",
+        "lh": 1.42,
+        "color": "#A83B30",
+        "fontCustom": "汇文明朝体",
+        "rotation": 0,
+        "tracking": 0.1,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.42,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "inkwear",
+      "label": "干墨咬纹 · 复古日期印戳斑驳纤维咬合",
+      "opacity": 0.72,
+      "range": {
+        "x": 0.778,
+        "y": 0.048,
+        "w": 0.194,
+        "h": 0.118,
+        "featherPx": 12
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "amount": 0.56,
+        "mode": "paper",
+        "scale": 1.12,
+        "lumaHigh": 0.76,
+        "streak": 0.3,
+        "paperInk": "#DDD2C2",
+        "seed": 51
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "手账左下角手写页脚",
+      "opacity": 0.78,
+      "frame": {
+        "x": 0.05,
+        "y": 0.926,
+        "w": 0.72,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "ARCHIVAL INSTANT COLLAGE  ·  DUAL-SOURCE SCRAPBOOK  ·  35MM CONTACT STRIP",
+        "x": 0.02,
+        "y": 0.5,
+        "size": 0.42,
+        "face": "mono",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.25,
+        "color": "#4B3E33",
+        "fontCustom": "汇文仿宋",
+        "rotation": 0,
+        "tracking": 0.14,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.02,
+        "strokeInk": "#F4EFE6",
+        "shadow": 0,
+        "shadowInk": "#000000",
+        "vertical": "0",
+        "leading": 1.25,
+        "offsetShadow": 0,
+        "shadowColor": "#000000",
+        "shadowX": 0,
+        "shadowY": 0
+      }
+    },
+    {
+      "key": "papergrain",
+      "label": "手账纸纹 · 暖棉与胶片微粒统一",
+      "opacity": 0.4,
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "preset": "cotton",
+        "amount": 0.26,
+        "scale": 1,
+        "fiber": 0.42,
+        "warmth": 0.1,
+        "seed": 44
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "印刷封膜 · 末级统一实体手账触感",
+      "opacity": 0.44,
+      "group": {
+        "id": "g05-stamp",
+        "name": "05 干墨复古日期印戳、手账页眉与封膜"
+      },
+      "params": {
+        "acutance": 0.38,
+        "radius": 1.4,
+        "grain": 0.15,
+        "inkFloor": 0.1,
+        "whiteClamp": 0.08,
+        "warmth": 0.05,
+        "seed": 72
+      }
+    }
+  ]
+}

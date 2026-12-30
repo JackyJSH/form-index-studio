@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "layers": [
+    {
+      "key": "lightbeam",
+      "label": "熔金光束 · 顺右上熔炉倾泻主轴极克制滤色物理射线（绝不过曝吞没碧浪）",
+      "opacity": 0.28,
+      "blend": "screen",
+      "group": {
+        "id": "g01-light",
+        "name": "01 克制熔金体积光束、护焦散景与岩洞柔暗托底"
+      },
+      "params": {
+        "rays": 0.42,
+        "core": 0.28,
+        "wash": 0.18,
+        "guide": 0.14,
+        "angle": 126,
+        "spread": 0.34,
+        "sourceX": 0.78,
+        "sourceY": -0.04,
+        "coreColor": "#FFF3D2",
+        "tintColor": "#E8943A",
+        "seed": 72
+      }
+    },
+    {
+      "key": "lensblur",
+      "label": "护焦散景 · 保护青铜潮钟、熔炉与碧浪浪峰锐利度与边缘电影景深",
+      "opacity": 0.36,
+      "group": {
+        "id": "g01-light",
+        "name": "01 克制熔金体积光束、护焦散景与岩洞柔暗托底"
+      },
+      "params": {
+        "focus": "radial",
+        "radius": 10,
+        "bokeh": 0.4,
+        "cx": 0.62,
+        "cy": 0.52,
+        "clearRadius": 0.42,
+        "falloff": 0.3,
+        "angle": 0
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "拭染压底 · 左上天然深蓝岩洞大羽化柔暗托字（止于提灯之上）",
+      "opacity": 0.8,
+      "range": {
+        "x": 0,
+        "y": 0,
+        "w": 0.36,
+        "h": 0.38,
+        "featherPx": 120
+      },
+      "group": {
+        "id": "g01-light",
+        "name": "01 克制熔金体积光束、护焦散景与岩洞柔暗托底"
+      },
+      "params": {
+        "ink": "#081118",
+        "density": 0.82,
+        "angle": 0,
+        "edge": 0.18,
+        "fade": 0.76
+      }
+    },
+    {
+      "key": "bokashi",
+      "label": "左下托暗 · 仅压暗左下暗岩角落衬托蚀刻窗与材质色条",
+      "opacity": 0.86,
+      "range": {
+        "x": 0,
+        "y": 0.5,
+        "w": 0.34,
+        "h": 0.5,
+        "featherPx": 100
+      },
+      "group": {
+        "id": "g01-light",
+        "name": "01 克制熔金体积光束、护焦散景与岩洞柔暗托底"
+      },
+      "params": {
+        "ink": "#060F15",
+        "density": 0.86,
+        "angle": 0,
+        "edge": 0.24,
+        "fade": 0.74
+      }
+    },
+    {
+      "key": "editgrid",
+      "label": "测绘栏格 · 全幅极淡 Blend-If 高光避让建筑测绘网（完全避开熔金与浪花）",
+      "opacity": 0.1,
+      "blendIf": {
+        "target": "below",
+        "min": 0.04,
+        "max": 0.48,
+        "feather": 0.16
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "cols": 12,
+        "rows": 6,
+        "margin": 0.032,
+        "gutter": 0.16,
+        "fill": 0,
+        "ink": "#E2BF7D"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "建筑展框 · 21:9 四周古铜金纤细内图框",
+      "opacity": 0.52,
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0.024,
+        "y": 0.044,
+        "w": 0.952,
+        "h": 0.912,
+        "fill": "0",
+        "thick": 0.0011,
+        "color": "#E6BE74",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#E6BE74",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elline",
+      "label": "测绘金线 · 纯金细引线自左下剖析窗滑过海雾直指悬吊青铜潮钟吊点（高于栈桥行者零穿插）",
+      "opacity": 0.88,
+      "frame": {
+        "x": 0.214,
+        "y": 0.494,
+        "w": 0.284,
+        "h": 0.068
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 0.98,
+        "ang": -2,
+        "thick": 0.022,
+        "mode": "0",
+        "count": 4,
+        "color": "#F5CC7A",
+        "dash": "solid",
+        "cap": "round",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#F5CC7A"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "引线锚点 · 悬吊青铜潮钟横梁吊环处实心纯金微圆点",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.492,
+        "y": 0.512,
+        "w": 0.011,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.34,
+        "mode": "0",
+        "color": "#FBE098",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#FBE098",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "cyanprint",
+      "label": "潮钟蚀刻窗 · 1:1 零畸变寒岩铁蓝×暖熔金悬吊青铜潮钟与木架建筑剖析图",
+      "mode": "layer",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.044,
+        "y": 0.506,
+        "w": 0.172,
+        "h": 0.308
+      },
+      "crop": {
+        "x": 0.44,
+        "y": 0.392,
+        "w": 0.143,
+        "h": 0.256
+      },
+      "shadow": {
+        "ao": 0.5,
+        "cast": 0.28,
+        "angle": 48,
+        "distance": 14,
+        "blur": 20,
+        "color": "#040b10"
+      },
+      "border": {
+        "width": 2,
+        "color": "#E8BE72"
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "expose": 0.92,
+        "grain": 0.05,
+        "blue": "#101E28",
+        "paper": "#F8E5C0"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "剖析窗底条 · 潮钟剖析窗底部高对比深铁蓝标牌条",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.044,
+        "y": 0.76,
+        "w": 0.172,
+        "h": 0.054
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#08131B",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#08131B",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "剖析窗注记 · FIG.07 // TIDAL BELL +42M",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.05,
+        "y": 0.764,
+        "w": 0.16,
+        "h": 0.046
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.07 // TIDAL BELL +42M",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.42,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#FAE4B4",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#040b10",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "立面高程暗条 · 右缘岩影区稳固高对比暗青托条（远高于白沫浪花）",
+      "opacity": 0.82,
+      "frame": {
+        "x": 0.9,
+        "y": 0.442,
+        "w": 0.056,
+        "h": 0.228
+      },
+      "border": {
+        "width": 1.2,
+        "color": "#D8B064"
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#07131B",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#07131B",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "纯粹高程标尺 · 统一米制立面高程柱（与 05 姐妹篇体例完全对齐）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.903,
+        "y": 0.45,
+        "w": 0.048,
+        "h": 0.212
+      },
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "template": "custom",
+        "text": "+080M\n+064M\n+042M\n+018M\n+000M",
+        "x": 1,
+        "y": 0.12,
+        "size": 0.092,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.96,
+        "color": "#FCE5AA",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#040b10",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printmarks",
+      "label": "标尺 · 四角古铜金宽银幕定位十字",
+      "opacity": 0.62,
+      "group": {
+        "id": "g02-arch-frame",
+        "name": "02 21:9 铸港青铜金建筑测绘骨架、潮钟铜版剖析窗与纯高程标尺"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.024,
+        "weight": 0.0015,
+        "ink": "#E6BE74"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "史诗主标 · 左上天然寒岩暗洞 香萃潮汐宋 W40 烬潮铸港 / 熔钟入海",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.044,
+        "y": 0.052,
+        "w": 0.258,
+        "h": 0.194
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "烬潮铸港\n熔钟入海",
+        "x": 0,
+        "y": 0.26,
+        "size": 0.36,
+        "face": "sans",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.24,
+        "color": "#FCF5E6",
+        "fontCustom": "香萃潮汐宋 W40",
+        "rotation": 0,
+        "tracking": 0.1,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.86,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.024,
+        "shadowInk": "#060F15",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elline",
+      "label": "熔金细线 · 主标与坐标间暖琥珀水平分隔线（严守提灯之上）",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.044,
+        "y": 0.25,
+        "w": 0.162,
+        "h": 0.016
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 1,
+        "ang": 0,
+        "thick": 0.075,
+        "mode": "0",
+        "count": 6,
+        "color": "#F0A234",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.04,
+        "density": 0.24,
+        "taper": 0,
+        "cross": 78,
+        "crossInk": "#a96952"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "建筑坐标行 · 左上暗岩区精简高对比经纬与熔温铭文（远离提灯光晕）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.044,
+        "y": 0.264,
+        "w": 0.258,
+        "h": 0.056
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "CINDER PORT ELEVATION · VII\nCRUCIBLE +064M // MELT 1480°C",
+        "x": 0,
+        "y": 0.26,
+        "size": 0.3,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.54,
+        "color": "#FAF0DC",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.024,
+        "shadowInk": "#060F15",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "材质归类头 · 左下暗岩区高可读对齐剖析窗四材质标头",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.044,
+        "y": 0.828,
+        "w": 0.266,
+        "h": 0.038
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "MATERIAL // SLATE · BRONZE · MOLTEN · JADE",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.48,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#F8E3A6",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.98,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.03,
+        "shadowInk": "#040b10",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "palettebar",
+      "label": "材质色条 · 画内实吸寒岩/青铜/熔金/碧浪四材质宽色块（首块提亮描边 4 色齐全）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.044,
+        "y": 0.868,
+        "w": 0.232,
+        "h": 0.036
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "auto": "0",
+        "style": "swatches",
+        "axis": "h",
+        "showHex": "0",
+        "count": 4,
+        "x": 0,
+        "y": 0.5,
+        "size": 0.36,
+        "gap": 0.36,
+        "align": "0",
+        "colors": "#2D4250 | #7E6151 | #E8A44E | #2C9B8E",
+        "labelInk": "#FAF0D6",
+        "stroke": 0.9
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "色值清晰行 · 寒岩碧浪熔金高可读十六进制材质码",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.044,
+        "y": 0.908,
+        "w": 0.266,
+        "h": 0.038
+      },
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "2D4250 · 7E6151 · E8A44E · 2C9B8E",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.48,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#FCF2D8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.02,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.98,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0.03,
+        "shadowInk": "#040b10",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "电影封膜 · 末级银盐锐度与微粒统一（与 05 姐妹篇统一质感）",
+      "opacity": 0.5,
+      "group": {
+        "id": "g03-cinema",
+        "name": "03 史诗宋体主标、画内四材质色码与电影封膜（右上熔炉/右下碧浪双敞开）"
+      },
+      "params": {
+        "acutance": 0.42,
+        "radius": 1.5,
+        "grain": 0.16,
+        "inkFloor": 0.1,
+        "whiteClamp": 0.08,
+        "warmth": 0.05,
+        "seed": 77
+      }
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "layers": [
+    {
+      "key": "relight",
+      "label": "受光重整 · 机甲炉膛暖橙边缘光与冷钢暴雨 AO",
+      "opacity": 0.44,
+      "range": {
+        "x": 0.46,
+        "y": 0.06,
+        "w": 0.4,
+        "h": 0.68,
+        "featherPx": 64
+      },
+      "group": {
+        "id": "g01-relight",
+        "name": "01 熔炉受光重整与轻量化独眼锁眼"
+      },
+      "params": {
+        "rimAmt": 0.54,
+        "aoAmt": 0.3,
+        "angle": 95,
+        "rimWidth": 9.5,
+        "aoWrap": 0.36,
+        "desat": 0.14,
+        "rimColor": "#FF9F38",
+        "aoColor": "#0B1622"
+      }
+    },
+    {
+      "key": "hudreticle",
+      "label": "微距准星 · 轻量化冷青光学圈精准锁定机甲猩红 V 型目镜",
+      "opacity": 0.68,
+      "frame": {
+        "x": 0.598,
+        "y": 0.198,
+        "w": 0.066,
+        "h": 0.126
+      },
+      "group": {
+        "id": "g01-relight",
+        "name": "01 熔炉受光重整与轻量化独眼锁眼"
+      },
+      "params": {
+        "radius": 0.3,
+        "rings": 2,
+        "heading": 36,
+        "label": "",
+        "ink": "#9AE0FA",
+        "accent": "#FF4C1E"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "主标左舱 · 紧凑高张力深铁钢蓝标题舱（零冗余空洞）",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.036,
+        "y": 0.048,
+        "w": 0.168,
+        "h": 0.098
+      },
+      "shadow": {
+        "ao": 0.46,
+        "cast": 0.28,
+        "angle": 48,
+        "distance": 12,
+        "blur": 16,
+        "color": "#050a10"
+      },
+      "border": {
+        "width": 1.6,
+        "color": "#74B8DC"
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#08121B",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#08121B",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "主标中文 · 饱满高张力 摄图摩登小方体 锻炉裂口",
+      "opacity": 1,
+      "frame": {
+        "x": 0.038,
+        "y": 0.028,
+        "w": 0.164,
+        "h": 0.138
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "锻炉裂口",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.5,
+        "face": "hei",
+        "align": "1",
+        "bold": "0",
+        "lh": 1,
+        "color": "#F5FAFF",
+        "fontCustom": "摄图摩登小方体",
+        "rotation": 0,
+        "tracking": 0.08,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.88,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "主标右舱 · 紧凑饱满朱红编号舱（严密贴合左舱）",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.208,
+        "y": 0.048,
+        "w": 0.068,
+        "h": 0.098
+      },
+      "shadow": {
+        "ao": 0.46,
+        "cast": 0.28,
+        "angle": 48,
+        "distance": 12,
+        "blur": 16,
+        "color": "#050a10"
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#F03A1C",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#D62912",
+        "gradientAngle": 145,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "主标编号 · 撑满 65% 舱高 摄图摩登小方体 09",
+      "opacity": 1,
+      "frame": {
+        "x": 0.208,
+        "y": 0.026,
+        "w": 0.068,
+        "h": 0.142
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "09",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.5,
+        "face": "hei",
+        "align": "1",
+        "bold": "0",
+        "lh": 1,
+        "color": "#081018",
+        "fontCustom": "摄图摩登小方体",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.78,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "副标底带 · 严格左右齐平双舱总宽（x=0.036..0.276）深铁工程底条",
+      "opacity": 0.88,
+      "frame": {
+        "x": 0.036,
+        "y": 0.154,
+        "w": 0.24,
+        "h": 0.038
+      },
+      "border": {
+        "width": 1,
+        "color": "#457494"
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#07111A",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#07111A",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "副标 · 满宽精准对齐 CHROME BREAK // UNIT FORGE-MAW",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.044,
+        "y": 0.156,
+        "w": 0.224,
+        "h": 0.034
+      },
+      "group": {
+        "id": "g02-title-tl",
+        "name": "02 左上锚点 · 紧凑高张力 锻炉裂口 09 主标（右上/左下 100% 敞开）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "CHROME BREAK // UNIT FORGE-MAW",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.46,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.1,
+        "color": "#ECF6FD",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.2,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "selectivecolor",
+      "label": "冷钢保红解剖窗 · 1:1 零畸变纳入头盔顶穹与双肩全轮廓 · 刀切反差保留猩红 V 型目镜与肩核火光",
+      "mode": "layer",
+      "opacity": 1,
+      "frame": {
+        "x": 0.768,
+        "y": 0.598,
+        "w": 0.196,
+        "h": 0.342
+      },
+      "crop": {
+        "x": 0.556,
+        "y": 0.064,
+        "w": 0.205,
+        "h": 0.358
+      },
+      "shadow": {
+        "ao": 0.54,
+        "cast": 0.32,
+        "angle": 48,
+        "distance": 16,
+        "blur": 22,
+        "color": "#04080e"
+      },
+      "border": {
+        "width": 1.8,
+        "color": "#82D2F2"
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "mode": "sat",
+        "thr": 0.34,
+        "soft": 0.12,
+        "cx": 0.5,
+        "cy": 0.42,
+        "radius": 0.34,
+        "mono": 0.42,
+        "tintc": "#152C3E"
+      }
+    },
+    {
+      "key": "archline",
+      "label": "全息微棱线 · 极克制 0.12 滤色装甲高光棱线（0 灰雾 · 保持原始刀切锐度）",
+      "mode": "layer",
+      "opacity": 0.12,
+      "blend": "screen",
+      "frame": {
+        "x": 0.768,
+        "y": 0.598,
+        "w": 0.196,
+        "h": 0.342
+      },
+      "crop": {
+        "x": 0.556,
+        "y": 0.064,
+        "w": 0.205,
+        "h": 0.358
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "detail": 0.5,
+        "threshold": 0.24,
+        "minFade": 0.74,
+        "breathRadius": 0.9,
+        "focusX": 0.5,
+        "focusY": 0.5,
+        "bg": "clear",
+        "ticks": "0",
+        "ink": "#7EEAFF",
+        "paper": "#06182C"
+      }
+    },
+    {
+      "key": "scanlines",
+      "label": "光学扫描纹 · 极轻 0.09 战术监视器微纹",
+      "mode": "layer",
+      "opacity": 0.09,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.768,
+        "y": 0.598,
+        "w": 0.196,
+        "h": 0.342
+      },
+      "crop": {
+        "x": 0.556,
+        "y": 0.064,
+        "w": 0.205,
+        "h": 0.358
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "axis": "h",
+        "period": 6,
+        "depth": 0.45,
+        "width": 2.2
+      }
+    },
+    {
+      "key": "brackets",
+      "label": "中空外扩红括弧 · 毫米级对准猩红 V 型目镜中心 (0.839, 0.783) 不压眼心",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.808,
+        "y": 0.728,
+        "w": 0.062,
+        "h": 0.11
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "label": " ",
+        "x": 0.08,
+        "y": 0.08,
+        "w": 0.84,
+        "h": 0.84,
+        "length": 0.24,
+        "ink": "#FF4C1E",
+        "accent": "#FF724D"
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "解剖窗通栏底条 · 移至窗底彻底释放上方头盔顶穹轮廓（对齐 05/07 体例）",
+      "opacity": 0.95,
+      "frame": {
+        "x": 0.768,
+        "y": 0.892,
+        "w": 0.196,
+        "h": 0.048
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#06111D",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#06111D",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "解剖窗底标 · 清晰等宽 FIG.09 // OPTIC CHASSIS",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.776,
+        "y": 0.896,
+        "w": 0.18,
+        "h": 0.04
+      },
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 零畸变冷钢保红机甲头盔解剖窗（0.1秒瞬识头穹与红目镜）与封膜"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.09 // OPTIC CHASSIS",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#F0FAFF",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "工业封膜 · 末级暗调银盐锐化统一",
+      "opacity": 0.5,
+      "group": {
+        "id": "g03-anatomy-br",
+        "name": "03 右下锚点 · 冷钢保红机甲头盔全息解剖窗（0.1秒瞬识红目镜）与封膜"
+      },
+      "params": {
+        "acutance": 0.44,
+        "radius": 1.5,
+        "grain": 0.16,
+        "inkFloor": 0.1,
+        "whiteClamp": 0.08,
+        "warmth": -0.05,
+        "seed": 66
+      }
+    }
+  ]
+}

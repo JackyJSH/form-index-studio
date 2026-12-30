@@ -1,0 +1,1768 @@
+{
+  "version": 1,
+  "mode": "replace",
+  "includeBase": false,
+  "canvas": {
+    "width": 2160,
+    "height": 2880,
+    "anchor": "center",
+    "fill": "solid-full",
+    "color": "#F6F2EA"
+  },
+  "base": {
+    "frame": {
+      "x": 0.055,
+      "y": 0.005,
+      "w": 0.59,
+      "h": 0.786
+    }
+  },
+  "layers": [
+    {
+      "key": "elrect",
+      "label": "卡纸底 · 180g 暖奶白独立黑胶外封厚棉卡",
+      "opacity": 1,
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#F7F3EB",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#EDE7DB",
+        "gradientAngle": 152,
+        "feather": 0
+      }
+    },
+    {
+      "key": "papergrain",
+      "label": "卡纸纹 · 独立唱片厚棉卡粗纤维肌理",
+      "opacity": 0.34,
+      "blend": "multiply",
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "preset": "cotton",
+        "amount": 0.52,
+        "scale": 1.2,
+        "fiber": 0.58,
+        "warmth": 0.12,
+        "seed": 44
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "错版底块 · 薰衣草霓粉 6px Riso 错位套印底面",
+      "opacity": 0.9,
+      "frame": {
+        "x": 0.056,
+        "y": 0.064,
+        "w": 0.586,
+        "h": 0.706
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#D262BE",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#D262BE",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "专色主面 · 电光钴蓝 12寸唱片封套几何主色块",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.048,
+        "y": 0.056,
+        "w": 0.586,
+        "h": 0.706
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#1C43D8",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "linear",
+        "endInk": "#2934B5",
+        "gradientAngle": 140,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "霓粉斜带 · 穿背薰衣草霓粉 Riso 斜切几何带",
+      "opacity": 0.94,
+      "range": {
+        "x": 0.048,
+        "y": 0.056,
+        "w": 0.586,
+        "h": 0.706
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": -0.08,
+        "y": 0.42,
+        "w": 0.92,
+        "h": 0.145,
+        "fill": "1",
+        "thick": 0.001,
+        "color": "#D464C0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": -28,
+        "gradient": "linear",
+        "endInk": "#B94CA8",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "黑胶盘面 · 穿背 12寸深夜靛黑胶实体唱片圆盘",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.46,
+        "mode": "0",
+        "color": "#141936",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#141936",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片音轨环 1 · 严格同圆心黑胶实体微沟槽外环",
+      "opacity": 0.42,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.42,
+        "mode": "0",
+        "color": "#8EA6F8",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#8EA6F8",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片音轨环 2 · 严格同圆心黑胶实体微沟槽中环 A",
+      "opacity": 0.34,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.36,
+        "mode": "0",
+        "color": "#B0BFFA",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#B0BFFA",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片音轨环 3 · 严格同圆心黑胶实体微沟槽中环 B",
+      "opacity": 0.38,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.3,
+        "mode": "0",
+        "color": "#E69BE4",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#E69BE4",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片音轨环 4 · 严格同圆心黑胶实体微沟槽内环",
+      "opacity": 0.34,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.24,
+        "mode": "0",
+        "color": "#8EA6F8",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#8EA6F8",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片细微沟槽 5 · 实体黑胶同心细纹",
+      "opacity": 0.22,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.44,
+        "mode": "0",
+        "color": "#7C98F4",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#7C98F4",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片细微沟槽 6 · 实体黑胶同心细纹",
+      "opacity": 0.18,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.39,
+        "mode": "0",
+        "color": "#D496E6",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#D496E6",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片细微沟槽 7 · 实体黑胶同心细纹",
+      "opacity": 0.2,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.33,
+        "mode": "0",
+        "color": "#9BB0FA",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#9BB0FA",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片细微沟槽 8 · 实体黑胶同心细纹",
+      "opacity": 0.24,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.27,
+        "mode": "0",
+        "color": "#E69BE4",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#E69BE4",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "唱片细微沟槽 9 · 实体黑胶同心细纹",
+      "opacity": 0.28,
+      "blend": "screen",
+      "frame": {
+        "x": 0.25,
+        "y": 0.118,
+        "w": 0.44,
+        "h": 0.33
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.21,
+        "mode": "0",
+        "color": "#8EA6F8",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#8EA6F8",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "盘心贴标 · 薰衣草霓粉黑胶圆心唱片标",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.404,
+        "y": 0.233,
+        "w": 0.132,
+        "h": 0.099
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.44,
+        "mode": "0",
+        "color": "#DF72CC",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#DF72CC",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "monohalftone",
+      "label": "高目微网 · 仅限左蓝底角 6px 精微 Riso 过渡网屏",
+      "opacity": 0.26,
+      "blendIf": {
+        "target": "below",
+        "min": 0.08,
+        "max": 0.88,
+        "feather": 0.14
+      },
+      "range": {
+        "x": 0.048,
+        "y": 0.44,
+        "w": 0.586,
+        "h": 0.322,
+        "featherPx": 30
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "cell": 6,
+        "ramp": "corner",
+        "shape": "circle",
+        "screenAngle": 15,
+        "gradAngle": 135,
+        "startLoad": 0.65,
+        "endLoad": 0.02,
+        "bg": "clear",
+        "ink": "#0F1B5E",
+        "paper": "#F6F2EA"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "背标 · 左上唱片转速标（左移避开猫耳尖留足呼吸带）",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.06,
+        "y": 0.066,
+        "w": 0.2,
+        "h": 0.048
+      },
+      "group": {
+        "id": "g01-vinyl-bg",
+        "name": "01 真 Riso 双专色错版套印与 12寸黑胶盘面"
+      },
+      "params": {
+        "template": "custom",
+        "text": "SIDE A // 45 RPM\nRISO 2-COLOR LP",
+        "x": 0,
+        "y": 0.28,
+        "size": 0.25,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.42,
+        "color": "#F7F3EB",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.92,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "image",
+      "label": "主体外廓 · 正比长腿基米 A 完整破框站立全抠透层（彻底清空深底发卷白洞）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.055,
+        "y": 0.005,
+        "w": 0.59,
+        "h": 0.786
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 26,
+        "feather": 1.2,
+        "decontaminate": 0.98,
+        "innerHoles": true
+      },
+      "shadow": {
+        "ao": 0.48,
+        "cast": 0.28,
+        "angle": 48,
+        "distance": 20,
+        "blur": 24,
+        "color": "#111638"
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 唱片封面破框主角（18点贴袖多边形护洞零白洞 + 舞台光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "image",
+      "label": "主体多边形核保 · 27点精准贴袖轮廓（正比长腿版 · 0 发卷洞 · 0 误挖）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.055,
+        "y": 0.005,
+        "w": 0.59,
+        "h": 0.786
+      },
+      "fit": "contain",
+      "cutout": {
+        "mode": "flood-white",
+        "tolerance": 14,
+        "feather": 1,
+        "decontaminate": 0.88
+      },
+      "range": {
+        "tool": "poly",
+        "nodes": [
+          {
+            "x": 0.355,
+            "y": 0.082
+          },
+          {
+            "x": 0.645,
+            "y": 0.082
+          },
+          {
+            "x": 0.64,
+            "y": 0.25
+          },
+          {
+            "x": 0.658,
+            "y": 0.278
+          },
+          {
+            "x": 0.672,
+            "y": 0.32
+          },
+          {
+            "x": 0.708,
+            "y": 0.388
+          },
+          {
+            "x": 0.746,
+            "y": 0.46
+          },
+          {
+            "x": 0.788,
+            "y": 0.522
+          },
+          {
+            "x": 0.812,
+            "y": 0.562
+          },
+          {
+            "x": 0.758,
+            "y": 0.566
+          },
+          {
+            "x": 0.68,
+            "y": 0.544
+          },
+          {
+            "x": 0.662,
+            "y": 0.578
+          },
+          {
+            "x": 0.648,
+            "y": 0.648
+          },
+          {
+            "x": 0.634,
+            "y": 0.72
+          },
+          {
+            "x": 0.636,
+            "y": 0.974
+          },
+          {
+            "x": 0.362,
+            "y": 0.974
+          },
+          {
+            "x": 0.364,
+            "y": 0.72
+          },
+          {
+            "x": 0.338,
+            "y": 0.578
+          },
+          {
+            "x": 0.32,
+            "y": 0.544
+          },
+          {
+            "x": 0.242,
+            "y": 0.566
+          },
+          {
+            "x": 0.188,
+            "y": 0.562
+          },
+          {
+            "x": 0.212,
+            "y": 0.522
+          },
+          {
+            "x": 0.252,
+            "y": 0.46
+          },
+          {
+            "x": 0.292,
+            "y": 0.388
+          },
+          {
+            "x": 0.328,
+            "y": 0.32
+          },
+          {
+            "x": 0.34,
+            "y": 0.278
+          },
+          {
+            "x": 0.36,
+            "y": 0.25
+          }
+        ],
+        "featherPx": 1.5
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 唱片封面破框主角（18点贴袖多边形护洞零白洞 + 舞台光）"
+      },
+      "params": {}
+    },
+    {
+      "key": "relight",
+      "label": "舞台重打光 · 电光蓝霓粉边缘光与深靛 AO 融底",
+      "opacity": 0.38,
+      "maskBelow": true,
+      "range": {
+        "x": 0.055,
+        "y": 0.005,
+        "w": 0.59,
+        "h": 0.786,
+        "featherPx": 4
+      },
+      "group": {
+        "id": "g02-hero",
+        "name": "02 唱片封面破框主角（18点贴袖多边形护洞零白洞 + 舞台光）"
+      },
+      "params": {
+        "rimAmt": 0.54,
+        "aoAmt": 0.2,
+        "angle": -135,
+        "rimWidth": 8.5,
+        "aoWrap": 0.3,
+        "desat": 0.05,
+        "rimColor": "#FAE6FF",
+        "aoColor": "#172058"
+      }
+    },
+    {
+      "key": "cyanprint",
+      "label": "接触带 A 钴蓝底版 · 压实电光钴蓝 Riso 墨量底座（兼顾霓粉透出）",
+      "mode": "layer",
+      "opacity": 0.42,
+      "frame": {
+        "x": 0.676,
+        "y": 0.088,
+        "w": 0.272,
+        "h": 0.148
+      },
+      "crop": {
+        "x": 0.264,
+        "y": 0.076,
+        "w": 0.294,
+        "h": 0.12
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#141936"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#141936"
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "expose": 1.04,
+        "grain": 0.04,
+        "blue": "#1638CC",
+        "paper": "#F7F3EB"
+      }
+    },
+    {
+      "key": "risostencil",
+      "label": "接触带 A · 猫耳丸子头零畸变饱满双专色 Riso 微网套印（鲜明蓝粉对撞）",
+      "mode": "layer",
+      "opacity": 0.96,
+      "blend": "multiply",
+      "frame": {
+        "x": 0.676,
+        "y": 0.088,
+        "w": 0.272,
+        "h": 0.148
+      },
+      "crop": {
+        "x": 0.264,
+        "y": 0.076,
+        "w": 0.294,
+        "h": 0.12
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#141936"
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "cell": 0.0052,
+        "offset": 0.0048,
+        "load": 1,
+        "a": "#1638CC",
+        "b": "#E238BA",
+        "paper": "#FFFFFF"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "窗 A 图注 · 猫耳与耳机网点切片编目",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.676,
+        "y": 0.24,
+        "w": 0.272,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.A // EAR & BUN HALFTONE",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#1C43D8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "isolines",
+      "label": "接触带 B · 猫尾与银星吊坠霓粉等高线版画（彻底异于 01）",
+      "mode": "layer",
+      "opacity": 1,
+      "frame": {
+        "x": 0.676,
+        "y": 0.278,
+        "w": 0.272,
+        "h": 0.162
+      },
+      "crop": {
+        "x": 0.606,
+        "y": 0.634,
+        "w": 0.262,
+        "h": 0.117
+      },
+      "shadow": {
+        "ao": 0.38,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#141936"
+      },
+      "border": {
+        "width": 2.4,
+        "color": "#141936"
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "source": "image",
+        "levels": 16,
+        "smooth": 0.01,
+        "major": 4,
+        "weight": 0.0024,
+        "bg": "paper",
+        "ink": "#BE3AA6",
+        "paper": "#F7F3EB"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "窗 B 图注 · 猫尾银饰等高线切片编目",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.676,
+        "y": 0.444,
+        "w": 0.272,
+        "h": 0.022
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "FIG.B // TAIL CHARM ISOLINES",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#BE3AA6",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.03,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "曲目底板 · 紧凑饱满零白板空洞黑胶曲目卡",
+      "opacity": 0.98,
+      "frame": {
+        "x": 0.676,
+        "y": 0.484,
+        "w": 0.272,
+        "h": 0.272
+      },
+      "shadow": {
+        "ao": 0.36,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#141936"
+      },
+      "border": {
+        "width": 2,
+        "color": "#141936"
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.004,
+        "color": "#FAF7F0",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#FAF7F0",
+        "gradientAngle": 40,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "曲目顶条错版底 · 薰衣草霓粉 3px Riso 错位底条",
+      "opacity": 0.86,
+      "frame": {
+        "x": 0.68,
+        "y": 0.487,
+        "w": 0.272,
+        "h": 0.03
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#D262BE",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#D262BE",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "elrect",
+      "label": "曲目顶条 · 纯平电光钴蓝 Riso 专色顶条（去网页渐变）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.676,
+        "y": 0.484,
+        "w": 0.272,
+        "h": 0.03
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "operation": "draw",
+        "template": "custom",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "fill": "1",
+        "thick": 0.002,
+        "color": "#1C43D8",
+        "shape": "rect",
+        "radius": 0,
+        "rotation": 0,
+        "gradient": "solid",
+        "endInk": "#1C43D8",
+        "gradientAngle": 0,
+        "feather": 0
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "曲目表头 · TRACKLIST // LP-04",
+      "opacity": 1,
+      "frame": {
+        "x": 0.688,
+        "y": 0.486,
+        "w": 0.248,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "TRACKLIST // LP-04",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.44,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.2,
+        "color": "#FAF7F0",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "曲目正文 · 完整曲目与黑胶母盘印务信息（饱满零白板空洞）",
+      "opacity": 0.96,
+      "frame": {
+        "x": 0.692,
+        "y": 0.524,
+        "w": 0.244,
+        "h": 0.174
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "A1 / STARLIGHT HOODIE\nA2 / LAVENDER STATIC\nB1 / PRISM CLIP (DUB)\nB2 / CAT-EAR GROOVE\n---------------------\nMATRIX : KR-004-A/B\nPRESS  : TOKYO 180G\nINK    : 2C OVERPRINT",
+        "x": 0,
+        "y": 0.08,
+        "size": 0.068,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.62,
+        "color": "#141936",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.01,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "palettebar",
+      "label": "专色标 · 钴蓝 / 霓粉 / 叠印深靛双专色三点标",
+      "opacity": 1,
+      "frame": {
+        "x": 0.69,
+        "y": 0.712,
+        "w": 0.244,
+        "h": 0.036
+      },
+      "group": {
+        "id": "g03-obi-right",
+        "name": "03 独立双工艺标本与紧凑曲目表（与 01 零重复）"
+      },
+      "params": {
+        "auto": "0",
+        "style": "dots",
+        "axis": "h",
+        "showHex": "0",
+        "count": 3,
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.34,
+        "gap": 0.58,
+        "align": "1",
+        "colors": "#1C43D8 | #D262BE | #141936",
+        "labelInk": "#141936",
+        "stroke": 0.42
+      }
+    },
+    {
+      "key": "elline",
+      "label": "唱片腰带顶线 · 隔开舞台与黑胶大字底栏",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.048,
+        "y": 0.783,
+        "w": 0.9,
+        "h": 0.01
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "len": 1,
+        "ang": 0,
+        "thick": 0.08,
+        "mode": "0",
+        "count": 4,
+        "color": "#141936",
+        "dash": "solid",
+        "cap": "butt",
+        "gap": 0.04,
+        "density": 0.2,
+        "taper": 0,
+        "cross": 70,
+        "crossInk": "#1C43D8"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "唱片大主标 ·  星夜频段（真 Riso 薰衣草粉错位重影）",
+      "opacity": 1,
+      "frame": {
+        "x": 0.048,
+        "y": 0.794,
+        "w": 0.65,
+        "h": 0.118
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "星夜频段",
+        "x": 0,
+        "y": 0.52,
+        "size": 0.48,
+        "face": "hei",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.1,
+        "color": "#141936",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.12,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.94,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0.56,
+        "shadowColor": "#D665C2",
+        "shadowX": 4,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "圆标错版底 · 霓粉 4px Riso 错位套印底圆",
+      "opacity": 0.82,
+      "frame": {
+        "x": 0.775,
+        "y": 0.796,
+        "w": 0.172,
+        "h": 0.129
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.46,
+        "mode": "0",
+        "color": "#D65BC2",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#D65BC2",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "黑胶圆形贴标底 · 电光钴蓝实心圆章贴标",
+      "opacity": 1,
+      "frame": {
+        "x": 0.77,
+        "y": 0.792,
+        "w": 0.172,
+        "h": 0.129
+      },
+      "shadow": {
+        "ao": 0.36,
+        "cast": 0.18,
+        "angle": 48,
+        "distance": 10,
+        "blur": 14,
+        "color": "#141936"
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.46,
+        "mode": "0",
+        "color": "#1C43D8",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "0",
+        "endInk": "#1C43D8",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "inkwear",
+      "label": "圆标咬纹 · 实体 Riso 干滚筒微粒肌理",
+      "opacity": 0.44,
+      "maskBelow": true,
+      "range": {
+        "x": 0.766,
+        "y": 0.788,
+        "w": 0.184,
+        "h": 0.14
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "amount": 0.36,
+        "mode": "paper",
+        "scale": 1.15,
+        "lumaHigh": 0.82,
+        "streak": 0.24,
+        "paperInk": "#F7F3EB",
+        "seed": 42
+      }
+    },
+    {
+      "key": "elpoint",
+      "label": "圆形贴标内环 · 暖奶白细环饰线",
+      "opacity": 0.82,
+      "frame": {
+        "x": 0.77,
+        "y": 0.792,
+        "w": 0.172,
+        "h": 0.129
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.39,
+        "mode": "0",
+        "color": "#F7F3EB",
+        "shape": "circle",
+        "gap": 0.12,
+        "outline": "1",
+        "endInk": "#F7F3EB",
+        "angle": 0,
+        "wave": 0.2,
+        "cycles": 3,
+        "minDot": 0.2,
+        "edgeAlpha": 1,
+        "step": 1,
+        "stagger": "0"
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "圆标号 · 反白居中粗体 04",
+      "opacity": 1,
+      "frame": {
+        "x": 0.77,
+        "y": 0.806,
+        "w": 0.172,
+        "h": 0.088
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "04",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.44,
+        "face": "hei",
+        "align": "1",
+        "bold": "0",
+        "lh": 1,
+        "color": "#F7F3EB",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.9,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "圆标脚字 · 12\" LP",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.77,
+        "y": 0.878,
+        "w": 0.172,
+        "h": 0.024
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "12\" LP",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.36,
+        "face": "mono",
+        "align": "1",
+        "bold": "1",
+        "lh": 1.1,
+        "color": "#F4D0EE",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "none",
+        "width": 0.9,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "顶栏 · 独立黑胶厂牌发行眉题",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.048,
+        "y": 0.015,
+        "w": 0.62,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "KIMI RADIO RECORDS // RISOGRAPH VINYL EDITION",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "mono",
+        "align": "0",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#141936",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.06,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.95,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "顶右 · 唱片序列号标头",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.72,
+        "y": 0.015,
+        "w": 0.228,
+        "h": 0.026
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "CAT. KR-004 · STEREO",
+        "x": 1,
+        "y": 0.5,
+        "size": 0.4,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#1C43D8",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.95,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "脚标左 · 双专色黑胶特展中文副题",
+      "opacity": 0.94,
+      "frame": {
+        "x": 0.048,
+        "y": 0.916,
+        "w": 0.64,
+        "h": 0.032
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "双专色黑胶特展  ·  电光钴蓝 × 薰衣草霓粉错版套印",
+        "x": 0,
+        "y": 0.5,
+        "size": 0.36,
+        "face": "hei",
+        "align": "0",
+        "bold": "0",
+        "lh": 1.3,
+        "color": "#141936",
+        "fontCustom": "",
+        "rotation": 0,
+        "tracking": 0.05,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "eltext",
+      "label": "脚标右 · 唱片限量压制注记",
+      "opacity": 0.92,
+      "frame": {
+        "x": 0.69,
+        "y": 0.918,
+        "w": 0.258,
+        "h": 0.028
+      },
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "template": "custom",
+        "text": "45RPM · LIMITED 300 COPIES",
+        "x": 1,
+        "y": 0.5,
+        "size": 0.36,
+        "face": "mono",
+        "align": "2",
+        "bold": "1",
+        "lh": 1.3,
+        "color": "#B842A0",
+        "fontCustom": "Cascadia Mono",
+        "rotation": 0,
+        "tracking": 0.04,
+        "italic": "0",
+        "outline": "0",
+        "fit": "shrink",
+        "width": 0.96,
+        "strokeWidth": 0.025,
+        "strokeInk": "#f1ece0",
+        "shadow": 0,
+        "shadowInk": "#342c44",
+        "vertical": "0",
+        "leading": 1.3,
+        "offsetShadow": 0,
+        "shadowColor": "#1CC8EE",
+        "shadowX": 3,
+        "shadowY": 3
+      }
+    },
+    {
+      "key": "printmarks",
+      "label": "对位标 · 四角 Riso 专色套印裁切十字",
+      "opacity": 0.78,
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "margin": 0.04,
+        "length": 0.022,
+        "weight": 0.0016,
+        "ink": "#141936"
+      }
+    },
+    {
+      "key": "printseal",
+      "label": "封膜 · 末级 Riso 暖白厚卡纸统一封膜",
+      "opacity": 0.58,
+      "group": {
+        "id": "g04-sleeve-obi",
+        "name": "04 东京 12寸黑胶专属底栏（错版重影大字 + 圆形贴标）"
+      },
+      "params": {
+        "acutance": 0.46,
+        "radius": 1.5,
+        "grain": 0.22,
+        "inkFloor": 0.12,
+        "whiteClamp": 0.12,
+        "warmth": 0.06,
+        "seed": 48
+      }
+    }
+  ]
+}
